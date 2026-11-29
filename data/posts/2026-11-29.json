@@ -1,0 +1,87 @@
+{
+  "title": "The Self You Can Practice On Tuesday",
+  "essay_markdown": "In his *Autobiography*, Benjamin Franklin defined the last of his thirteen virtues, Humility, in four words: \"Imitate Jesus and Socrates.\"\n\nIt is a startling thing to read, because the rest of the list is so practical. Franklin chose the virtues to shape his character and ordered them from most foundational to least, beginning with Temperance and ending there. He did not write a portrait of a perfect man and admire it from a distance. He built a list of things to work on, with an order to follow. Even the last item, the loftiest one, is phrased as an instruction: imitate.\n\nHe also admitted he never reached perfection, and that Order gave him trouble all along. Nothing in the account suggests the project failed. The list was never a measuring stick for a finished self. It was a way to know what to practice next.\n\nThat is where most of us go wrong with the question of who our ideal self is. We treat the answer as a destination, a vivid picture of someone calm, disciplined and generous, and then we hold it up against the person who woke up this morning. The gap becomes the main event. A picture that was meant to point somewhere ends up working as a verdict.\n\nResearchers have noticed the trouble this causes. The authors of a study on the Ideal and Real selves note that coaches often begin with clients by focusing only on the Ideal self. Their study tested whether people can hold both in mind at once, and they reported that conflict sometimes arises between the two. It is a single study, so take it as suggestive rather than settled. Still, it matches what many of us have felt: staring at who you want to be can make who you are feel like a problem to fix.\n\nPsychologists also describe the ideal self as only one member of a larger group of future-oriented self-images, and a feared self can motivate a person as strongly as a hoped-for one. So a better question is not only who you'd love to be, but who you're quietly afraid of becoming, and which small daily habits lead toward each.\n\nThe truer version of the idea is that an ideal self is a direction, and it only becomes real when you translate it into a behavior small enough to do today. Franklin's \"Humility\" could have stayed a glowing abstraction. What made it usable was that it came with a model to imitate and a place on a list.\n\nThere is a fair objection here: if you shrink the ideal into chores, don't you lose the inspiration? Perhaps. But inspiration that never touches a Tuesday afternoon tends to evaporate. Keep the large picture, and let it earn its place by producing something you can check.\n\nSo try this today. Before you leave for work or start your first task, write down three qualities of your ideal self, one word each. Next to each word, write one thing a person with that quality would do in the next twelve hours. If one of your words is \"patient,\" the action might be to let the next email sit for ten minutes before answering. If it is \"generous,\" it might be to ask a colleague a real question and listen to the full answer.\n\nThen add a line for the feared self: one habit that would move you toward it, such as checking your phone in the middle of a conversation. Decide where you'll be on guard against it.\n\nTonight, don't grade yourself. Just note which actions you did, as Franklin might have, and pick tomorrow's.\n\nAs you go through the day, carry this question: what would the person I want to become do in the next ten minutes?",
+  "sources": [
+    {
+      "title": "Benjamin Franklin's 13-virtue project",
+      "url": "https://oll.libertyfund.org/quotes/benjamin-franklin-clean-living"
+    },
+    {
+      "title": "Possible selves: the ideal self is not the only target",
+      "url": "https://www.simplypsychology.org/self-concept.html"
+    },
+    {
+      "title": "When fixing problems kills personal development: fMRI reveals conflict between Real and Ideal selves",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10435861/"
+    }
+  ],
+  "word_count": 629,
+  "item": {
+    "number": 9,
+    "title": "What is your ideal self?",
+    "body": "What qualities does he/she have?",
+    "subitems": [],
+    "id": "101-questions-to-ask-yourself-in-life-009",
+    "source_title": "101 Questions To Ask Yourself in Life",
+    "source_url": "https://personalexcellence.co/blog/101-questions/",
+    "attribution": "Adapted from 101 Questions To Ask Yourself in Life by Personal Excellence (https://personalexcellence.co/blog/101-questions/)"
+  },
+  "prompt_version": "essay_v3",
+  "model": "claude-sonnet-5-5",
+  "research_model": "claude-haiku-5-5",
+  "research_notes": "## Benjamin Franklin's 13-virtue project | https://oll.libertyfund.org/quotes/benjamin-franklin-clean-living\n- Franklin's list appears in Part II of his *Autobiography*, and he chose the virtues to shape his character, ordering them from most foundational to least. (15-3, 15-4, 15-5)\n- The list runs from Temperance through Humility, with Humility defined as \"Imitate Jesus and Socrates.\" (15-12)\n- Per the Autobiography as summarized by other sites, he started at age 20 in 1726 and focused on one virtue per week. The page-level details for this come from less reliable sources, so verify them against the *Autobiography* before using them. (11-45, 13-11)\n- His own admission: he never reached perfection, and Order always gave him trouble. (13-12)\n\n## Possible selves: the ideal self is not the only target | https://www.simplypsychology.org/self-concept.html\n- The ideal self is one member of a larger group of future-oriented self-images, not the whole picture. (2-13)\n- A feared self can motivate a person as strongly as a hoped-for self. (2-14)\n\n## When fixing problems kills personal development: fMRI reveals conflict between Real and Ideal selves | https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10435861/\n- The authors note that coaches often start clients by focusing only on the Ideal self. (9-1)\n- The study tested whether thinking about the Ideal and Real selves at once is possible. Its authors reported that conflict sometimes arises between the two. (9-7, 9-11)\n- The authors describe this as \"compelling biological evidence\" of conflict between the two, a stronger claim than a single study can support. Treat it as suggestive. (9-4)",
+  "variation": {
+    "length": 650,
+    "sections": [
+      "a real person's story (sourced)",
+      "a common misconception",
+      "how to apply it today"
+    ],
+    "use_headings": false,
+    "opening": "a well-sourced quote",
+    "tone": "calm and reflective",
+    "closing": "a question to carry through the day",
+    "angle": {
+      "name": "a common misconception",
+      "writer": "name what people commonly get wrong about this idea, and show the truer version of it",
+      "research": "a story or an expert source that corrects a popular misunderstanding of this idea"
+    }
+  },
+  "warnings": [],
+  "api": {
+    "calls": [
+      {
+        "stage": "research",
+        "model": "claude-haiku-5-5",
+        "request_ids": [
+          "req_011ChWVqd1U2AtWiPNwtrVnT"
+        ],
+        "input_tokens": 33932,
+        "output_tokens": 1758,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "web_searches": 2,
+        "model_served": "claude-haiku-5-5",
+        "estimated_cost_usd": 0.0243
+      },
+      {
+        "stage": "write",
+        "model": "claude-sonnet-5-5",
+        "request_ids": [
+          "req_011ChWVrPWePoXxvdXSpEi41"
+        ],
+        "input_tokens": 2086,
+        "output_tokens": 1230,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "web_searches": 0,
+        "model_served": "claude-sonnet-5-5",
+        "estimated_cost_usd": 0.0165
+      }
+    ],
+    "web_searches": 2,
+    "estimated_cost_usd": 0.0408
+  },
+  "generated_at": "2026-11-29T03:20:06+00:00",
+  "date": "2026-11-29"
+}
