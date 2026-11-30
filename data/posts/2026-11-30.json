@@ -1,0 +1,88 @@
+{
+  "title": "The Little Book of Black Spots",
+  "essay_markdown": "You've probably had this moment: someone films you giving a toast, or you hear your own voice on a voicemail, and you wince. You thought you sounded smooth. Turns out you say \"so, yeah\" four times a sentence. The flaw was always there. You just had no way to see it.\n\nBenjamin Franklin ran into that problem at twenty, and his fix was wonderfully unglamorous. In 1726 he drew up a plan for attaining what he called moral perfection. He named thirteen virtues, each with a short precept, and gave one virtue a week of strict attention, so a full course took thirteen weeks and four fit into a year. Then came the part that matters: he kept \"a little book\" with a page for each virtue, seven day columns, thirteen red lines, and every evening he marked \"by a little black spot\" each fault he found that day.\n\nNotice what the book does. It doesn't ask Franklin how he feels about his character. It asks him to look, nightly, for evidence. Feeling improved is cheap; a page of black spots is not.\n\nHis own account shows the blind spot in action. A Quaker friend told him he was often thought proud, and Franklin, who hadn't had Humility on his list, added it as the thirteenth virtue. He admitted he never reached perfection. But the list only grew longer because someone else could see what he couldn't.\n\nPsychologists Justin Kruger and David Dunning, writing in 1999, opened their famous paper with the line \"People tend to hold overly favorable views of their abilities in many social and intellectual domains.\" Their argument was that unskilled people carry a double burden: they perform poorly, and the same gap keeps them from noticing. Later researchers dispute how strong the effect is, so hold it loosely. Franklin's book works either way, because it doesn't depend on the theory being right. It simply replaces a hunch with a record.\n\nThat's the lesson his method adds to the idea that you can't have run out of room to improve: \"I'm as good as I can get\" is rarely a finding. It's what's left when nobody has been counting.\n\nSo count, playfully. Pick one skill you feel done with, whether it's your email tone, your driving, or listening in conversations. Tonight, before bed, write its name at the top of a note on your phone and add one tally for every slip you can recall from today. Tomorrow, ask one person who sees you do it, \"What's one thing I could do better there?\" Then keep still while they answer, which is the hard part.\n\nYou'll probably find your spots. Franklin did, for the rest of his life.\n\nThe mirror was never broken; you just hadn't looked.",
+  "sources": [
+    {
+      "title": "Benjamin Franklin's Plan for Attaining Moral Perfection (1726)",
+      "url": "https://history.hanover.edu/courses/excerpts/143franklin-two.html"
+    },
+    {
+      "title": "Thirteen Virtues: Franklin's Origin Story",
+      "url": "https://aimse.org/wp-content/uploads/2020/10/ThirteenVirtues.pdf"
+    },
+    {
+      "title": "Unskilled and Unaware of It (Kruger & Dunning, 1999)",
+      "url": "https://sites.lsa.umich.edu/sasi/wp-content/uploads/sites/275/2015/11/krugerdunning99.pdf"
+    }
+  ],
+  "word_count": 460,
+  "item": {
+    "number": 48,
+    "title": "Improving",
+    "body": "If you think you can’t improve any further in something, then you are just not aware of your areas for improvement.",
+    "subitems": [],
+    "joiner": ": ",
+    "id": "101-life-principles-to-live-by-daily-048",
+    "source_title": "101 Life Principles To Live By Daily",
+    "source_url": "https://personalexcellence.co/blog/life-principles/",
+    "attribution": "Adapted from 101 Life Principles To Live By Daily by Personal Excellence (https://personalexcellence.co/blog/life-principles/)"
+  },
+  "prompt_version": "essay_v3",
+  "model": "claude-sonnet-5-5",
+  "research_model": "claude-haiku-5-5",
+  "research_notes": "## Benjamin Franklin's Plan for Attaining Moral Perfection (1726) | https://history.hanover.edu/courses/excerpts/143franklin-two.html\n- Franklin's own account, in his Autobiography, names thirteen virtues and gives each a short precept. A Quaker friend's criticism of his pride led him to add Humility as the thirteenth virtue, which he described as \"giving an extensive meaning to the word.\"\n- He wrote that he would give each virtue one week of strict attention, so one full course took thirteen weeks and four courses fit in a year.\n- He kept \"a little book\" with a page for each virtue. Each page had seven day columns and thirteen red lines, and each evening he marked \"by a little black spot\" every fault he found that day.\n- He credited Temperance with his long-continued health, and Industry and Frugality with his early financial ease, but he admitted he fell short of perfection.\n\n## Thirteen Virtues: Franklin's Origin Story | https://aimse.org/wp-content/uploads/2020/10/ThirteenVirtues.pdf\n- The plan was developed at age 20 (1726) and Franklin continued to practice in some form for the rest of his life.\n\n## Unskilled and Unaware of It (Kruger & Dunning, 1999) | https://sites.lsa.umich.edu/sasi/wp-content/uploads/sites/275/2015/11/krugerdunning99.pdf\n- Justin Kruger and David Dunning, of Cornell University, published the study in *Journal of Personality and Social Psychology*, vol. 77, no. 6. Its abstract opens: \"People tend to hold overly favorable views of their abilities in many social and intellectual domains.\"\n- The authors argue that the unskilled suffer a dual burden: they perform poorly, and their incompetence also deprives them of the ability to recognize it.\n- Caution: later researchers dispute the strength of the effect. A Wikipedia summary notes that some analyses arrive at the conclusion that there is no strong tendency to overly positive self-assessment, so present the finding as contested.",
+  "variation": {
+    "length": 450,
+    "sections": [
+      "a real person's story (sourced)",
+      "where it comes from",
+      "how to apply it today"
+    ],
+    "use_headings": false,
+    "opening": "a vivid everyday situation the reader will recognize",
+    "tone": "playful and light",
+    "closing": "a short, memorable line",
+    "angle": {
+      "name": "where it comes from",
+      "writer": "trace the idea to its roots in a tradition, a thinker, or history, and show what that origin adds to how the reader can practice it today",
+      "research": "a credible source on the origin or history of this idea (a tradition, a thinker, or a historical moment)"
+    }
+  },
+  "warnings": [],
+  "api": {
+    "calls": [
+      {
+        "stage": "research",
+        "model": "claude-haiku-5-5",
+        "request_ids": [
+          "req_011ChYRbjQLJS1Ps314ZPdrD"
+        ],
+        "input_tokens": 33810,
+        "output_tokens": 2403,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "web_searches": 2,
+        "model_served": "claude-haiku-5-5",
+        "estimated_cost_usd": 0.0246
+      },
+      {
+        "stage": "write",
+        "model": "claude-sonnet-5-5",
+        "request_ids": [
+          "req_011ChYRcgZD9ufuusdM5QP1P"
+        ],
+        "input_tokens": 2219,
+        "output_tokens": 1046,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "web_searches": 0,
+        "model_served": "claude-sonnet-5-5",
+        "estimated_cost_usd": 0.0149
+      }
+    ],
+    "web_searches": 2,
+    "estimated_cost_usd": 0.0395
+  },
+  "generated_at": "2026-11-30T03:45:42+00:00",
+  "date": "2026-11-30"
+}
