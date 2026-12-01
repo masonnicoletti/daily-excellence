@@ -1,0 +1,88 @@
+{
+  "title": "What Are You Actually Refusing?",
+  "essay_markdown": "Have you ever turned down something good and felt a flicker of panic afterward, wondering if you'd just made a mistake?\n\nEric knows that feeling. He spent years in management consulting and liked parts of it. But he came to see that moving up meant selling more, and selling wasn't his strength. As he put it, \"The only way in that industry to grow, in terms of level in stature, was through sale. And that's just not what I am natural at.\"\n\nSo he learned to ask hard questions and to say no to opportunities that were good but not great. He took a year-long fellowship in city government, a structured stretch with set goals and a small stipend. The search for the right role took an entire year. When an offer finally came from his ideal organization, he didn't just say yes. He negotiated, turning a great offer into an ideal one. He's now a senior software and content program manager.\n\nNotice what Eric did not do. He didn't refuse everything, and he didn't wait for perfection to arrive gift-wrapped. He held to a specific picture of the work he wanted, and he kept moving toward it: a fellowship, a long search, a negotiation. Refusing to settle looked like effort, not pride.\n\nThat's how you can tell the real thing from its counterfeit. The counterfeit is stubbornness: clinging to a plan because quitting feels like failure, or calling every discomfort a sign you're close. Real refusal protects the ideal while staying flexible about the route. A Psychology Today piece on when to quit makes a similar point, warning that people \"confuse discomfort with failure\" and leave right when persistence would have paid off. Angela Duckworth, in a reader's summary of her book, says the higher-level the goal, the more it makes sense to be stubborn, and that giving up lower-level goals is \"forgivable, it's sometimes absolutely necessary.\"\n\nSo the question isn't \"am I giving up?\" It's \"what exactly am I holding on to?\" If it's the kind of life or work you want, hold it tightly. If it's one particular path to it, hold that loosely.\n\nThe honest cost is time. The host of Eric's episode notes that this kind of change often takes more than three months, sometimes more than six. Eric's took a year. Waiting that long is uncomfortable, and it's easy to mistake the discomfort for evidence you should lower the bar.\n\nToday, take ten minutes and write your ideal in one sentence, about work, a relationship, or how your days feel. Underneath, list the one or two things you're currently tolerating that pull you away from it. Pick one and decide what a small, concrete step would be, such as a question to ask or an offer to negotiate, and put it on your calendar this week.\n\nKeep the destination fixed. Let the road bend.",
+  "sources": [
+    {
+      "title": "Eric, senior software and content program manager",
+      "url": "https://happentoyourcareer.com/podcast-archive/refusing-to-settle-for-anything-less-than-meaningful-work/"
+    },
+    {
+      "title": "How to Know if You Should Quit",
+      "url": "https://www.psychologytoday.com/us/blog/automatic-you/202601/how-to-know-if-you-should-quit"
+    },
+    {
+      "title": "When To Persevere + When To Quit",
+      "url": "https://readingandpurpose.substack.com/p/when-to-persevere-when-to-quit"
+    }
+  ],
+  "word_count": 480,
+  "item": {
+    "number": 92,
+    "title": "Settling",
+    "body": "Settling is for losers. Don’t ever, ever, settle for something less than your ideal. Your ideal is yours to have. Fight for it.",
+    "subitems": [],
+    "joiner": ": ",
+    "id": "101-life-principles-to-live-by-daily-092",
+    "source_title": "101 Life Principles To Live By Daily",
+    "source_url": "https://personalexcellence.co/blog/life-principles/",
+    "attribution": "Adapted from 101 Life Principles To Live By Daily by Personal Excellence (https://personalexcellence.co/blog/life-principles/)"
+  },
+  "prompt_version": "essay_v3",
+  "model": "claude-sonnet-5-5",
+  "research_model": "claude-haiku-5-5",
+  "research_notes": "## Eric, senior software and content program manager | https://happentoyourcareer.com/podcast-archive/refusing-to-settle-for-anything-less-than-meaningful-work/\n- Situation: Eric worked in management consulting for years. He liked parts of it, but he came to see that growing in the field meant selling more, and selling was not his strength. The only way in that industry to grow, in terms of level in stature, was through sale. And that's just not what I am natural at.\n- Choice: He had to learn how to ask hard questions and say 'no' to many good, but not great, opportunities. He then took a year-long fellowship in city government, which he describes as a structured way that was set for a year, it had set goals, there was a small stipend.\n- Cost: The show's host says that when you're making this kind of change, it often takes more than three months, sometimes even more than six months. For Eric, the search took an entire year to find the right role.\n- What changed: Eric finally got an offer at his ideal organization. But instead of saying \"yes\" immediately... he negotiated to turn their great original offer into an ideal offer for him. He now works as a senior software and content program manager (I'm currently a senior software and content program manager.).\n- Caveat: This is a summary page for a career-coaching firm's podcast episode, not a full transcript. The dates and figures are not independently checked.\n\n## How to Know if You Should Quit | https://www.psychologytoday.com/us/blog/automatic-you/202601/how-to-know-if-you-should-quit\n- The author's rule is to default to persistence, but quit when persistence is no longer buying you progress.\n- Set a checkpoint before starting, and use it to judge whether continued effort still produces progress (First: Set a checkpoint before you start.).\n- The piece treats quitting from discomfort as a mistake: They confuse discomfort with failure. So they quit—often at the exact moment persistence would have paid off.\n- This is a blog post by a practitioner, not a study.\n\n## When To Persevere + When To Quit | https://readingandpurpose.substack.com/p/when-to-persevere-when-to-quit\n- This is a reader's summary of Angela Duckworth's book, quoting her chapter 4 on goal levels. The key line is that the higher-level the goal, the more it makes sense to be stubborn.\n- Duckworth also argues that giving up on lower-level goals can be necessary. The summary quotes her saying that this is \"forgivable, it's sometimes absolutely necessary\".",
+  "variation": {
+    "length": 450,
+    "sections": [
+      "a real person's story (sourced)",
+      "done well vs. done badly",
+      "how to apply it today"
+    ],
+    "use_headings": false,
+    "opening": "a question to the reader",
+    "tone": "warm and gentle",
+    "closing": "a short, memorable line",
+    "angle": {
+      "name": "done well vs. done badly",
+      "writer": "show the difference between the real practice and its counterfeit (for example, empathy versus people-pleasing), so the reader can tell which one they are doing",
+      "research": "an example that shows where the line falls between doing this well and a look-alike that goes wrong"
+    }
+  },
+  "warnings": [],
+  "api": {
+    "calls": [
+      {
+        "stage": "research",
+        "model": "claude-haiku-5-5",
+        "request_ids": [
+          "req_011ChbrW5anmViG5mfVvGSBK"
+        ],
+        "input_tokens": 30984,
+        "output_tokens": 2711,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "web_searches": 2,
+        "model_served": "claude-haiku-5-5",
+        "estimated_cost_usd": 0.0245
+      },
+      {
+        "stage": "write",
+        "model": "claude-sonnet-5-5",
+        "request_ids": [
+          "req_011ChbrX91hTrrGL3RJXbhKs"
+        ],
+        "input_tokens": 2351,
+        "output_tokens": 1052,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "web_searches": 0,
+        "model_served": "claude-sonnet-5-5",
+        "estimated_cost_usd": 0.0152
+      }
+    ],
+    "web_searches": 2,
+    "estimated_cost_usd": 0.0397
+  },
+  "generated_at": "2026-12-01T23:14:04+00:00",
+  "date": "2026-12-02"
+}
