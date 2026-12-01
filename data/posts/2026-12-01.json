@@ -1,0 +1,98 @@
+{
+  "title": "What Will You Do on Tuesday?",
+  "essay_markdown": "Think of the goal you most want to reach this year. Now ask yourself: if someone followed you around tomorrow, what would they see you do toward it?\n\nFor many people the answer is nothing visible. The goal sits in the mind as an intention: *I'm going to get fit. I'm going to write the book.* It feels like progress because it feels like commitment.\n\nPsychologists Peter Gollwitzer and Veronika Brandstätter drew a line between two things that sound alike. A goal intention says, \"I intend to achieve X.\" An implementation intention says, \"I will do Y when I encounter situation Z.\" In their 1997 paper in the Journal of Personality and Social Psychology, difficult goals were completed about three times more often by participants who had attached implementation intentions to them. That was a correlation, not proof of cause. But in an experimental study within the same paper, specifying an opportunity made people more likely to act immediately when it arrived. Later work summarized by Gollwitzer and Sheeran found a medium-to-large effect (d = .61) on failures to get started.\n\nSo an action step is not a smaller goal or a to-do list. It is a goal handed a time, a place, and a trigger. \"Exercise more\" is a wish. \"Put on my running shoes when I've poured my coffee, then walk the block\" is a step.\n\nA counterfeit exists, though, and it is easy to produce. You can write a plan that looks precise, with dates, columns, and color-coding, and still be rehearsing someone else's idea of what you should want. Gollwitzer's 1999 paper says implementation intentions \"need to be based on strong goal intentions.\" Specificity cannot rescue a goal you don't care about. A recent preprint, summarizing earlier studies, also notes that people can form ineffective plans, and that those written alone tend to work less well than those built with guidance.\n\nThat gives you a way to tell which one you have. A real action step survives a plain test: you can picture the exact moment it begins, and when you picture doing it, you still want what it leads to. If the moment is vague, the step is a hope. If the moment is clear but you feel only dread, question the goal, not your discipline. That is why the earlier exercise of cutting your goals down to the ones that matter comes first.\n\nToday, before you leave the house, write one sentence in this form: \"When [specific moment], I will [specific first action].\" Make the action small enough to finish in ten minutes. Then put the sentence where that moment will happen: on the kettle, the laptop lid, the front door.\n\nTomorrow, someone following you around would have something to see. Tuesday, or whatever day it is, has an answer now.",
+  "sources": [
+    {
+      "title": "Implementation Intentions Study (Gollwitzer & Brandstätter, 1997)",
+      "url": "https://sparq.stanford.edu/sites/g/files/sbiybj19021/files/media/file/gollwitzer_brandstatter_1997_-_implementation_intentions_effective_goal_pursuit.pdf"
+    },
+    {
+      "title": "Implementation Intentions: Strong Effects of Simple Plans (Gollwitzer, 1999)",
+      "url": "https://www.prospectivepsych.org/sites/default/files/pictures/Gollwitzer_Implementation-intentions-1999.pdf"
+    },
+    {
+      "title": "Implementation Intentions (Gollwitzer & Sheeran, 2006, as summarized in Gollwitzer's chapter)",
+      "url": "https://kops.uni-konstanz.de/server/api/core/bitstreams/c5d2b466-4ee4-4fb1-a22c-867d5f86d86e/content"
+    },
+    {
+      "title": "Supporting Effective Goal Setting with LLM-Based Chatbots (arXiv preprint, 2026)",
+      "url": "https://arxiv.org/pdf/2602.08636"
+    }
+  ],
+  "word_count": 466,
+  "item": {
+    "number": 33,
+    "title": "What are your action steps to achieve your first goal?",
+    "body": "",
+    "subitems": [],
+    "context": [
+      "What do you want to achieve 1 year from now?",
+      "…3 years?",
+      "…5 years?",
+      "…10 years?",
+      "How important are these goals to you? (If not important, remove them until you’re left with the most important goals.)"
+    ],
+    "id": "101-questions-to-ask-yourself-in-life-033",
+    "source_title": "101 Questions To Ask Yourself in Life",
+    "source_url": "https://personalexcellence.co/blog/101-questions/",
+    "attribution": "Adapted from 101 Questions To Ask Yourself in Life by Personal Excellence (https://personalexcellence.co/blog/101-questions/)"
+  },
+  "prompt_version": "essay_v3",
+  "model": "claude-sonnet-5-5",
+  "research_model": "claude-haiku-5-5",
+  "research_notes": "## Implementation Intentions Study (Gollwitzer & Brandstätter, 1997) | https://sparq.stanford.edu/sites/g/files/sbiybj19021/files/media/file/gollwitzer_brandstatter_1997_-_implementation_intentions_effective_goal_pursuit.pdf\n- Published in Journal of Personality and Social Psychology, vol. 73, pp. 186-199. It compared \"goal intentions\" (I intend to achieve X) with \"implementation intentions\" (I will perform Y when I encounter situation Z).\n- In a correlational Study 1, difficult goals were completed about 3 times more often when participants had furnished them with implementation intentions. This is a correlation, not proof of cause.\n- In experimental Study 3, implementation intentions made immediate action more likely when the specified opportunity came up.\n\n## Implementation Intentions: Strong Effects of Simple Plans (Gollwitzer, 1999) | https://www.prospectivepsych.org/sites/default/files/pictures/Gollwitzer_Implementation-intentions-1999.pdf\n- The paper states that implementation intentions \"need to be based on strong goal intentions.\" Plans alone do not do the work; the underlying goal must be strong.\n- It describes a 1994 study by Seehausen, Bayer, and Gollwitzer in which participants specified when, where, and how they would play games prepared by the experimenter.\n\n## Implementation Intentions (Gollwitzer & Sheeran, 2006, as summarized in Gollwitzer's chapter) | https://kops.uni-konstanz.de/server/api/core/bitstreams/c5d2b466-4ee4-4fb1-a22c-867d5f86d86e/content\n- Forming implementation intentions had a medium-to-large effect on reducing failures to get started with goals (d = .61).\n\n## Supporting Effective Goal Setting with LLM-Based Chatbots (arXiv preprint, 2026) | https://arxiv.org/pdf/2602.08636\n- This is a preprint, not peer-reviewed, and it reports prior work rather than new data. Its related-work section says self-generated implementation intentions are less effective than those formulated with professional guidance, citing earlier studies.\n- It also notes that individuals may form ineffective implementation intentions. This is the look-alike that goes wrong: a plan that sounds specific but is not anchored to a strong goal or to careful construction.",
+  "variation": {
+    "length": 450,
+    "sections": [
+      "a real person's story (sourced)",
+      "done well vs. done badly",
+      "how to apply it today"
+    ],
+    "use_headings": false,
+    "opening": "a question to the reader",
+    "tone": "calm and reflective",
+    "closing": "a callback to the opening",
+    "angle": {
+      "name": "done well vs. done badly",
+      "writer": "show the difference between the real practice and its counterfeit (for example, empathy versus people-pleasing), so the reader can tell which one they are doing",
+      "research": "an example that shows where the line falls between doing this well and a look-alike that goes wrong"
+    }
+  },
+  "warnings": [],
+  "api": {
+    "calls": [
+      {
+        "stage": "research",
+        "model": "claude-haiku-5-5",
+        "request_ids": [
+          "req_011Cha44dW5xamv4fL23ovWm"
+        ],
+        "input_tokens": 35299,
+        "output_tokens": 2384,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "web_searches": 2,
+        "model_served": "claude-haiku-5-5",
+        "estimated_cost_usd": 0.0247
+      },
+      {
+        "stage": "write",
+        "model": "claude-sonnet-5-5",
+        "request_ids": [
+          "req_011Cha45YMZCuW4trL7uBsFR"
+        ],
+        "input_tokens": 2428,
+        "output_tokens": 1228,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "web_searches": 0,
+        "model_served": "claude-sonnet-5-5",
+        "estimated_cost_usd": 0.0171
+      }
+    ],
+    "web_searches": 2,
+    "estimated_cost_usd": 0.0418
+  },
+  "generated_at": "2026-12-01T00:24:29+00:00",
+  "date": "2026-12-01"
+}
