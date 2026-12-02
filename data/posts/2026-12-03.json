@@ -1,0 +1,87 @@
+{
+  "title": "The Same Route Home",
+  "essay_markdown": "You take the same route to work. You order the same thing at the same counter. By Thursday, the week has blurred into a single day with different weather. Nothing is wrong, exactly. Nothing is registering, either.\n\n## What novelty actually does\n\nA study published in *Nature Neuroscience* offers a clue. Researchers from New York University and the University of Miami followed 132 people, ages 18 to 31, in New York City and Miami for three to four months. (Another outlet reports 122 participants; the exact count matters less than the pattern.) Catherine Hartley, an NYU assistant professor of psychology, said: \"people feel happier when they have more variety in their daily routines—when they go to novel places and have a wider array of experiences.\"\n\nThe study was correlational, so it shows a link, not a cause. Hartley described it as \"a reciprocal link,\" which suggests the effect runs both ways: happier people may seek more variety, and variety may make people happier.\n\nThe practical point is that novelty works as a form of attention. A familiar route runs on autopilot, and a new one asks you to look. Seeing again is what makes a day feel like it happened. That also explains why the new thing can be small. What matters is that something unfamiliar has your eyes.\n\n## A bigger version\n\nSyk Houdeib taught English in Spain for nearly a decade, and by one account he liked the job but wanted a bigger challenge. At 40, in spring 2017, he set September 2018 as his deadline to leave teaching and began learning front-end development while still working full time.\n\nIt cost him. His GitHub activity dipped deeply through October after the new school year began; he had one hour of productive coding where he had planned a full day. Ten months in, he took a job as a junior front-end developer in Madrid. He went through five interview processes, received three offers, and chose the startup that promised mentorship. (This comes from a blog profile without primary sources, so treat the details as one telling of the story.)\n\nHis story shows the same thing at a larger scale. Learning something unfamiliar made him a beginner again, and beginners notice everything: what they don't know, who can teach them, which offer comes with mentorship. Novelty changed what he could see, and then what he could choose.\n\n## The honest catch\n\nNovelty has a price, and it isn't always pleasant. Houdeib's stalled October is the ordinary cost: new things are clumsy, slow, and sometimes discouraging. If you judge a new thing by how smoothly it goes, you'll quit early. Judge it by whether it made you pay attention. A badly cooked unfamiliar dish passes that test.\n\nNor does the link in the research mean you must overhaul your life. Variety in daily experience is the finding, and that is within reach on a Tuesday.\n\n## One small thing today\n\nBefore you leave the house, pick one habit that runs on autopilot and change a single detail. Get off a stop early and walk a different street. Order the item at the counter you've never tried. Eat lunch somewhere you've never sat.\n\nThen, that evening, write one sentence about something you noticed that you wouldn't have seen on the usual route. If you can't think of anything, change a different detail tomorrow.",
+  "sources": [
+    {
+      "title": "Career Change Stories: 5 People Who Pulled It Off",
+      "url": "https://traecta.com/blog/career-change-stories"
+    },
+    {
+      "title": "New and Diverse Experiences Linked to Enhanced Happiness, New Study Shows",
+      "url": "https://www.nyu.edu/about/news-publications/news/2020/may/new-and-diverse-experiences-linked-to-enhanced-happiness--new-st.html"
+    },
+    {
+      "title": "CNBC: Study: New experiences and scenery can boost your well-being",
+      "url": "https://www.cnbc.com/amp/2020/06/14/study-new-experiences-and-scenery-can-boost-your-well-being.html"
+    }
+  ],
+  "word_count": 544,
+  "item": {
+    "number": 52,
+    "title": "Try new things",
+    "body": "What is something you normally don’t do? Get out of your comfort zone to try something different. It can be something simple like taking a new bus route, trying a new food item, picking up a new hobby, or something bigger like studying in a different field, learning a new skill, and traveling to a new country. There are no limits (except whatever is illegal and morally wrong of course)!",
+    "subitems": [],
+    "id": "101-ways-to-live-your-life-to-the-fullest-052",
+    "source_title": "101 Ways To Live Your Life To The Fullest",
+    "source_url": "https://personalexcellence.co/blog/101-ways-to-live-your-life-to-the-fullest/",
+    "attribution": "Adapted from 101 Ways To Live Your Life To The Fullest by Personal Excellence (https://personalexcellence.co/blog/101-ways-to-live-your-life-to-the-fullest/)"
+  },
+  "prompt_version": "essay_v3",
+  "model": "claude-sonnet-5-5",
+  "research_model": "claude-haiku-5-5",
+  "research_notes": "## Career Change Stories: 5 People Who Pulled It Off | https://traecta.com/blog/career-change-stories\n- Situation: Syk Houdeib taught English in Spain for nearly a decade and liked the job, but wanted a bigger challenge.\n- Choice: At 40, in spring 2017, he set September 2018 as his deadline to leave teaching and began learning front-end development while still working full time.\n- Cost: His GitHub activity showed a deep dip through October after the new school year began; he had one hour of productive coding where he had planned a full day.\n- Outcome: Ten months in, he took a job as a junior front-end developer in Madrid. He entered five interview processes, received three offers, and chose the startup that promised mentorship.\n- Note: This is a blog, and the page gives no primary sources for these details.\n\n## New and Diverse Experiences Linked to Enhanced Happiness, New Study Shows | https://www.nyu.edu/about/news-publications/news/2020/may/new-and-diverse-experiences-linked-to-enhanced-happiness--new-st.html\n- Published in *Nature Neuroscience*. Catherine Hartley, NYU assistant professor of psychology, said: \"people feel happier when they have more variety in their daily routines—when they go to novel places and have a wider array of experiences.\"\n- Hartley said the results suggest \"a reciprocal link\" between novel, diverse daily experiences and subjective well-being.\n- The study was conducted before the COVID-19 pandemic, according to the researchers.\n\n## CNBC: Study: New experiences and scenery can boost your well-being | https://www.cnbc.com/amp/2020/06/14/study-new-experiences-and-scenery-can-boost-your-well-being.html\n- Researchers from New York University and the University of Miami found that having new, diverse experiences every day is linked to positive emotions and enhanced happiness.\n- The study tracked 132 people ages 18 to 31 in New York City and Miami for three to four months.\n- Conflict: Inverse reports 122 participants for the same study (https://www.inverse.com/mind-body/new-experiences-shape-mood-study). The study was correlational, so it shows a link, not cause.",
+  "variation": {
+    "length": 550,
+    "sections": [
+      "a real person's story (sourced)",
+      "why it works",
+      "how to apply it today"
+    ],
+    "use_headings": true,
+    "opening": "a vivid everyday situation the reader will recognize",
+    "tone": "calm and reflective",
+    "closing": "one small action to take today",
+    "angle": {
+      "name": "why it works",
+      "writer": "explain the psychological or practical reason this idea pays off: what actually changes, in a person or between people, when someone lives it",
+      "research": "a study (its actual finding, who ran it, and who or how many it studied) or an expert's explanation of why this idea works"
+    }
+  },
+  "warnings": [],
+  "api": {
+    "calls": [
+      {
+        "stage": "research",
+        "model": "claude-haiku-5-5",
+        "request_ids": [
+          "req_011Chdf7UAvZq66tpW1DCpM8"
+        ],
+        "input_tokens": 23373,
+        "output_tokens": 1504,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "web_searches": 2,
+        "model_served": "claude-haiku-5-5",
+        "estimated_cost_usd": 0.0231
+      },
+      {
+        "stage": "write",
+        "model": "claude-sonnet-5-5",
+        "request_ids": [
+          "req_011Chdf85KmypMvmzLe4FJQC"
+        ],
+        "input_tokens": 2347,
+        "output_tokens": 1232,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "web_searches": 0,
+        "model_served": "claude-sonnet-5-5",
+        "estimated_cost_usd": 0.017
+      }
+    ],
+    "web_searches": 2,
+    "estimated_cost_usd": 0.0401
+  },
+  "generated_at": "2026-12-02T22:05:49+00:00",
+  "date": "2026-12-03"
+}
