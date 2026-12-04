@@ -1,0 +1,84 @@
+{
+  "title": "The Dot in the Little Book",
+  "essay_markdown": "In 1726, at twenty, Benjamin Franklin sat down with a list of thirteen virtues and a plan to practice them. He later called it \"A bold and arduous project of arriving at moral perfection.\" Then he did something more interesting than writing the list: he made a small book and kept score. Each evening he went through it and put a dot next to every virtue he had broken that day.\n\nThe dots piled up. By his own account, his life fell short of his ideal in more than a dozen ways. He ate and drank too much. He talked too much about himself. He spent more money than he should have. The book did not flatter him. It showed him, nightly, the distance between who he said he was and who he had been since breakfast.\n\n## The price of writing it down\n\nA set of personal commandments is cheap to write and expensive to keep. \"Be kind to others\" costs nothing on paper. It starts costing when the kind choice is slower, or when it means saying something awkward to someone you'd rather keep comfortable.\n\nThe expense also comes from the principles competing with each other. Researchers Waytz, Dungan, and Young, in a 2013 paper in the *Journal of Experimental Social Psychology*, describe whistle-blowing as \"a tradeoff between two fundamental moral values – fairness and loyalty.\" Across five studies, they found that how people weigh those two values predicts whether they will speak up. Loyalty and group cohesiveness matter deeply to employees, so the tension is real for anyone who holds both.\n\nThat is the hidden cost. A list of good principles will eventually put two of them in conflict, and no wording on the page will settle it for you. \"Do no harm\" and \"be honest\" can point in opposite directions at the same dinner table. You will pay for whichever one you choose.\n\n## Why it is still worth it\n\nYou might conclude that commandments are naive, since life is messier than a list. But look at what Franklin's book did. It never produced perfection, and he admitted he never reached it. Yet he credited the discipline for most of his later success. The value was not in obeying the list flawlessly. It was in having a standard clear enough to be failed visibly.\n\nThat is the real case for commandments: they turn vague discomfort into information. Without a written principle, a lapse is just a mood, a faint sense that the day went sideways. With one, you can point to the exact place you drifted. And when two principles collide, having both written down lets you see the collision as a choice you are making deliberately rather than something that happened to you.\n\nSo pay attention to the cost, and don't treat it as a reason to skip the list. Expect a few commandments to cost you something. Expect to miss. Franklin's dots were not a verdict on him; they were the instrument working.\n\n## Today\n\nKeep the list short enough to remember, three to five lines. Write them in your notes app this morning, in plain words like \"Do no harm\" or \"Be kind to others.\"\n\nThen add one line under each: the situation most likely to tempt you to break it. For \"be kind,\" maybe it's the colleague who emails at 5:55 p.m. For \"be honest,\" maybe it's the question about a friend's plan.\n\nTonight, before bed, take two minutes and borrow Franklin's method. Put a dot next to any commandment you broke. If two of them collided today, write one sentence on which you chose and why. Don't fix anything yet. Just let the dots tell you what your principles actually cost.",
+  "sources": [
+    {
+      "title": "Benjamin Franklin's 13 virtues, tracked in a small book",
+      "url": "https://www.cnn.com/2018/03/01/health/13-virtues-wisdom-project/index.html"
+    },
+    {
+      "title": "Whistleblowing as a fairness–loyalty trade-off (Waytz, Dungan & Young, 2013)",
+      "url": "https://moralitylab.bc.edu/wp-content/uploads/sites/192/2011/10/DunganWaytzYoung_2015.pdf"
+    }
+  ],
+  "word_count": 605,
+  "item": {
+    "number": 15,
+    "title": "Set your life commandments",
+    "body": "Define your personal commandments to live your best life, such as “Do no harm” and “Be kind to others.” What adages and principles do you want to follow in your life?",
+    "subitems": [],
+    "related_read": "101 Life Principles To Live By Daily",
+    "id": "101-ways-to-live-your-life-to-the-fullest-015",
+    "source_title": "101 Ways To Live Your Life To The Fullest",
+    "source_url": "https://personalexcellence.co/blog/101-ways-to-live-your-life-to-the-fullest/",
+    "attribution": "Adapted from 101 Ways To Live Your Life To The Fullest by Personal Excellence (https://personalexcellence.co/blog/101-ways-to-live-your-life-to-the-fullest/)"
+  },
+  "prompt_version": "essay_v3",
+  "model": "claude-sonnet-5-5",
+  "research_model": "claude-haiku-5-5",
+  "research_notes": "## Benjamin Franklin's 13 virtues, tracked in a small book | https://www.cnn.com/2018/03/01/health/13-virtues-wisdom-project/index.html\n- In 1726, at age 20, Franklin began a list of 13 virtues and a method for practicing them, according to a summary of his system that gives the same 1726 date, and he continued the practice in some form for more than fifty years.\n- Franklin described the project in his autobiography as \"A bold and arduous project of arriving at moral perfection\".\n- He found that his life fell short of his ideal in more than a dozen areas, including eating and drinking too much, talking too much about himself, and spending more money than he should.\n- He focused on one virtue per week and every 13 weeks, the cycle repeated itself.\n- Each evening he evaluated himself and placed a dot next to each virtue he had violated.\n- The cost: Franklin admitted he never reached perfection, but he credited the discipline for most of his later success.\n\n## Whistleblowing as a fairness–loyalty trade-off (Waytz, Dungan & Young, 2013) | https://moralitylab.bc.edu/wp-content/uploads/sites/192/2011/10/DunganWaytzYoung_2015.pdf\n- The authors (Waytz, Dungan, Young) published in the Journal of Experimental Social Psychology in 2013; they present five studies showing that how people trade off fairness versus loyalty predicts their willingness to blow the whistle.\n- Whistle-blowing represents a tradeoff between two fundamental moral values – fairness and loyalty.\n- Loyalty and group cohesiveness are core values to employees, so the tension is real for people who hold both.\n- Gap: I did not find a well-documented individual whose story shows the personal cost of a principled choice. The search returned only an anonymous blog post and general research, which I did not use. A named case with dates and outcomes would need a further search.",
+  "variation": {
+    "length": 650,
+    "sections": [
+      "a real person's story (sourced)",
+      "the cost or tension",
+      "how to apply it today"
+    ],
+    "use_headings": true,
+    "opening": "a short scene or moment from a real person's life",
+    "tone": "practical and direct",
+    "closing": "one small action to take today",
+    "angle": {
+      "name": "the cost or tension",
+      "writer": "be honest about what living this idea really costs, or what it competes with, and show why it is still worth it",
+      "research": "a story of a real person for whom living this idea had a real cost or meant a hard trade-off"
+    }
+  },
+  "warnings": [],
+  "api": {
+    "calls": [
+      {
+        "stage": "research",
+        "model": "claude-haiku-5-5",
+        "request_ids": [
+          "req_011ChfpY46LSJHJRUNwJyh9d"
+        ],
+        "input_tokens": 34856,
+        "output_tokens": 2411,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "web_searches": 2,
+        "model_served": "claude-haiku-5-5",
+        "estimated_cost_usd": 0.0247
+      },
+      {
+        "stage": "write",
+        "model": "claude-sonnet-5-5",
+        "request_ids": [
+          "req_011ChfpYzZXXxqR3AdTnhGYW"
+        ],
+        "input_tokens": 2182,
+        "output_tokens": 1246,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "web_searches": 0,
+        "model_served": "claude-sonnet-5-5",
+        "estimated_cost_usd": 0.0168
+      }
+    ],
+    "web_searches": 2,
+    "estimated_cost_usd": 0.0415
+  },
+  "generated_at": "2026-12-04T01:30:42+00:00",
+  "date": "2026-12-04"
+}
