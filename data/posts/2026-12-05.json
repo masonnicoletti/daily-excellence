@@ -1,0 +1,88 @@
+{
+  "title": "The Price of Believing It Can Be Done",
+  "essay_markdown": "You're standing at the counter when the barista hands you the wrong drink. Or a colleague's email lands with a tone you can't quite read. In the half-second before you respond, you pick a story: they were careless, or they were rushed. The second story costs you something. It asks you to stay open when you'd rather be sure.\n\nThat cost is real, and it's easy to miss in an idea as gentle as \"give people the benefit of the doubt.\" Trust isn't free. You pay for it in effort, in exposure, and sometimes in what it competes with.\n\nConsider Nicholas Winton. In December 1938 he was planning a skiing holiday when his friend Martin Blake, a British relief worker, invited him to Prague instead. Working from a hotel room, Winton set up an unofficial rescue operation: contacting British officials, securing entry permits, arranging foster homes in the UK. Between March and August 1939, he organised eight trains that carried 669 children out of danger.\n\nHis daughter Barbara Winton, in her book *One Life*, says he was warned it was close to impossible, yet he believed that if \"it's not impossible, there must be a way to do it.\" That is trust in its working form: a baseline assumption that people, officials included, can be moved toward doing right, and that a door that looks shut may not be locked.\n\nThe costs were also real. Barbara Winton writes that she wanted to show how her father could separate his emotions from his actions. It helped him face the war's dire challenges but was not so beneficial to his family relations. He told no one, not even his wife, about his efforts. And a ninth train, which left in September 1939, never reached safety for many of its children, because war was declared and all transports from Prague stopped. Vera Gissing, one of those rescued, later said: \"Nobody knew who had masterminded our rescue.\"\n\nNone of this makes trust a bad bargain. It shows what the bargain is. Believing in people means accepting that you will sometimes be let down, and that the work it inspires may ask for more than is comfortable. The alternative is to protect yourself with suspicion, which feels safe but quietly closes off whatever good might have happened. Winton's trust was never naive; he worked with permits, paperwork, and foster families, not wishful thinking. Trust that holds up is trust with structure around it. That's how you honor the idea's other half, not letting people take advantage of you: you extend belief and keep your checks.\n\nSo make the cost small and deliberate. Today, the first time someone's behavior irritates you, pause and write one sentence on your phone naming a plausible, lacking-something reason for it: they're overwhelmed, they didn't know, they're short on sleep. Then respond as if that sentence were true. If it turns out not to be, you'll have lost a few minutes of irritation and kept your decency, and you can still set a boundary afterward.",
+  "sources": [
+    {
+      "title": "Sir Nicholas Winton: trust and rescue",
+      "url": "https://nicholaswinton.org/sir-nicholas-winton/"
+    },
+    {
+      "title": "One Life: The True Story of Sir Nicholas Winton and the Prague Kindertransport",
+      "url": "https://www.jewishbookcouncil.org/book/one-life-the-true-story-of-sir-nicholas-winton-and-the-prague-kindertransport"
+    },
+    {
+      "title": "Nicholas Winton",
+      "url": "https://www.holocaust.org.uk/nicholas-winton"
+    }
+  ],
+  "word_count": 504,
+  "item": {
+    "number": 94,
+    "title": "Be Trusting",
+    "body": "Always give others the benefit of the doubt. No matter what you think, the baseline intention of people is usually good. No one deliberately does something to harm others. When they do, it usually comes from a place of lack, not out of sheer malicious intent. At the same time, don’t let others take advantage of you.",
+    "subitems": [],
+    "related_read": "How To Be a Good Friend Without Others Taking Advantage of You",
+    "id": "101-ways-to-be-a-better-person-094",
+    "source_title": "101 Ways To Be a Better Person",
+    "source_url": "https://personalexcellence.co/blog/101-ways-to-be-a-better-person/",
+    "attribution": "Adapted from 101 Ways To Be a Better Person by Personal Excellence (https://personalexcellence.co/blog/101-ways-to-be-a-better-person/)"
+  },
+  "prompt_version": "essay_v3",
+  "model": "claude-sonnet-5-5",
+  "research_model": "claude-haiku-5-5",
+  "research_notes": "## Sir Nicholas Winton: trust and rescue | https://nicholaswinton.org/sir-nicholas-winton/\n- Situation: In December 1938, Winton was planning a skiing holiday when his friend Martin Blake, a British relief worker, invited him to visit Prague instead.\n- Choice: Working from a hotel room in Prague, Winton established an unofficial rescue operation, contacting British officials, securing entry permits, and arranging foster homes in the UK.\n- Result: Between March and August 1939, Winton successfully organised the evacuation of eight trains, saving 669 children from near-certain death in the Holocaust.\n\n## One Life: The True Story of Sir Nicholas Winton and the Prague Kindertransport | https://www.jewishbookcouncil.org/book/one-life-the-true-story-of-sir-nicholas-winton-and-the-prague-kindertransport\n- Author: Barbara Winton, his daughter, The author, Barbara Winton, is his daughter.\n- Belief: Though he was warned it was an almost impossible task, he believed that if \"it's not impossible, there must be a way to do it.\"\n- Cost to family: the book says Winton writes that she wanted to show how her father could separate his emotions from his actions — a quality that helped him face the dire challenges of war, but that was not so beneficial to his family relations.\n- Cost of the work: He took on another \"impossible\" task after the war: supervising the liquidation of goods that the Nazis confiscated from Jews in the death camps.\n- Reunion: One of the rescued, Vera Gissing, said: \"Nobody knew who had masterminded our rescue.\"\n\n## Nicholas Winton | https://www.holocaust.org.uk/nicholas-winton\n- Winton had not told anyone, not even his wife, about his extraordinary rescue efforts before the outbreak of the Second World War.\n- Many children who were on board this train in September 1939 never made it to safety as war was declared and all transports from Prague stopped.\nGap: The searches for a second real person whose trust carried a documented cost returned only anonymous blog posts and a fictional donor (\"Sarah\"). None met the sourcing standard, so I included none. Winton's own cost (family strain, the cancelled final train) is the trade-off the essay can use.",
+  "variation": {
+    "length": 450,
+    "sections": [
+      "a real person's story (sourced)",
+      "the cost or tension",
+      "how to apply it today"
+    ],
+    "use_headings": false,
+    "opening": "a vivid everyday situation the reader will recognize",
+    "tone": "warm and gentle",
+    "closing": "one small action to take today",
+    "angle": {
+      "name": "the cost or tension",
+      "writer": "be honest about what living this idea really costs, or what it competes with, and show why it is still worth it",
+      "research": "a story of a real person for whom living this idea had a real cost or meant a hard trade-off"
+    }
+  },
+  "warnings": [],
+  "api": {
+    "calls": [
+      {
+        "stage": "research",
+        "model": "claude-haiku-5-5",
+        "request_ids": [
+          "req_011ChhuCpvd6JKJRq54KBoV4"
+        ],
+        "input_tokens": 30523,
+        "output_tokens": 2054,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "web_searches": 2,
+        "model_served": "claude-haiku-5-5",
+        "estimated_cost_usd": 0.0241
+      },
+      {
+        "stage": "write",
+        "model": "claude-sonnet-5-5",
+        "request_ids": [
+          "req_011ChhuDeJBxpPfc6Pe5dtcH"
+        ],
+        "input_tokens": 2341,
+        "output_tokens": 1096,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "web_searches": 0,
+        "model_served": "claude-sonnet-5-5",
+        "estimated_cost_usd": 0.0156
+      }
+    ],
+    "web_searches": 2,
+    "estimated_cost_usd": 0.0397
+  },
+  "generated_at": "2026-12-05T03:53:02+00:00",
+  "date": "2026-12-05"
+}
