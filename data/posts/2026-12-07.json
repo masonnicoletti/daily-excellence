@@ -1,0 +1,84 @@
+{
+  "title": "The Quip on the Blackboard",
+  "essay_markdown": "The slogan \"follow your passion,\" which now sounds like ancient wisdom, traces back to a quip jotted on a blackboard. Cal Newport writes that in 1968 Richard Bolles, an Episcopal priest from San Francisco, was in a meeting when the line took shape. It later anchored Bolles's 1970 guide, *What Color Is My Parachute?*, whose premise was a radical notion at the time. Newport notes that people now ask the parachute question with confidence that answering it holds the answer to The Good Life.\n\nThat origin matters because it changes what you think you're being asked to do. A blackboard quip is a prompt, a place to begin a conversation. It was never a promise that the right answer would arrive fully formed, with a paycheck attached. When you hear \"quit your job and pursue your passion,\" you may be hearing a slogan stretched far past the thing it was built to carry.\n\nConsider Paul Gauguin. According to the Copenhagen Post, he was a highly paid stockbroker who carved, drew and painted in his spare time and bought Impressionist work by Pissarro and Cézanne. After the 1882 French market crash cost him his job, he treated the loss as a gain, since it would let him \"paint every day.\" The cost was real. His wife saw the decision as \"selfish.\" Dealers wouldn't take his work, so he took a low-income sales job he found humiliating. Eventually his in-laws pressured his wife to leave him.\n\nGauguin's story doesn't show that passion is a bad guide, and it isn't a verdict on his private choices. It shows what the slogan leaves out: his passion had already been practiced for years before the crash. He was carving, drawing, painting and collecting while the salary still came in. He knew what he wanted because he had been doing it, not because he had located it by thinking.\n\nSo the useful reading of the old quip is that passion is something you test through practice, and the quitting comes after. The idea of leaving a passionless job when you're ready deserves weight on that last word. Ready means you have evidence from your own hours, not just a feeling in the shower. It may also mean you've counted what the leap costs the people who share your life, because they pay it too.\n\nThat turns the big question into a small one. You don't need to know the shape of your whole career today. You only need to find out whether the thing you imagine loving survives contact with a Tuesday.\n\nTonight, set a timer for thirty minutes and spend it on the work you'd want to do full-time: write the pages, sketch the design, draft the business plan. Afterward, write one sentence on whether you wanted to stop or keep going. Do the same tomorrow, and let a few weeks of sentences tell you what a slogan can't.",
+  "sources": [
+    {
+      "title": "The grumpy genius who grimaced in the company of the Danes",
+      "url": "https://cphpost.dk/2016-04-24/business-education/the-grumpy-genius-who-grimaced-in-the-company-of-the-danes/"
+    },
+    {
+      "title": "The Passion Trap: How the Search for Your Life's Work is Making Your Working Life Miserable - Cal Newport",
+      "url": "https://calnewport.com/the-passion-trap-how-the-search-for-your-lifes-work-is-making-your-working-life-miserable/"
+    }
+  ],
+  "word_count": 484,
+  "item": {
+    "number": 25,
+    "title": "Turn your passion into your career",
+    "body": "Then, pursue it. Stop working in a job you feel passionless about. Quit your job when you are ready to pursue your passion full-time.",
+    "subitems": [],
+    "related_read": "How To Pursue Your Passion (series)",
+    "id": "101-ways-to-live-your-life-to-the-fullest-025",
+    "source_title": "101 Ways To Live Your Life To The Fullest",
+    "source_url": "https://personalexcellence.co/blog/101-ways-to-live-your-life-to-the-fullest/",
+    "attribution": "Adapted from 101 Ways To Live Your Life To The Fullest by Personal Excellence (https://personalexcellence.co/blog/101-ways-to-live-your-life-to-the-fullest/)"
+  },
+  "prompt_version": "essay_v3",
+  "model": "claude-sonnet-5-5",
+  "research_model": "claude-haiku-5-5",
+  "research_notes": "## The grumpy genius who grimaced in the company of the Danes | https://cphpost.dk/2016-04-24/business-education/the-grumpy-genius-who-grimaced-in-the-company-of-the-danes/\n- Setting: While working as a highly-paid stockbroker, he began to pursue his artistic interests, carving, drawing and painting in his spare time and purchasing Impressionistic art by artists such as Pissarro and Cézanne.\n- Choice: After the 1882 French market crash cost him his job, he treated the loss as a gain, since it would let him \"paint every day\" (Gauguin lost his job, which he saw as a positive occurrence).\n- Cost to family: His wife saw this as a \"selfish\" decision. Dealers would not take his work, so Gauguin secured himself a job as a sales representative, a low-income position that he found humiliating.\n- What changed: Gauguin was forced to leave when his wife's benefactor threatened to stop her payments to his family if he didn't leave the country. His in-laws then pressured his wife to leave him.\n\n## The Passion Trap: How the Search for Your Life's Work is Making Your Working Life Miserable - Cal Newport | https://calnewport.com/the-passion-trap-how-the-search-for-your-lifes-work-is-making-your-working-life-miserable/\n- Origin point: The \"follow your passion\" idea traces to a 1970 guide. In 1968, Richard Bolles, an Episcopal priest from San Francisco, was in a meeting when ... The post says the guide's premise was a radical notion at that time.\n- Newport argues the idea has a surprisingly humble origin. He describes it as a quip jotted down on a blackboard that later became the core principle guiding thinking about work.\n- Context: Bolles's guide was titled *What Color Is My Parachute?*, and the post notes people now ask that question confident that answering this question holds the answer to The Good Life.",
+  "variation": {
+    "length": 450,
+    "sections": [
+      "a real person's story (sourced)",
+      "where it comes from",
+      "how to apply it today"
+    ],
+    "use_headings": false,
+    "opening": "a surprising fact or research finding",
+    "tone": "calm and reflective",
+    "closing": "one small action to take today",
+    "angle": {
+      "name": "where it comes from",
+      "writer": "trace the idea to its roots in a tradition, a thinker, or history, and show what that origin adds to how the reader can practice it today",
+      "research": "a credible source on the origin or history of this idea (a tradition, a thinker, or a historical moment)"
+    }
+  },
+  "warnings": [],
+  "api": {
+    "calls": [
+      {
+        "stage": "research",
+        "model": "claude-haiku-5-5",
+        "request_ids": [
+          "req_011ChmgbnCoVxFMZnmpri1my"
+        ],
+        "input_tokens": 28174,
+        "output_tokens": 2842,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "web_searches": 2,
+        "model_served": "claude-haiku-5-5",
+        "estimated_cost_usd": 0.0242
+      },
+      {
+        "stage": "write",
+        "model": "claude-sonnet-5-5",
+        "request_ids": [
+          "req_011ChmgcpRnE3Tm1zNy2y9Um"
+        ],
+        "input_tokens": 2188,
+        "output_tokens": 1054,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "web_searches": 0,
+        "model_served": "claude-sonnet-5-5",
+        "estimated_cost_usd": 0.0149
+      }
+    ],
+    "web_searches": 2,
+    "estimated_cost_usd": 0.0391
+  },
+  "generated_at": "2026-12-07T03:50:10+00:00",
+  "date": "2026-12-07"
+}
