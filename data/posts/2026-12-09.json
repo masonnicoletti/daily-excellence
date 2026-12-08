@@ -1,0 +1,87 @@
+{
+  "title": "The Letter You Were Never Sent",
+  "essay_markdown": "Country singer Brad Paisley wrote \"Letter to Me\" because of a request that wasn't even addressed to him. In 2007, his wife, Kimberly Williams-Paisley, was asked to contribute to a book called What I Know Now: Letters to My Younger Self, and the assignment lit a fire in him. He took the same question and turned it into a song.\n\nThat's worth noticing: the question travels. One person answers it, and someone else in the room starts composing their own reply. Some say the practice itself echoes Rilke's Letters to a Young Poet, in which an older writer answers a younger one. That link comes from a copywriting company's blog and I can't confirm it, but the shape fits. In that form, advice flows backward through time, from someone who has lived a bit to someone who is about to.\n\nHere is what that shape adds. Rilke's book works because the young poet writes first. He's asking, and the older voice answers. Most of us do the reverse with our younger selves: we skip the asking and go straight to lecturing. \"Work harder. Worry less.\" The advice comes out generic because we never listened to what the kid was actually struggling with.\n\nConsider Simone Manuel. She excelled at swimming early and was placed in training groups with much older children, which fed her doubts and her sense of not fully belonging. At 12, she ignored the inner voice urging her to quit. She went on to become an Olympic champion and the first Black woman to win an individual gold medal in the sport. Imagine what a letter to that twelve-year-old would need to say. Not \"believe in yourself.\" It would need to name the exact thing: the feeling of being the smallest one in the pool, and the fact that the voice saying you don't belong is not a forecast.\n\nSo the real insight is that good advice to your younger self begins with a question from them. Before you write a word of counsel, let the younger you speak first. What were they afraid of at that age? What were they quietly deciding? Your advice should answer that, not the vague category of \"mistakes.\"\n\nIt also protects you from a trap: using the letter to condemn who you were. Answering a question is kinder than issuing a verdict. The younger you was doing their best with what they knew, and a good reply respects that.\n\nSo today, before your first coffee scroll or after it, pick one age when something was hard: twelve, nineteen, twenty-six. On your phone's notes app, write the question that person would have asked, in their voice, in one sentence. Then write a three-sentence answer addressed to that specific worry. Stop there. You're not writing a memoir; you're answering one letter, and you may find you needed the reply yourself.",
+  "sources": [
+    {
+      "title": "Letter to Me",
+      "url": "https://en.wikipedia.org/wiki/Letter_to_Me"
+    },
+    {
+      "title": "A Letter to My Younger Self",
+      "url": "https://www.awai.com/2018/12/a-letter-to-my-younger-self/"
+    },
+    {
+      "title": "Simone Manuel's letter to her younger self",
+      "url": "https://wordsforlife.org.uk/zone-in/activities/write-a-letter-to-your-younger-self/"
+    }
+  ],
+  "word_count": 476,
+  "item": {
+    "number": 18,
+    "title": "What advice would you give to your younger self?",
+    "body": "",
+    "subitems": [],
+    "id": "101-questions-to-ask-yourself-in-life-018",
+    "source_title": "101 Questions To Ask Yourself in Life",
+    "source_url": "https://personalexcellence.co/blog/101-questions/",
+    "attribution": "Adapted from 101 Questions To Ask Yourself in Life by Personal Excellence (https://personalexcellence.co/blog/101-questions/)"
+  },
+  "prompt_version": "essay_v3",
+  "model": "claude-sonnet-5-5",
+  "research_model": "claude-haiku-5-5",
+  "research_notes": "## Simone Manuel's letter to her younger self | https://wordsforlife.org.uk/zone-in/activities/write-a-letter-to-your-younger-self/\n- Situation: She excelled at swimming early and was placed in training groups with much older children, which fed her doubts and her sense of not fully belonging.\n- Choice: At 12, she ignored the inner voice urging her to quit swimming.\n- Outcome: She is now an Olympic champion and the first Black woman to win an individual gold medal in the sport.\n- Limits: The page gives no dates for the training period or race results, and it does not name the event. The writer should verify those details in a fuller account before using them.\n\n## Letter to Me | https://en.wikipedia.org/wiki/Letter_to_Me\n- Origin point: Paisley was inspired to write \"Letter to Me\" after his wife, Kimberly Williams-Paisley, was asked in 2007 to write for a book entitled What I Know Now: Letters to My Younger Self.\n- The page is a secondary source, and it covers a country song rather than the idea itself. It does not trace the older roots of the practice, so the writer should check the 2007 book directly.\n\n## A Letter to My Younger Self | https://www.awai.com/2018/12/a-letter-to-my-younger-self/\n- Origin claim: The idea was inspired by the famous Rilke's Letters to a Young Poet, according to a copywriting training company's blog.\n- This source comes from a commercial training site, so treat the claim as unverified. The writer should confirm the link to Rilke's book in a primary or scholarly source.",
+  "variation": {
+    "length": 450,
+    "sections": [
+      "a real person's story (sourced)",
+      "where it comes from",
+      "how to apply it today"
+    ],
+    "use_headings": false,
+    "opening": "a surprising fact or research finding",
+    "tone": "energetic and rallying",
+    "closing": "one small action to take today",
+    "angle": {
+      "name": "where it comes from",
+      "writer": "trace the idea to its roots in a tradition, a thinker, or history, and show what that origin adds to how the reader can practice it today",
+      "research": "a credible source on the origin or history of this idea (a tradition, a thinker, or a historical moment)"
+    }
+  },
+  "warnings": [],
+  "api": {
+    "calls": [
+      {
+        "stage": "research",
+        "model": "claude-haiku-5-5",
+        "request_ids": [
+          "req_011Chq4YcHjkKCJobUraHdE4"
+        ],
+        "input_tokens": 44602,
+        "output_tokens": 1508,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "web_searches": 2,
+        "model_served": "claude-haiku-5-5",
+        "estimated_cost_usd": 0.0252
+      },
+      {
+        "stage": "write",
+        "model": "claude-sonnet-5-5",
+        "request_ids": [
+          "req_011Chq4ZGD2f7LVuSQTNn5Me"
+        ],
+        "input_tokens": 2032,
+        "output_tokens": 988,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "web_searches": 0,
+        "model_served": "claude-sonnet-5-5",
+        "estimated_cost_usd": 0.0139
+      }
+    ],
+    "web_searches": 2,
+    "estimated_cost_usd": 0.0391
+  },
+  "generated_at": "2026-12-08T22:39:39+00:00",
+  "date": "2026-12-09"
+}
