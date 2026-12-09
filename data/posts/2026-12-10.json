@@ -1,0 +1,87 @@
+{
+  "title": "Your Top Priority Is Probably Not Urgent",
+  "essay_markdown": "**The thing that matters most to you right now is almost certainly not the thing currently yelling at you.**\n\nThat's an old observation, and it has a pleasingly murky pedigree. In August 1954, President Eisenhower addressed the Second Assembly of the World Council of Churches on the Northwestern University campus in Evanston, Illinois. He drew a distinction between the urgent and the important, and he introduced it as a borrowed line, credited to an unnamed former college president. People love to name that president as Northwestern's J. Roscoe Miller, but Miller was the sitting president in 1954, and Eisenhower spoke of a former one. So the most famous productivity distinction of the century starts with a man quoting someone whose name nobody wrote down.\n\n## A grid arrives late\n\nThe tidy four-box matrix everyone pins to Eisenhower came later. Stephen Covey turned the distinction into the grid in his 1989 book *The 7 Habits of Highly Effective People*.\n\nThat order of events is useful. The original idea wasn't a template. It was a warning, handed along from speaker to speaker: the loud things and the weighty things are different things, and they rarely arrive together. Phones, inboxes and other people's emergencies are urgent by design. Your health, your marriage, the book you want to write, the skill you want to build: these wait politely and never ring.\n\nSo when you ask \"What is my top priority, and what am I doing about it?\", the second half is the real test. If your answer to the first is something quiet, and your answer to the second is \"nothing, but I answered 41 emails,\" you've found the gap.\n\n## Catching the quiet one\n\nA fair objection: sometimes the urgent thing really is important. A sick child, a deadline that pays the rent. Absolutely. The point isn't to ignore fires. It's to notice when fire-fighting has become your whole day, because the important thing never becomes urgent until it's a crisis, such as the neglected checkup or the friendship that has gone silent.\n\nA popular story has Warren Buffett telling his pilot to list 25 priorities, circle five, and treat the rest as an avoid-at-all-cost list. It's a nice story, but one writer argues it likely never happened, so enjoy it as a parable rather than a fact. Its shape is still handy: a priority only counts if something else pays for it.\n\n## Today\n\nBefore you open any messages, write your top priority on a sticky note. Then write one action under 30 minutes that moves it forward, and schedule it for a specific time today, say 10:00 a.m., with a door closed if you have one.\n\nThen pick one urgent-feeling thing you'll let wait until after that.\n\nThe important thing is shy. Book it a table.",
+  "sources": [
+    {
+      "title": "The Eisenhower Matrix: Urgent vs Important, Explained",
+      "url": "https://www.hoernerco.com/guides/eisenhower-matrix"
+    },
+    {
+      "title": "The Eisenhower Matrix: How It Works, and the Quote He Never Wrote",
+      "url": "https://templacity.com/remarkable/eisenhower-matrix/"
+    },
+    {
+      "title": "Warren Buffett's 5/25 Rule is a Fake",
+      "url": "https://www.alexhyett.com/5-25-rule/"
+    }
+  ],
+  "word_count": 455,
+  "item": {
+    "number": 39,
+    "title": "What is the top priority in your life right now?",
+    "body": "What are you doing about it?",
+    "subitems": [],
+    "id": "101-questions-to-ask-yourself-in-life-039",
+    "source_title": "101 Questions To Ask Yourself in Life",
+    "source_url": "https://personalexcellence.co/blog/101-questions/",
+    "attribution": "Adapted from 101 Questions To Ask Yourself in Life by Personal Excellence (https://personalexcellence.co/blog/101-questions/)"
+  },
+  "prompt_version": "essay_v3",
+  "model": "claude-sonnet-5-5",
+  "research_model": "claude-haiku-5-5",
+  "research_notes": "## Warren Buffett's 5/25 Rule is a Fake | https://www.alexhyett.com/5-25-rule/\n- Mike Flint was Buffett's pilot, and the widely shared story has him asking Buffett for advice on becoming successful. Buffett asked him to write down his 25 top professional priorities, with the top priorities at the top. Once Mike had written them down, Warren told him to circle the top 5.\n- Flint's answer was that he would focus his attention on the top 5 on his A-List. Buffett's reply, as usually quoted: \"Everything you didn't circle just became your Avoid-At-All-Cost list\".\n- Caveat: the author argues the exchange likely never happened. This is a nice story but unfortunately, as with a lot of things on the internet, it didn't actually happen. Treat the Flint details as unverified.\n\n## The Eisenhower Matrix: Urgent vs Important, Explained | https://www.hoernerco.com/guides/eisenhower-matrix\n- The idea traces to a 1954 speech in which Eisenhower gave the distinction between urgent and important, attributing it to an unnamed former college president.\n- The popular claim that the source was Northwestern's J. Roscoe Miller is disputed. Miller was the sitting president in 1954, and Eisenhower spoke of a former one.\n- The grid came later. It was Stephen Covey who turned the urgent-important distinction into the four-quadrant matrix, in his 1989 book The 7 Habits of Highly Effective People.\n\n## The Eisenhower Matrix: How It Works, and the Quote He Never Wrote | https://templacity.com/remarkable/eisenhower-matrix/\n- The setting: his address to the Second Assembly of the World Council of Churches, delivered on the Northwestern University campus in Evanston, Illinois, on 19 August 1954.\n- In the transcript, he introduces the line as a borrowed one, which is why the attribution to a former president matters.",
+  "variation": {
+    "length": 450,
+    "sections": [
+      "a real person's story (sourced)",
+      "where it comes from",
+      "how to apply it today"
+    ],
+    "use_headings": true,
+    "opening": "a bold one-sentence claim",
+    "tone": "playful and light",
+    "closing": "a short, memorable line",
+    "angle": {
+      "name": "where it comes from",
+      "writer": "trace the idea to its roots in a tradition, a thinker, or history, and show what that origin adds to how the reader can practice it today",
+      "research": "a credible source on the origin or history of this idea (a tradition, a thinker, or a historical moment)"
+    }
+  },
+  "warnings": [],
+  "api": {
+    "calls": [
+      {
+        "stage": "research",
+        "model": "claude-haiku-5-5",
+        "request_ids": [
+          "req_011Chs3EMdaNpfxNLReJLgz9"
+        ],
+        "input_tokens": 33111,
+        "output_tokens": 3025,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "web_searches": 2,
+        "model_served": "claude-haiku-5-5",
+        "estimated_cost_usd": 0.0248
+      },
+      {
+        "stage": "write",
+        "model": "claude-sonnet-5-5",
+        "request_ids": [
+          "req_011Chs3FWXtSbz4ZMstYsiPe"
+        ],
+        "input_tokens": 2173,
+        "output_tokens": 1045,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "web_searches": 0,
+        "model_served": "claude-sonnet-5-5",
+        "estimated_cost_usd": 0.0148
+      }
+    ],
+    "web_searches": 2,
+    "estimated_cost_usd": 0.0396
+  },
+  "generated_at": "2026-12-09T23:43:42+00:00",
+  "date": "2026-12-10"
+}
