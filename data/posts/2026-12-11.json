@@ -1,0 +1,87 @@
+{
+  "title": "You Already Know Enough to Teach",
+  "essay_markdown": "\"Feynman has never taught an undergraduate course.\" That was the objection a colleague raised, according to physicist Matthew Sands in *Physics Today*, when Sands proposed bringing Richard Feynman into Caltech's freshman physics reform. The colleague added that Feynman \"wouldn't know how to speak to freshmen.\"\n\n## The Reluctant Experiment\n\nCaltech's faculty was worried about its introductory courses. Feynman agreed to give the course, though only once. Even he called the lectures \"essentially an experiment,\" and in his preface he said he was \"pessimistic\" about reaching all his students. He started with no teaching credential for this audience and no certainty it would work. Caltech recorded each lecture and photographed each blackboard drawing, and the lectures, delivered over several years, became a textbook.\n\nNotice what he did. He stood up and explained what he knew to people who didn't know it yet. The title came later, if at all.\n\n## The Title Was Never the Point\n\nMost of us quietly believe teaching is a job: a certificate, a classroom, a syllabus. So we wait until we're credentialed, or confident, or asked. Meanwhile the thing we're good at stays in our heads.\n\nThe research points the other way. The British Psychological Society's Research Digest reports that the learning benefit comes from the act of explaining, not from a title. A study led by Aloysius Wei Lun Koh found that the benefit \"works but only when the teaching involves retrieving the taught materials.\"\n\nRead that closely, because it sharpens the idea. Teaching makes you better when you pull the knowledge out of your own head and put it into words, without peeking at your notes. Handing someone a link or a book doesn't count. Standing next to them and explaining it does. The digest also notes that researchers still debate exactly why this works, so treat it as a strong pattern, not a law.\n\nSo the truer version of \"be a teacher\" is this: you don't need permission to teach, but you do need to explain from memory. The explaining is what sharpens you, and the gaps it exposes show you what you only thought you understood.\n\n## What To Do Today\n\nPick one thing you're good at: a spreadsheet formula, a sourdough starter, a way to calm a nervous presenter. Before lunch, offer it to one person. Say, \"Want me to show you how I do this?\"\n\nThen close the tab and put away your notes. Explain it out loud, start to finish, from memory. Where you stumble, write down the gap on your phone. Tonight, fill that gap in.\n\nYou'll feel unqualified. Feynman's own colleagues doubted he could speak to freshmen, and he did it anyway, calling it an experiment. Borrow that word. You aren't announcing a career change; you're running a small test.\n\nThat colleague's objection, \"Feynman has never taught an undergraduate course,\" was true right up until the day it wasn't. Every teacher starts as someone who has never done it. Yours is a sentence away: \"Let me show you.\"",
+  "sources": [
+    {
+      "title": "Capturing the Wisdom of Feynman",
+      "url": "https://physicstoday.aip.org/features/capturing-the-wisdom-of-feynman"
+    },
+    {
+      "title": "The Feynman Lectures on Physics",
+      "url": "https://en.wikipedia.org/wiki/The_Feynman_Lectures_on_Physics"
+    },
+    {
+      "title": "Learning by teaching others is extremely effective",
+      "url": "https://www.bps.org.uk/research-digest/learning-teaching-others-extremely-effective"
+    }
+  ],
+  "word_count": 485,
+  "item": {
+    "number": 93,
+    "title": "Be a Teacher",
+    "body": "You don’t have to be a teacher by title. The very act of sharing knowledge with someone is teaching in itself. By teaching others, we become better. What are things that you’re good at? Share the knowledge with other people. Start by doing it informally, and soon formally teaching others will be second nature to you.",
+    "subitems": [],
+    "id": "101-ways-to-be-a-better-person-093",
+    "source_title": "101 Ways To Be a Better Person",
+    "source_url": "https://personalexcellence.co/blog/101-ways-to-be-a-better-person/",
+    "attribution": "Adapted from 101 Ways To Be a Better Person by Personal Excellence (https://personalexcellence.co/blog/101-ways-to-be-a-better-person/)"
+  },
+  "prompt_version": "essay_v3",
+  "model": "claude-sonnet-5-5",
+  "research_model": "claude-haiku-5-5",
+  "research_notes": "## Physics Today, \"Capturing the Wisdom of Feynman\" | https://physicstoday.aip.org/features/capturing-the-wisdom-of-feynman\n- Physicist Matthew Sands recalls that he and Richard Feynman were friends from Los Alamos, and that Sands asked Feynman to help reform the Caltech physics curriculum, which they then persuaded the faculty to adopt.\n- Feynman's first undergraduate lectures were a reluctant move. Sands recalls a colleague objecting: \"Feynman has never taught an undergraduate course.\" He added that Feynman \"wouldn't know how to speak to freshmen.\"\n- The lectures ran from 1961 to 1963 in this account, and Feynman himself called them \"essentially an experiment.\"\n\n## Wikipedia, \"The Feynman Lectures on Physics\" | https://en.wikipedia.org/wiki/The_Feynman_Lectures_on_Physics\n- Caltech's faculty was concerned about its introductory courses. Feynman agreed to give the course, though only once. Caltech recorded each lecture and photographed each blackboard drawing.\n- Feynman's preface said he was \"pessimistic\" about reaching all his students.\n- The lectures were presented to undergraduates during 1961–1964 and became a textbook.\n\n## Research Digest (British Psychological Society), \"Learning by teaching others is extremely effective\" | https://www.bps.org.uk/research-digest/learning-teaching-others-extremely-effective\n- The misconception to correct: teaching is a formal credential, reserved for professional teachers. The research shows the learning benefit comes from the act of explaining, not from a title.\n- A study led by Aloysius Wei Lun Koh tested whether teaching helps because it compels the teacher to retrieve what they studied. The researchers concluded that the benefit \"works but only when the teaching involves retrieving the taught materials.\"\n- The same digest notes that the effect is well demonstrated, but the mechanism is still debated. The study's sample size is not given in the retrieved text, so I cannot report it.",
+  "variation": {
+    "length": 450,
+    "sections": [
+      "a real person's story (sourced)",
+      "a common misconception",
+      "how to apply it today"
+    ],
+    "use_headings": true,
+    "opening": "a well-sourced quote",
+    "tone": "energetic and rallying",
+    "closing": "a callback to the opening",
+    "angle": {
+      "name": "a common misconception",
+      "writer": "name what people commonly get wrong about this idea, and show the truer version of it",
+      "research": "a story or an expert source that corrects a popular misunderstanding of this idea"
+    }
+  },
+  "warnings": [],
+  "api": {
+    "calls": [
+      {
+        "stage": "research",
+        "model": "claude-haiku-5-5",
+        "request_ids": [
+          "req_011ChtvUhSH8Zpd7zZwxKENN"
+        ],
+        "input_tokens": 29481,
+        "output_tokens": 2650,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "web_searches": 2,
+        "model_served": "claude-haiku-5-5",
+        "estimated_cost_usd": 0.0243
+      },
+      {
+        "stage": "write",
+        "model": "claude-sonnet-5-5",
+        "request_ids": [
+          "req_011ChtvVhcE1G1ZFataDtKJu"
+        ],
+        "input_tokens": 2267,
+        "output_tokens": 1127,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "web_searches": 0,
+        "model_served": "claude-sonnet-5-5",
+        "estimated_cost_usd": 0.0158
+      }
+    ],
+    "web_searches": 2,
+    "estimated_cost_usd": 0.0401
+  },
+  "generated_at": "2026-12-10T23:36:18+00:00",
+  "date": "2026-12-11"
+}
