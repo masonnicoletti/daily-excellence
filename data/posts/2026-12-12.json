@@ -1,0 +1,87 @@
+{
+  "title": "Being the Best Is Built, Not Counted",
+  "essay_markdown": "**The path to being the best at something has less to do with how long you work than with what you do during the hours you give it.**\n\nConsider the chess player Magnus Carlsen, who dominates the chess world. A team of researchers writing in a paper indexed by the National Library of Medicine took him as a test case for the popular claim that expertise is a matter of accumulated practice. Their reasoning was simple: if hours of deliberate practice were the whole story, Carlsen should have logged more of them than the other top players, given how thoroughly he outplays them. They also asked whether he might have a particular talent for chess. The excerpt I can point to doesn't give their verdict, so I won't pretend to know it. But the question itself is revealing. Even people who study excellence for a living can't settle it by counting hours.\n\nThat is the quiet trap in \"aim for number one.\" Most of us hear it and translate it into a sentence about effort: put in more time, show up more, grind longer. The idea of 10,000 hours gave that translation a number to hide behind. Stillman, writing in Inc., reports that 10,000 hours was just an average, not a threshold. And Anders Ericsson, the researcher whose work the figure came from, says in a Knowledge at Wharton interview that if you're doing your job and just doing more and more of the same, you're not actually going to get better. He adds that Gladwell misinterpreted some of the findings.\n\nWhat does move you forward, in Ericsson's account, is work on one thing, especially a thing agreed upon and recommended by your teacher. In the Inc. piece he says that working harder or more doesn't seem to be associated with high levels of performance. A teacher or mentor who has reached that level can help you design the training activities.\n\nSo the truer version of the idea is gentler than it first sounds. You don't have to be consumed. You have to be specific. Aiming to be the best is less a vow to work every hour than a decision to find the one weak, particular piece of your craft, ask someone who is better than you what it should be, and give it your full attention for a short stretch. An hour spent that way can be worth more than a week of comfortable repetition.\n\nIt also takes some pressure off. If excellence were only a matter of hours, anyone who started late or has a full life would be disqualified on arithmetic. But if it's a matter of aim, you can begin improving this morning, whatever your history. And if you can't be number one, the method still makes you meaningfully better than you were, which is most of what you wanted from the title anyway.\n\nThe same caution applies to Carlsen. Whatever his hours or his gifts, the lesson isn't that you must match someone like him. It's that the question worth asking isn't \"how much am I doing?\" but \"what, exactly, am I trying to improve, and who could tell me if I'm doing it right?\"\n\nToday, pick one skill you use in your work. Before lunch, write down the single smallest part of it you do least well. Then send a message to someone who does it better than you, asking for one exercise aimed at that part, and put twenty minutes on your calendar this week to do it.",
+  "sources": [
+    {
+      "title": "Magnus Carlsen, chess: a test of the practice-hours claim",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4132259/"
+    },
+    {
+      "title": "Beyond 10,000 Hours of Practice: What Experts Do Differently",
+      "url": "https://knowledge.wharton.upenn.edu/podcast/knowledge-at-wharton-podcast/anders-ericsson-book-interview-peak-secrets-from/"
+    },
+    {
+      "title": "What Malcolm Gladwell Got Wrong About the 10,000-Hour Rule",
+      "url": "https://www.inc.com/jessica-stillman/10-000-hours-researcher-actually-tons-of-practice-isn-t-enough.html"
+    }
+  ],
+  "word_count": 588,
+  "item": {
+    "number": 56,
+    "title": "Be the absolute best at what you do",
+    "body": "Aim for number one in what you do. If you want to spend your time doing something, you might as well be the best at it!",
+    "subitems": [],
+    "id": "101-ways-to-live-your-life-to-the-fullest-056",
+    "source_title": "101 Ways To Live Your Life To The Fullest",
+    "source_url": "https://personalexcellence.co/blog/101-ways-to-live-your-life-to-the-fullest/",
+    "attribution": "Adapted from 101 Ways To Live Your Life To The Fullest by Personal Excellence (https://personalexcellence.co/blog/101-ways-to-live-your-life-to-the-fullest/)"
+  },
+  "prompt_version": "essay_v3",
+  "model": "claude-sonnet-5-5",
+  "research_model": "claude-haiku-5-5",
+  "research_notes": "## Magnus Carlsen, chess: a test of the practice-hours claim | https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4132259/\n- The retrieved text does not include Carlsen's life story (his choices, costs, or turning points), so this is a research case, not a full biography.\n- The paper frames deliberate practice as a theory that has taken an extreme position by denying the role of talent in most domains.\n- The authors test it on Carlsen: if the monotonic assumption is correct, Carlsen should have accumulated more hours of deliberate practice than the other players, given the way he dominates the chess world.\n- Their question is whether Carlsen have a particular talent for chess? The retrieved excerpt does not give the paper's final answer, so don't present one.\n\n## Beyond 10,000 Hours of Practice: What Experts Do Differently | https://knowledge.wharton.upenn.edu/podcast/knowledge-at-wharton-podcast/anders-ericsson-book-interview-peak-secrets-from/\n- Misconception corrected: Ericsson says it's not just a matter of accumulating hours. If you're doing your job, and you're just doing more and more of the same, you're not actually going to get better.\n- He says Gladwell misinterpreted some of our findings, and describes deliberate practice as work on one thing — and especially if that one thing as has been agreed upon and recommended by your teacher.\n\n## What Malcolm Gladwell Got Wrong About the 10,000-Hour Rule | https://www.inc.com/jessica-stillman/10-000-hours-researcher-actually-tons-of-practice-isn-t-enough.html\n- Stillman reports that 10,000 hours was just an average.\n- In the interview, Ericsson says working harder or working more does not seem to be associated with high levels of performance. Rather, if you're working with a teacher or a mentor who has attained this high level of performance, that individual can help you now design the kind of training activities.",
+  "variation": {
+    "length": 550,
+    "sections": [
+      "a real person's story (sourced)",
+      "a common misconception",
+      "how to apply it today"
+    ],
+    "use_headings": false,
+    "opening": "a bold one-sentence claim",
+    "tone": "warm and gentle",
+    "closing": "one small action to take today",
+    "angle": {
+      "name": "a common misconception",
+      "writer": "name what people commonly get wrong about this idea, and show the truer version of it",
+      "research": "a story or an expert source that corrects a popular misunderstanding of this idea"
+    }
+  },
+  "warnings": [],
+  "api": {
+    "calls": [
+      {
+        "stage": "research",
+        "model": "claude-haiku-5-5",
+        "request_ids": [
+          "req_011ChvqxQs5Ym8Z6xB4etdXL"
+        ],
+        "input_tokens": 32393,
+        "output_tokens": 1774,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "web_searches": 2,
+        "model_served": "claude-haiku-5-5",
+        "estimated_cost_usd": 0.0241
+      },
+      {
+        "stage": "write",
+        "model": "claude-sonnet-5-5",
+        "request_ids": [
+          "req_011Chvqy5RpLhCjKhYkB5gZP"
+        ],
+        "input_tokens": 2175,
+        "output_tokens": 1229,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "web_searches": 0,
+        "model_served": "claude-sonnet-5-5",
+        "estimated_cost_usd": 0.0166
+      }
+    ],
+    "web_searches": 2,
+    "estimated_cost_usd": 0.0407
+  },
+  "generated_at": "2026-12-11T23:58:08+00:00",
+  "date": "2026-12-12"
+}
