@@ -1,0 +1,86 @@
+{
+  "title": "The Eight Months Off",
+  "essay_markdown": "Gallegos finished her associate degree in 2023, after three years at a local community college, and then did something that looks like stalling from the outside. She took eight months away from school. It wasn't a vacation or a rest. She worked, with one purpose in mind. \"I told myself that the only reason why I was taking those eight months off was to save up to come here\", she said, speaking of Cal State San Marcos, in a story on the university's news site.\n\nAsk yourself what you want in three years, and an answer usually arrives fast: the degree, the finished project, the stable footing. The picture is easy to draw. What the question hides is the bill, because three years out is far enough away that the cost of getting there gets paid in the dull, unphotogenic months before it.\n\nGallegos's bill had specific line items. The article lists the long commute, the long workdays, and the late nights of studying. Her result is real: she made the dean's list last fall. She is still paying, though, because she plans to keep working two jobs to save for graduate school. The goal didn't end the sacrifice. It gave the sacrifice somewhere to point.\n\nThat is the quiet thing about a three-year horizon. A one-year goal can often be reached by pushing harder within the life you already have. Three years usually asks you to give something up: evenings, money, ease, the version of this year that would have been more comfortable. A plan that doesn't name what it will cost you is a wish. And a wish loses every time to a Tuesday night when the couch is right there.\n\nThe cost is also easy to misread. It doesn't mean suffering is proof of a good goal, or that more misery means more virtue. Gallegos's own summary is narrower and more useful: \"It is about the sacrifices we make that are temporary for long-term success.\" Temporary is the load-bearing word. The test of a good three-year goal is whether you can say what you're giving up, roughly when it ends, and why the thing on the other side justifies it.\n\nSometimes the end date isn't one you control. The writer Jeon Kyung-chul pushed ahead with plans for a foundation and a communal village for adults with severe developmental disabilities, even as terminal liver cancer worsened his health. He did not live to see the foundation officially established. Reportedly, he donated all his remaining assets to a public-interest organization. He told those around him, as Choi relayed, that \"even if he failed in the process, someone else might see what he had tried to do and attempt it themselves.\" A three-year goal may not arrive on schedule, or at all in your hands. What makes it worth the price is that the work is worth doing even if you only get part of the way.\n\nSo make the question cost something on paper today. Before lunch, write your three-year answer in one sentence. Under it, list the two or three things you would have to give up or do repeatedly to get there: the hours, the money, the habits. Then put a rough end date beside each one, the way Gallegos's eight months had a clear edge. If you can't write an end date, the goal is probably too vague, and that's worth discovering now.\n\nThen pick the one sacrifice that begins this week and put it on your calendar with a time and a place. Not a feeling about it, an appointment.\n\nThree years from now is built out of ordinary months you agree to spend on purpose.",
+  "sources": [
+    {
+      "title": "Gallegos: A Journey of Sacrifice and Academic Achievement",
+      "url": "https://news.csusm.edu/a-journey-of-sacrifice-and-academic-achievement/"
+    },
+    {
+      "title": "Late writer Jeon Kyung-chul's 'Goodbye, Peter Pan' premieres on the 24th",
+      "url": "https://global.topstarnews.net/en/articleView.html?idxno=16283581"
+    }
+  ],
+  "word_count": 611,
+  "item": {
+    "number": 29,
+    "title": "…3 years?",
+    "body": "",
+    "subitems": [],
+    "context": [
+      "What do you want to achieve 1 year from now?"
+    ],
+    "id": "101-questions-to-ask-yourself-in-life-029",
+    "source_title": "101 Questions To Ask Yourself in Life",
+    "source_url": "https://personalexcellence.co/blog/101-questions/",
+    "attribution": "Adapted from 101 Questions To Ask Yourself in Life by Personal Excellence (https://personalexcellence.co/blog/101-questions/)"
+  },
+  "prompt_version": "essay_v3",
+  "model": "claude-sonnet-5-5",
+  "research_model": "claude-haiku-5-5",
+  "research_notes": "## Gallegos: A Journey of Sacrifice and Academic Achievement | https://news.csusm.edu/a-journey-of-sacrifice-and-academic-achievement/\n- Gallegos, a Cal State San Marcos student, started at a local community college in summer 2020, stayed at that college for three years, finishing her general education in 2023.\n- After her associate degree, she took an eight-month break not to relax or go on vacation, but to work.\n- She said the break was meant to save money so she would not have to work as much in her first semester: \"I told myself that the only reason why I was taking those eight months off was to save up to come here\", she said.\n- The cost she names is time and effort: from the long commute to the long workdays, not to mention staying up late to study, the article says.\n- Outcome so far: Gallegos made the dean's list last fall, and she will continue working two jobs to save for graduate school.\n- Her own summary: \"It is about the sacrifices we make that are temporary for long-term success.\"\n\n## Late writer Jeon Kyung-chul's 'Goodbye, Peter Pan' premieres on the 24th | https://global.topstarnews.net/en/articleView.html?idxno=16283581\n- Jeon, a writer, pushed ahead with plans to establish the Peter Pan Foundation and build Neverland even as his health deteriorated rapidly from terminal liver cancer.\n- The project was a \"Neverland,\" a communal village where adults with the most severe developmental disabilities could live together without their parents.\n- Motivation: After finding a home for his son, Jeon wanted to share the help he had received with other families.\n- Cost and outcome: Jeon had hoped to see the foundation officially established during his lifetime, but he ultimately did not live to witness that moment. It has been reported that he donated all of his remaining assets into the bank account of a public-interest organization.\n- Jeon's wish, as quoted by Choi: \"He told us that even if he failed in the process, someone else might see what he had tried to do and attempt it themselves\", Choi said.",
+  "variation": {
+    "length": 650,
+    "sections": [
+      "a real person's story (sourced)",
+      "the cost or tension",
+      "how to apply it today"
+    ],
+    "use_headings": false,
+    "opening": "a short scene or moment from a real person's life",
+    "tone": "calm and reflective",
+    "closing": "a short, memorable line",
+    "angle": {
+      "name": "the cost or tension",
+      "writer": "be honest about what living this idea really costs, or what it competes with, and show why it is still worth it",
+      "research": "a story of a real person for whom living this idea had a real cost or meant a hard trade-off"
+    }
+  },
+  "warnings": [],
+  "api": {
+    "calls": [
+      {
+        "stage": "research",
+        "model": "claude-haiku-5-5",
+        "request_ids": [
+          "req_011ChxeLLKTWwJmGA1JE5vF8"
+        ],
+        "input_tokens": 34992,
+        "output_tokens": 2137,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "web_searches": 2,
+        "model_served": "claude-haiku-5-5",
+        "estimated_cost_usd": 0.0246
+      },
+      {
+        "stage": "write",
+        "model": "claude-sonnet-5-5",
+        "request_ids": [
+          "req_011ChxeM8bY5639V9p5ovoCB"
+        ],
+        "input_tokens": 2215,
+        "output_tokens": 1176,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "web_searches": 0,
+        "model_served": "claude-sonnet-5-5",
+        "estimated_cost_usd": 0.0162
+      }
+    ],
+    "web_searches": 2,
+    "estimated_cost_usd": 0.0408
+  },
+  "generated_at": "2026-12-12T22:46:57+00:00",
+  "date": "2026-12-13"
+}
