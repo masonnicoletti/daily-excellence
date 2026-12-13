@@ -1,0 +1,87 @@
+{
+  "title": "The Habit List That Lets You Fail",
+  "essay_markdown": "It's January 3rd, and your phone holds a note titled \"New Me.\" Exercise daily. Meditate. No sugar. Read thirty pages. Wake at 5:30. By the 9th, you've missed one morning, the whole list feels spoiled, and you quietly stop. Nothing was wrong with your wishes. The design of the list was the problem.\n\nBenjamin Franklin faced the same problem, and he built something smarter. In his Autobiography, he describes listing thirteen virtues, from Temperance (\"Eat not to dullness; drink not to elevation\") through Humility (\"Imitate Jesus and Socrates\"). He did not try to master them all at once. He made a little book with a page for each virtue, ruled into seven day-columns and thirteen red lines, and marked each fault with a little black spot. Then he gave one virtue a week of focused attention, while merely recording lapses in the others. Thirteen weeks made a course, and he ran four courses a year.\n\nHe chose his order with care. Silence came second because he wanted to break a habit he was getting into of prattling, punning, and joking. He didn't start with the most impressive virtue. He started with the one that would make the others easier.\n\nHe was also candid about the cost. He soon found he had undertaken a task of more difficulty than he had imagined. While his care was employed in guarding against one fault, he was often surprised by another; habit took the advantage of inattention. A Quaker friend told him he was generally thought proud and overbearing, and he added Humility to his list. His chart, in other words, kept being corrected by reality. Eventually, he wrote, the method, which he at first put on with some violence to natural inclination, became so easy and so habitual to him. (He also credited it with the weight he carried among fellow citizens, though that is his own claim.)\n\nHere is the difference worth noticing: a real habit practice has room for failure built into it, and a counterfeit has none.\n\nThe counterfeit is the streak. A preprint on run streaking, not yet peer-reviewed and based on a small qualitative sample of 21 recreational runners who ended long streaks, examines how an unbroken-chain rule can backfire. Its findings are exploratory, and it also reports that streaking may lead to habit formation. So streaks aren't villains. But the structure is brittle: every day is pass or fail, and one miss can turn a months-long effort into a verdict.\n\nFranklin's structure was the opposite. Each week had one focus. Lapses elsewhere got a black spot, not a collapse. His book assumed he would fall short and made falling short information instead of a ruined record.\n\nSo how do you tell which one you're doing? Ask what happens the day after a miss. If you feel like starting over from zero, you're running a streak. If you feel like noting what happened and returning to your focus, you're running a practice.\n\nAn objection: doesn't flexibility become an excuse? Franklin's answer is the red lines and black spots. He still counted everything, honestly. Forgiveness without records is drifting. Records without forgiveness is a trap. You need both.\n\nToday, do two things. Before you leave the house, pick one habit from your list, just one, and write it at the top of a fresh page or note. Choose the one that would make the others easier, the way Silence did for Franklin. Then write the other habits beneath it under a heading that says \"Record only.\" Tonight, before bed, make one mark for each lapse, with no commentary. Keep this going for seven days, then choose the next focus.\n\nYou don't need a perfect list or an unbroken chain. You need a page that expects you to stumble and a week that asks you for one thing.\n\nSo as you move through today, ask yourself: what is my one habit this week, and what will I do when I miss?",
+  "sources": [
+    {
+      "title": "Benjamin Franklin's 13-virtue chart (the well-done version)",
+      "url": "https://ushistory.org/historic-personages/franklin/autobiography/page38"
+    },
+    {
+      "title": "Autobiography of Benjamin Franklin (excerpt)",
+      "url": "https://www.excellence-in-literature.com/benjamin-franklin-13-virtues/"
+    },
+    {
+      "title": "Dark side of streaking: backfire potential in runners",
+      "url": "https://www.medrxiv.org/content/10.1101/2024.12.26.24319676.full.pdf"
+    }
+  ],
+  "word_count": 662,
+  "item": {
+    "number": 77,
+    "title": "What good habits do you want to cultivate?",
+    "body": "",
+    "subitems": [],
+    "id": "101-questions-to-ask-yourself-in-life-077",
+    "source_title": "101 Questions To Ask Yourself in Life",
+    "source_url": "https://personalexcellence.co/blog/101-questions/",
+    "attribution": "Adapted from 101 Questions To Ask Yourself in Life by Personal Excellence (https://personalexcellence.co/blog/101-questions/)"
+  },
+  "prompt_version": "essay_v3",
+  "model": "claude-sonnet-5-5",
+  "research_model": "claude-haiku-5-5",
+  "research_notes": "## Benjamin Franklin's 13-virtue chart (the well-done version) | https://ushistory.org/historic-personages/franklin/autobiography/page38\n- Franklin listed 13 virtues with short precepts, from Temperance (\"Eat not to dullness; drink not to elevation\") through Humility (\"Imitate Jesus and Socrates\"). The text is from The Autobiography of Benjamin Franklin, page 38.\n- His method: he made a little book with a page for each virtue, ruled into seven day-columns and thirteen red lines, and marked each fault with a little black spot.\n- Pacing: he chose not to attempt the whole at once and gave each virtue a week of focused attention, cycling through the list. A complete course took thirteen weeks, and he ran four courses a year.\n- Ordering choice: Silence came second because he wanted to break a habit he was getting into of prattling, punning, and joking.\n- What changed: the method, which he at first put on with some violence to natural inclination, became at length so easy, and so habitual to him. He credited it, in part, with his influence in public life (\"so much weight with my fellow-citizens\"). These are his own claims, not independently verified.\n\n## Autobiography of Benjamin Franklin (excerpt) | https://www.excellence-in-literature.com/benjamin-franklin-13-virtues/\n- The costs he reports: he soon found he had undertaken a task of more difficulty than he had imagined; while his care was employed in guarding against one fault, he was often surprised by another; habit took the advantage of inattention.\n- Humility was added after a friend's correction. A Quaker friend told him he was generally thought proud and overbearing, and he added Humility to his list.\n\n## Dark side of streaking: backfire potential in runners | https://www.medrxiv.org/content/10.1101/2024.12.26.24319676.full.pdf\n- This is a preprint, not yet peer-reviewed. The study examines the backfire potential of run streaking, focusing on recreational runners who ended a long-term run streak.\n- Its sample was small and qualitative: the qualitative study included 21 recreational runners and reported that run streaking may lead to habit formation of running behaviour. Treat its backfire findings as exploratory; I did not retrieve its results section.\n- Contrast for the essay: Franklin's method built in a planned pause (one virtue a week, with lapses in the others recorded but not the focus), while a streak's all-or-nothing rule is the look-alike that can break.",
+  "variation": {
+    "length": 650,
+    "sections": [
+      "a real person's story (sourced)",
+      "done well vs. done badly",
+      "how to apply it today"
+    ],
+    "use_headings": false,
+    "opening": "a vivid everyday situation the reader will recognize",
+    "tone": "energetic and rallying",
+    "closing": "a question to carry through the day",
+    "angle": {
+      "name": "done well vs. done badly",
+      "writer": "show the difference between the real practice and its counterfeit (for example, empathy versus people-pleasing), so the reader can tell which one they are doing",
+      "research": "an example that shows where the line falls between doing this well and a look-alike that goes wrong"
+    }
+  },
+  "warnings": [],
+  "api": {
+    "calls": [
+      {
+        "stage": "research",
+        "model": "claude-haiku-5-5",
+        "request_ids": [
+          "req_011ChzW9SZX7GfTkYwmW1oGQ"
+        ],
+        "input_tokens": 33693,
+        "output_tokens": 3003,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "web_searches": 2,
+        "model_served": "claude-haiku-5-5",
+        "estimated_cost_usd": 0.0249
+      },
+      {
+        "stage": "write",
+        "model": "claude-sonnet-5-5",
+        "request_ids": [
+          "req_011ChzWAZV27QF2913MT76iA"
+        ],
+        "input_tokens": 2339,
+        "output_tokens": 1384,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "web_searches": 0,
+        "model_served": "claude-sonnet-5-5",
+        "estimated_cost_usd": 0.0185
+      }
+    ],
+    "web_searches": 2,
+    "estimated_cost_usd": 0.0434
+  },
+  "generated_at": "2026-12-13T22:20:52+00:00",
+  "date": "2026-12-14"
+}
