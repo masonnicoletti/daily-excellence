@@ -1,0 +1,83 @@
+{
+  "title": "The Harder Class You Sign Up For",
+  "essay_markdown": "**Growth isn't mostly about getting better at things; it's about what you're willing to sign up for next.**\n\n## The ninth graders who picked the harder class\n\nIn 2019, a research team led by University of Texas at Austin psychologist David Yeager ran the National Study of Learning Mindsets: more than 12,000 ninth graders across 76 public high schools in the United States. The students took a short program built around one message: abilities can be developed.\n\nThe grades story is modest. Lower-achieving students earned, on average, 0.10 higher grade points in core subjects like math and English. Yeager pointed to something more interesting about the stronger students: \"Higher-achieving students don't get higher grades after the program, but they are more likely to take harder classes that set them up for long-term success.\" Across both groups, the odds of taking Algebra II or higher in tenth grade rose by 3 percentage points.\n\n## What actually changed\n\nNobody got smarter in a week. What changed was the price of looking foolish.\n\nIf you believe your abilities are fixed, a hard class is a risky test of what you already are. If you believe you can develop them, the same class is a place to get better. Same class, different math. The struggle stops being a verdict and becomes the process.\n\nThat's why a commitment to growth pays off in a quiet, compounding way. It changes which doors you walk through. Someone who keeps picking the slightly-too-hard option, for years, ends up somewhere very different from someone who keeps picking the comfortable one, even if they started level.\n\nCarol Dweck, who popularized the idea, defines a growth mindset as \"the belief that you can develop your abilities.\" She also gave a warning worth keeping: \"growth mindset is about closing the achievement gap, not about making low-achieving kids feel good in the moment but not learn in the long run.\" So this isn't positive thinking with a halo. Believing you can grow doesn't do the work. It makes the work worth attempting, and then you still have to do it.\n\n## Your small, slightly-too-hard thing\n\nToday, pick one thing you'd normally dodge because you might look clumsy at it. Maybe it's the spreadsheet formula you always ask a colleague to handle, or the recipe with a technique you've never tried. Before lunch, put a 20-minute block on your calendar for it, and name it \"practice,\" not \"task.\" Practice is allowed to be messy.\n\nThen, tonight, write one sentence: what did the struggle teach me that the easy option never would have?\n\nNotice, too, the moment you reach for the comfortable choice. You don't need to scold yourself. Just ask which option your future self would thank you for, and give the harder one a fair chance. A 3-point nudge toward Algebra II looks small until you see where it leads.\n\nWhat's one hard class you could sign up for today?",
+  "sources": [
+    {
+      "title": "National Study of Learning Mindsets: growth mindset and grades",
+      "url": "https://phys.org/news/2019-08-growth-mindset-intervention-students-grades.html"
+    },
+    {
+      "title": "Carol Dweck Explains 'Growth Mindsets'",
+      "url": "https://ewa.org/educated-reporter/carol-dweck-explains-growth-mindsets"
+    }
+  ],
+  "word_count": 471,
+  "item": {
+    "number": 1,
+    "title": "Commit yourself to growth (Be Growth-oriented)",
+    "body": "The more you grow, the better you become. I committed myself to a lifetime of growth back in 2006 (when I discovered my purpose) and I’ve not looked back since.",
+    "subitems": [],
+    "id": "101-ways-to-be-a-better-person-001",
+    "source_title": "101 Ways To Be a Better Person",
+    "source_url": "https://personalexcellence.co/blog/101-ways-to-be-a-better-person/",
+    "attribution": "Adapted from 101 Ways To Be a Better Person by Personal Excellence (https://personalexcellence.co/blog/101-ways-to-be-a-better-person/)"
+  },
+  "prompt_version": "essay_v3",
+  "model": "claude-sonnet-5-5",
+  "research_model": "claude-haiku-5-5",
+  "research_notes": "## National Study of Learning Mindsets: growth mindset and grades | https://phys.org/news/2019-08-growth-mindset-intervention-students-grades.html\n- The study involved more than 12,000 ninth graders in a national, representative sample of 76 public high schools across the United States.\n- Lead author David Yeager, a University of Texas at Austin psychologist, said: \"Higher-achieving students don't get higher grades after the program, but they are more likely to take harder classes that set them up for long-term success.\"\n- On average, lower-achieving students who took the program earned 0.10 higher grade points in core academic subjects such as math, English, science and social studies.\n- The intervention also increased the likelihood students took Algebra II or higher in 10th grade by 3 percentage points among both higher- and lower-achieving students.\n- Published in Nature (2019), DOI 10.1038/s41586-019-1466-y.\n\n## Carol Dweck Explains 'Growth Mindsets' | https://ewa.org/educated-reporter/carol-dweck-explains-growth-mindsets\n- Dweck defines a growth mindset as \"the belief that you can develop your abilities,\"\n- A 2012 study of all Chilean tenth-graders by Stanford colleagues showed students with a growth mindset significantly outscored peers with a fixed mindset in math and reading, regardless of income.\n- Dweck also cautioned: \"growth mindset is about closing the achievement gap, not about making low-achieving kids feel good in the moment but not learn in the long run.\"",
+  "variation": {
+    "length": 450,
+    "sections": [
+      "a real person's story (sourced)",
+      "why it works",
+      "how to apply it today"
+    ],
+    "use_headings": true,
+    "opening": "a bold one-sentence claim",
+    "tone": "playful and light",
+    "closing": "a question to carry through the day",
+    "angle": {
+      "name": "why it works",
+      "writer": "explain the psychological or practical reason this idea pays off: what actually changes, in a person or between people, when someone lives it",
+      "research": "a study (its actual finding, who ran it, and who or how many it studied) or an expert's explanation of why this idea works"
+    }
+  },
+  "warnings": [],
+  "api": {
+    "calls": [
+      {
+        "stage": "research",
+        "model": "claude-haiku-5-5",
+        "request_ids": [
+          "req_011Ci4HCGvBBhJBauAm3PLp8"
+        ],
+        "input_tokens": 23100,
+        "output_tokens": 1666,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "web_searches": 2,
+        "model_served": "claude-haiku-5-5",
+        "estimated_cost_usd": 0.0231
+      },
+      {
+        "stage": "write",
+        "model": "claude-sonnet-5-5",
+        "request_ids": [
+          "req_011Ci4HCsLcsGDsoNRpvHdAf"
+        ],
+        "input_tokens": 2068,
+        "output_tokens": 1023,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "web_searches": 0,
+        "model_served": "claude-sonnet-5-5",
+        "estimated_cost_usd": 0.0144
+      }
+    ],
+    "web_searches": 2,
+    "estimated_cost_usd": 0.0375
+  },
+  "generated_at": "2026-12-15T22:13:14+00:00",
+  "date": "2026-12-16"
+}
