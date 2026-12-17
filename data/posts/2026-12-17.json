@@ -1,0 +1,83 @@
+{
+  "title": "The Bill for Freedom Comes Due Later",
+  "essay_markdown": "\"I was in the prime of my life at the top of my career, working in a dream job... Then, I gave it all up. I quit.\" That is Keith Boykin, writing in *Quitting: Why I Left My Job to Live a Life of Freedom*. At twenty-six he had an Ivy League degree, a new Harvard JD, and a lucrative law firm job in San Francisco. Then a call came. He took a leave, drove halfway across the country, and landed in Little Rock, Arkansas. He ended up in the Clinton White House, and when his skills went underused, he left that too.\n\n## What the shackles are holding up\n\nSing loudly, dance in the rain, run barefoot. The idea sounds like pure lightness. But shackles are rarely just fear. Often they are load-bearing: the paycheck, the reputation, the version of you people are used to.\n\nA blogger who writes as \"The Bohemian Wanderer\" quit a cushy job at one of Hollywood's biggest post-production sound houses because he couldn't imagine the 40-hour grind forever. From 2012 he chose high human connection and low overhead. He reports visiting places from Nepal to Colombia to Ethiopia between 2015 and 2020. He also reports the bill: \"Little did I realize how much cumulative stress that would create for me over the next 15 years.\" Now, with kids growing, he says income security feels good. (His account is a personal blog, not independently verified.)\n\nEven Boykin's story carries a caution. One Goodreads reader called his book at times tone-deaf and privileged. Not everyone can walk away from a law firm, and that's worth admitting.\n\n## Spend small, spend often\n\nHere's the point: freedom has a price, and you choose how to pay it. You can pay in one enormous installment, quitting everything, or in small, frequent ones that never threaten the rent. Both are real. But the small ones are available to nearly everyone, today, and they train the same muscle: doing something because it's alive, not because it's approved.\n\nSinging in the car costs nothing. Neither does taking your shoes off in the grass. The cost is a flicker of embarrassment, and that's the actual shackle. Pay it on purpose, in small amounts, and the big decisions later get made by a person who knows what they want rather than one who's been starved of joy.\n\nNotice, too, that the big leaps in both stories began with a pull toward something, a call, a refusal to accept a grind, not a vague wish to be \"free.\" Practice teaches you what you're being pulled toward.\n\n## Do it before lunch\n\nPick one small, slightly silly act and schedule it before noon. Maybe you turn up one song on your commute and sing every word. Maybe on your lunch break you walk outside, take off your shoes, and stand on the grass for a full minute. Maybe you hug the first person you see at home or at work, without apologizing for it.\n\nThen, tonight, write one sentence: what did the embarrassment feel like, and how long did it last? Most people find it lasted seconds. That's useful data about how heavy your chains really are.\n\nSo carry this today: what small price am I willing to pay right now to feel fully alive?",
+  "sources": [
+    {
+      "title": "Quitting: Why I Left My Job to Live a Life of Freedom (Keith Boykin preview)",
+      "url": "https://www.everand.com/book/598555133/Quitting-Why-I-Left-My-Job-to-Live-a-Life-of-Freedom"
+    },
+    {
+      "title": "The Cost of Being Free",
+      "url": "https://blog.jordanurbs.com/the-cost-of-being-free/"
+    }
+  ],
+  "word_count": 532,
+  "item": {
+    "number": 89,
+    "title": "Let loose and have fun",
+    "body": "Sing at the top of your lungs. Dance in the rain. Run barefoot and feel the ground underneath your feet. Hug everyone you know. Release yourself of your self-imposed shackles and be free! :D",
+    "subitems": [],
+    "id": "101-ways-to-live-your-life-to-the-fullest-089",
+    "source_title": "101 Ways To Live Your Life To The Fullest",
+    "source_url": "https://personalexcellence.co/blog/101-ways-to-live-your-life-to-the-fullest/",
+    "attribution": "Adapted from 101 Ways To Live Your Life To The Fullest by Personal Excellence (https://personalexcellence.co/blog/101-ways-to-live-your-life-to-the-fullest/)"
+  },
+  "prompt_version": "essay_v3",
+  "model": "claude-sonnet-5-5",
+  "research_model": "claude-haiku-5-5",
+  "research_notes": "## Quitting: Why I Left My Job to Live a Life of Freedom (Keith Boykin preview) | https://www.everand.com/book/598555133/Quitting-Why-I-Left-My-Job-to-Live-a-Life-of-Freedom\n- Situation: At twenty-six, Boykin had an Ivy League undergraduate degree, a brand-new JD from Harvard Law School, and a lucrative job as a lawyer for a prominent law firm in San Francisco.\n- Choice: Then he got a call that changed his life. He took a leave of absence from his new job on the West Coast, drove halfway across the country, and moved into the Plantation House Apartments in Little Rock, Arkansas.\n- Result: He joined the Clinton White House as a special assistant to the president, and when his skills were underutilized, he quit his prestigious post after two years.\n- Cost: He wrote, in his own words, \"I was in the prime of my life at the top of my career, working in a dream job... Then, I gave it all up. I quit.\"\n- Later: Since then, Boykin has quit a string of jobs, careers, organizations, and residences in pursuit of the autonomy and purpose that he eventually achieved. A Goodreads reader called the book at times tone-deaf and privileged, which is worth noting for the essay's tension.\n\n## The Cost of Being Free | https://blog.jordanurbs.com/the-cost-of-being-free/\n- Personal blog by an author writing as \"The Bohemian Wanderer\"; the account is first-person and not independently verified.\n- Situation: After college, he quit his cushy job at one of the biggest post-production sound houses in Hollywood because he couldn't imagine getting roped into the 40-hour week grind for the rest of his life.\n- Choice: From 2012 he leaned into a lifestyle of high human connection and low overhead, subsisting just a couple steps above pure charity.\n- Cost: He wrote, \"Little did I realize how much cumulative stress that would create for me over the next 15 years.\" His parents couldn't understand how I did it.\n- Gain: He spent time in exotic places like Cote d'Ivoire, South Africa, Ethiopia, Jamaica, Colombia, Argentina, Nepal, India, Bali, Hawaii, Vietnam (and more) between 2015 and 2020.\n- What changed: After 15 years with no stable employment, he says it feels good to have some income security, especially as the kids get older and the cost of providing for a family increases.",
+  "variation": {
+    "length": 450,
+    "sections": [
+      "a real person's story (sourced)",
+      "the cost or tension",
+      "how to apply it today"
+    ],
+    "use_headings": true,
+    "opening": "a well-sourced quote",
+    "tone": "energetic and rallying",
+    "closing": "a question to carry through the day",
+    "angle": {
+      "name": "the cost or tension",
+      "writer": "be honest about what living this idea really costs, or what it competes with, and show why it is still worth it",
+      "research": "a story of a real person for whom living this idea had a real cost or meant a hard trade-off"
+    }
+  },
+  "warnings": [],
+  "api": {
+    "calls": [
+      {
+        "stage": "research",
+        "model": "claude-haiku-5-5",
+        "request_ids": [
+          "req_011Ci6YNLbiRf8pWpRohwyee"
+        ],
+        "input_tokens": 33650,
+        "output_tokens": 2306,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "web_searches": 2,
+        "model_served": "claude-haiku-5-5",
+        "estimated_cost_usd": 0.0245
+      },
+      {
+        "stage": "write",
+        "model": "claude-sonnet-5-5",
+        "request_ids": [
+          "req_011Ci6YP9rpwEsg67jk472Z6"
+        ],
+        "input_tokens": 2390,
+        "output_tokens": 1164,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "web_searches": 0,
+        "model_served": "claude-sonnet-5-5",
+        "estimated_cost_usd": 0.0164
+      }
+    ],
+    "web_searches": 2,
+    "estimated_cost_usd": 0.0409
+  },
+  "generated_at": "2026-12-17T02:53:29+00:00",
+  "date": "2026-12-17"
+}
