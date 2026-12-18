@@ -1,0 +1,90 @@
+{
+  "title": "A Calling Is Something You Answer",
+  "essay_markdown": "Etymonline tells us that \"vocation\" first appeared in early fifteenth-century English meaning a \"spiritual calling, summons, urging\" to a specific activity. Only from the 1550s did it also mean a person's job or occupation.\n\nHold that older meaning for a moment, because it changes the question. \"What can you do to start working towards it?\" sounds like a project-planning prompt: set a goal, build a roadmap, execute. A summons works differently. A summons comes from outside you, and you respond to it. Your part is to answer.\n\nConsider Bill McQueen, who wrote about his own life on a personal blog. He grew up a country boy in Aynor, South Carolina, in the 1930s, dreaming of success. He became a teenage master barber in Baltimore, joined the air force, drove a city bus while earning a business degree, and took a state job at the Maryland Training School for Boys. In that job, he writes, he discovered his love of social work. Everybody thought it was a crazy idea, but he quit his stable, good-paying job and went back to school for a master's degree in social work. He then found his dream job at United Way and built a 25-year career in Cincinnati. After his wife died, he started a childcare business in his mid-60s.\n\nLook at where the summons came from. He didn't draw up an ideal career on paper and then march toward it. He took a job, paid attention to what stirred in him while doing it, and noticed that something there was calling. His first step was an answer: school, a degree, a leap.\n\nThe Latin root, *vocatio*, simply means a calling. A theology-of-work author notes that the word was once tied to clergy and religious orders, and that John Calvin widened it to include daily work. Over time, that author argues, \"vocation,\" \"calling,\" and \"profession\" collapsed into synonyms for \"job.\" This is a religious writer's account of the history, but you needn't share the faith to use the insight: somewhere along the way we began to treat a career as something we manufacture rather than something we hear.\n\nThat suggests a different first step. Before asking what you can do to move toward your ideal career, ask where you have already felt pulled. Not where you'd look impressive, but where your attention goes unbidden, where a day at work left you oddly alive, where a small task made you wish you were doing more of it. McQueen's calling was hiding inside a job he hadn't chosen for its meaning. Yours may be hiding in yours.\n\nThe obvious objection is that listening is a luxury. Bills exist, and he had a stable job and gave it up. Not everyone can. Nothing in his story requires you to quit anything tomorrow. Notice the order: he listened first, while still employed, and only later acted, and then in a way that took years of school. Answering a summons can be a single evening class, a conversation, or a few hours a week.\n\nSo here is something precise. Tonight, before bed, write down the last three moments at work or in your life when you lost track of time or felt quietly useful. Next to each, write one sentence about what you were actually doing. Then, this week, pick the one that repeats and take one small step toward it: email someone who does that work all day and ask for twenty minutes, or sign up for one course.\n\nTomorrow's list won't be a plan. It will be evidence of what is already calling you, and a plan can be built on that.\n\nCarry this through the day: what keeps tugging at me, and what would answering it look like?",
+  "sources": [
+    {
+      "title": "Etymology Online: Vocation",
+      "url": "https://www.etymonline.com/word/vocation"
+    },
+    {
+      "title": "Chapter 8 - Work as Calling: An Invitation to Vocation",
+      "url": "https://www.theologyofwork.org/book/wheres-god-on-monday/working-with-god/chapter-8-work-as-calling-an-invitation-to-vocation/"
+    },
+    {
+      "title": "Bill McQueen's career story (The Our Life Logs)",
+      "url": "https://www.ourlifelogs.com/post/my-dreams-made-a-difference"
+    }
+  ],
+  "word_count": 621,
+  "item": {
+    "number": 55,
+    "title": "…What can you do to start working towards it?",
+    "body": "",
+    "subitems": [],
+    "context": [
+      "What is your ideal career?"
+    ],
+    "id": "101-questions-to-ask-yourself-in-life-055",
+    "source_title": "101 Questions To Ask Yourself in Life",
+    "source_url": "https://personalexcellence.co/blog/101-questions/",
+    "attribution": "Adapted from 101 Questions To Ask Yourself in Life by Personal Excellence (https://personalexcellence.co/blog/101-questions/)"
+  },
+  "prompt_version": "essay_v3",
+  "model": "claude-sonnet-5-5",
+  "research_model": "claude-haiku-5-5",
+  "research_notes": "## Etymology Online: Vocation | https://www.etymonline.com/word/vocation\n- The word first appeared in early 15c. English meaning a \"spiritual calling, summons, urging\" to a specific activity.\n- Its sense of a person's job or occupation is attested only from the 1550s, including both mechanical and professional.\n\n## Chapter 8 - Work as Calling: An Invitation to Vocation | https://www.theologyofwork.org/book/wheres-god-on-monday/working-with-god/chapter-8-work-as-calling-an-invitation-to-vocation/\n- The term traces to Latin: \"It comes from the Latin vocatio, a calling\".\n- Originally, calling was tied to clergy and religious orders. John Calvin further developed this idea of daily work as Christian calling.\n- Over time, \"vocation\", \"calling\" and \"profession\" simply became synonyms for \"job\". The author links this shift mainly to the influence of the Enlightenment and Industrial Revolution.\n- Note: this is a theology-of-work author's account, so it reflects a religious perspective on the history.\n\n## Bill McQueen's career story (blog post, The Our Life Logs) | https://www.ourlifelogs.com/post/my-dreams-made-a-difference\n- Note: a personal blog, not an established outlet, so verify names and dates before publishing.\n- Setting: It all started in Aynor, South Carolina, in the 1930s where I was a country boy dreaming of finding success in life.\n- Path: He became a teenage master barber in Baltimore, Maryland. He then joined the air force, drove a city bus while earning a business bachelor's degree, and took a state job with the Maryland Training School for Boys.\n- Turning point: During that time, he discovered his love of social work. While everybody thought it was a crazy idea, he quit his stable, good-paying job and went back to school for a master's degree in social work.\n- Result: After obtaining his degree, he found his dream job at United Way, and built a 25-year career, settling in Cincinnati.\n- Later: after his wife died, he began his childcare business in his mid-60s.",
+  "variation": {
+    "length": 650,
+    "sections": [
+      "a real person's story (sourced)",
+      "where it comes from",
+      "how to apply it today"
+    ],
+    "use_headings": false,
+    "opening": "a well-sourced quote",
+    "tone": "warm and gentle",
+    "closing": "a question to carry through the day",
+    "angle": {
+      "name": "where it comes from",
+      "writer": "trace the idea to its roots in a tradition, a thinker, or history, and show what that origin adds to how the reader can practice it today",
+      "research": "a credible source on the origin or history of this idea (a tradition, a thinker, or a historical moment)"
+    }
+  },
+  "warnings": [],
+  "api": {
+    "calls": [
+      {
+        "stage": "research",
+        "model": "claude-haiku-5-5",
+        "request_ids": [
+          "req_011Ci8MJaBe1JCu7Fzqaz8sG"
+        ],
+        "input_tokens": 27346,
+        "output_tokens": 2322,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "web_searches": 2,
+        "model_served": "claude-haiku-5-5",
+        "estimated_cost_usd": 0.0239
+      },
+      {
+        "stage": "write",
+        "model": "claude-sonnet-5-5",
+        "request_ids": [
+          "req_011Ci8MKT9kVHZ2HAA2ex7Gk"
+        ],
+        "input_tokens": 2253,
+        "output_tokens": 1268,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "web_searches": 0,
+        "model_served": "claude-sonnet-5-5",
+        "estimated_cost_usd": 0.0172
+      }
+    ],
+    "web_searches": 2,
+    "estimated_cost_usd": 0.0411
+  },
+  "generated_at": "2026-12-18T01:49:35+00:00",
+  "date": "2026-12-18"
+}
