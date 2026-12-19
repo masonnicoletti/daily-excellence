@@ -1,0 +1,84 @@
+{
+  "title": "Leading When It Costs You Something",
+  "essay_markdown": "**The difference between leading by example and performing it is whether anyone can watch you pay for it.**\n\nIn 1994, Ray Anderson, founder and chairman of Interface, realized that his carpet-tile business leaned heavily on fossil fuels and wasted a great deal of material, according to TIME. He could have issued a memo. Instead he assembled what he called an \"Eco Dream Team\" of thinkers and designers to rethink the company's processes and materials. Then he publicly set a goal: eliminate the company's environmental footprint by 2020. TIME describes this as putting his reputation on the line and inviting outside scrutiny.\n\nThe circumstances were not comfortable. In his own essay for Resurgence, Anderson wrote that Interface was heavily leveraged, with over $400 million of debt, and that its primary market shrank 38% from peak to trough between 2000 and 2005. Interface reports cutting fossil-fuel dependence by 45% and water and landfill use by as much as 80%. Anderson himself admitted the steps were not enough.\n\nThat last detail is easy to skip, and it matters most. Real example-setting does not mean having arrived. It means making your own conduct the first thing the change touches, in a way that others can check. Anderson's goal was public, so anyone could measure the distance between promise and progress, including him. The counterfeit looks similar from a distance: a visible gesture, a good quote, a photo at the right event. The difference shows up when the gesture is cheap and unobserved progress is absent. A gesture protects you. A real example exposes you.\n\nA Harvard Business School working paper on a company it calls \"Maverick,\" led by a charismatic leader named Bryant, shows why exposure matters. The authors found that strong organizational values can raise the risk that employees attribute leader actions to hypocrisy, which then leads to disenchantment. The bigger the values on the wall, the more people notice where the leader's behavior doesn't match. It is a single-company case study, so it shows a mechanism, not a rate, and some employees attributed no actions to hypocrisy. But the mechanism is worth taking seriously: people don't judge you by what you announce, they judge you by the gap between the announcement and what you do when it's inconvenient.\n\nSo there is an honest objection. If imperfection invites accusations of hypocrisy, wouldn't it be safer to say less? Not really. Silence doesn't set an example; it only removes the standard. Anderson's approach suggests a better answer: claim only what you are prepared to be measured against, and let the measure be visible, including the shortfalls. Admitting \"this wasn't enough\" is a form of consistency. Pretending to be finished is where the gap turns into hypocrisy.\n\nHere is how to tell which one you're doing. Think of a change you want from someone else: a team that's late to meetings, a household that's glued to screens at dinner, a friend who never follows through. Ask whether you would still do your part if nobody noticed, and whether you would be comfortable if someone checked.\n\nThen, today, do two things. Before your first conversation about the change, pick one small behavior of your own that embodies it, and do it first. If you want punctuality, be five minutes early to the next meeting and don't comment on it. If you want phones away at dinner, put yours in another room before anyone sits down.\n\nTonight, write one sentence about where you fell short and keep it somewhere you'll see it. If the change matters, tell one person you trust what you're attempting, so someone can hold you to it. Let the people around you see the effort, including the misses.\n\nWords describe a destination. Your behavior is the first step toward it, taken where everyone can see.",
+  "sources": [
+    {
+      "title": "Mid-Course Correction: Toward a Sustainable Enterprise (Ray Anderson's story)",
+      "url": "https://content.time.com/time/specials/2007/article/0,28804,1663317_1663322_1669929,00.html"
+    },
+    {
+      "title": "When Values Backfire: Leadership, Attribution, and Disenchantment in a Values-Driven Organization",
+      "url": "https://www.hbs.edu/ris/Publication%20Files/03-013.pdf"
+    }
+  ],
+  "word_count": 632,
+  "item": {
+    "number": 82,
+    "title": "Lead by example",
+    "body": "If you want to initiate change, lead by example. Words can only do so much. A living example shows everything.",
+    "subitems": [],
+    "joiner": ": ",
+    "id": "101-life-principles-to-live-by-daily-082",
+    "source_title": "101 Life Principles To Live By Daily",
+    "source_url": "https://personalexcellence.co/blog/life-principles/",
+    "attribution": "Adapted from 101 Life Principles To Live By Daily by Personal Excellence (https://personalexcellence.co/blog/life-principles/)"
+  },
+  "prompt_version": "essay_v3",
+  "model": "claude-sonnet-5-5",
+  "research_model": "claude-haiku-5-5",
+  "research_notes": "## Mid-Course Correction: Toward a Sustainable Enterprise (Ray Anderson's story) | https://content.time.com/time/specials/2007/article/0,28804,1663317_1663322_1669929,00.html\n- Situation: In 1994, Interface's founder and chairman realized his carpet-tile business relied on fossil fuels and wasted material (TIME).\n- Choice: He assembled an \"Eco Dream Team\" of thinkers and designers to rethink the company's processes and materials (TIME).\n- Cost and risk: Anderson's own essay says Interface was a heavily leveraged company with over $400 million of debt, and its primary market shrank 38% from peak to trough between 2000 and 2005 (Resurgence, https://www.resurgence.org/magazine/article175-mid-course-correction.html).\n- Visible commitment: He publicly set the goal of eliminating the company's environmental footprint by 2020, putting his reputation on the line and inviting outside scrutiny (TIME).\n- What changed: Interface reports cutting fossil-fuel dependence by 45% and water and landfill use by as much as 80% (TIME). Anderson himself admitted the steps were not enough (Virginia Online Ethics Center, https://onlineethics.virginia.edu/cases/engineers-and-scientists-behaving-well/ray-c-anderson-attempt-sustainable-development).\n\n## When Values Backfire: Leadership, Attribution, and Disenchantment in a Values-Driven Organization | https://www.hbs.edu/ris/Publication%20Files/03-013.pdf\n- Qualitative case study of one company, \"Maverick,\" led by a charismatic leader named Bryant. The authors analyzed nine salient events in which employee reports included hypocrisy attributions, and identified seven other events with the same attribution (Harvard Business School working paper).\n- Core finding: employee sense-making triggered by strong organizational values can raise the risk that employees attribute leader actions to hypocrisy, which then leads to disenchantment (same paper).\n- The authors propose that expanding values increases hypocrisy attributions through greater incongruence, and that the Maverick growth decision was the first such leader action, followed by others (same paper).\n- Caveat: a single-company case study. It shows a mechanism, not a rate, and some employees attributed no actions to hypocrisy (same paper).",
+  "variation": {
+    "length": 650,
+    "sections": [
+      "a real person's story (sourced)",
+      "done well vs. done badly",
+      "how to apply it today"
+    ],
+    "use_headings": false,
+    "opening": "a bold one-sentence claim",
+    "tone": "calm and reflective",
+    "closing": "a short, memorable line",
+    "angle": {
+      "name": "done well vs. done badly",
+      "writer": "show the difference between the real practice and its counterfeit (for example, empathy versus people-pleasing), so the reader can tell which one they are doing",
+      "research": "an example that shows where the line falls between doing this well and a look-alike that goes wrong"
+    }
+  },
+  "warnings": [],
+  "api": {
+    "calls": [
+      {
+        "stage": "research",
+        "model": "claude-haiku-5-5",
+        "request_ids": [
+          "req_011CiAEgP4DimSNt2ipcvcMs"
+        ],
+        "input_tokens": 28911,
+        "output_tokens": 1750,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "web_searches": 2,
+        "model_served": "claude-haiku-5-5",
+        "estimated_cost_usd": 0.0238
+      },
+      {
+        "stage": "write",
+        "model": "claude-sonnet-5-5",
+        "request_ids": [
+          "req_011CiAEh2mrQ5i7fu1uLVvDu"
+        ],
+        "input_tokens": 2326,
+        "output_tokens": 1345,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "web_searches": 0,
+        "model_served": "claude-sonnet-5-5",
+        "estimated_cost_usd": 0.0181
+      }
+    ],
+    "web_searches": 2,
+    "estimated_cost_usd": 0.0419
+  },
+  "generated_at": "2026-12-19T01:43:52+00:00",
+  "date": "2026-12-19"
+}
