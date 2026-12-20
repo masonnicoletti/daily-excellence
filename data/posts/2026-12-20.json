@@ -1,0 +1,87 @@
+{
+  "title": "What Are You Actually Holding Back?",
+  "essay_markdown": "Have you ever left a conversation with a coworker feeling slightly dirty, as if you'd both agreed on something you wouldn't say out loud to the person involved?\n\nBenjamin Franklin, according to Bruce's 1918 biographical study, had no patience with malice and refused to let the Pennsylvania Gazette become a vehicle for detraction. Bruce, a sympathetic biographer, adds that Franklin had such a keen sense of the dignity and invincibility of truth that he couldn't be drawn into personal controversy over it. When the Abbé Nollet attacked his electrical experiments, Franklin's feelings on the matter, Bruce says, are pointedly expressed in the Autobiography. Franklin's confidence was that a true thing doesn't need a smear campaign to defend it.\n\nThat points to what people often get wrong about \"don't badmouth others.\" They hear it as \"never say anything negative about anyone,\" and they end up swallowing real problems and calling it virtue. But silence isn't the point. The idea itself carries its own corrective: if something bothers you about a person, tell it to them. The rule isn't against honesty. It's against the detour, the version of honesty that travels everywhere except to the person who could act on it.\n\nResearch on workplace gossip backs this up. A study coauthored by Stephen Lee of Washington State University identified four types of workplace gossip. \"One of the big takeaways is that three of the four types we studied tend to produce prosocial outcomes,\" Lee said. \"The one that reliably backfires is gossip that seems aimed at tearing someone down.\" So the line isn't between talking about people and not talking about them. It's between talk that serves something, like a warning or a way to solve a problem, and talk whose only purpose is to lower someone in other people's eyes.\n\nLee also noted that when people keep warning each other about the same issue, \"that's often a signal that something needs to be addressed more directly.\" Repetition is the tell. If you've told three people about the same irritation and no one has told the person, you've found the conversation you're avoiding.\n\nA review by Eric K. Foster of gossip research adds a useful detail: men responded more positively to speaking directly to a supposed norm-breaker, and much more negatively than women to doing nothing. Whoever you are, doing nothing isn't the clean alternative it looks like.\n\nSo today, when you notice a complaint forming about someone, give it a test before it leaves your mouth: could I say this sentence to their face, in the same words? If yes, consider saying it to them, privately, within the week, and start by describing what happened rather than what kind of person they are. If no, let it die with you, and notice how often it was never about them anyway.\n\nWhose name keeps coming up in your complaints, and what would you say if they were listening?",
+  "sources": [
+    {
+      "title": "Benjamin Franklin; Self-Revealed, Volume 2 (of 2)",
+      "url": "https://www.gutenberg.org/cache/epub/36897/pg36897-images.html"
+    },
+    {
+      "title": "Not All Workplace Gossip is Bad for Team Culture",
+      "url": "https://business.wsu.edu/2026/01/26/not-all-workplace-gossip-is-bad-for-team-culture/"
+    },
+    {
+      "title": "Research on Gossip: Taxonomy, Methods, and Future Directions",
+      "url": "https://smg.media.mit.edu/library/Foster.gossipreview.pdf"
+    }
+  ],
+  "word_count": 486,
+  "item": {
+    "number": 28,
+    "title": "Don’t badmouth others",
+    "body": "If there’s something you don’t like about someone, tell it to them, otherwise don’t say it at all. It’s not nice to badmouth others, and it also reflects a small mind.",
+    "subitems": [],
+    "id": "101-ways-to-live-your-life-to-the-fullest-028",
+    "source_title": "101 Ways To Live Your Life To The Fullest",
+    "source_url": "https://personalexcellence.co/blog/101-ways-to-live-your-life-to-the-fullest/",
+    "attribution": "Adapted from 101 Ways To Live Your Life To The Fullest by Personal Excellence (https://personalexcellence.co/blog/101-ways-to-live-your-life-to-the-fullest/)"
+  },
+  "prompt_version": "essay_v3",
+  "model": "claude-sonnet-5-5",
+  "research_model": "claude-haiku-5-5",
+  "research_notes": "## Benjamin Franklin; Self-Revealed, Volume 2 (of 2) | https://www.gutenberg.org/cache/epub/36897/pg36897-images.html\n- Bruce's 1918 biographical study says he had no patience with malice, and refused to allow the Pennsylvania Gazette to be made a vehicle for detraction.\n- Bruce writes that Franklin had such a keen sense of the dignity and invincibility of truth that he could not be induced to enter into any personal controversy about it.\n- The same study says his feelings on such controversies are pointedly expressed in the Autobiography in connection with the attack made by the Abbé Nollet upon his electrical experiments.\n- Caveat: Bruce is a sympathetic early-20th-century biographer. Check his account against a modern Franklin biography before relying on it.\n\n## Not All Workplace Gossip is Bad for Team Culture | https://business.wsu.edu/2026/01/26/not-all-workplace-gossip-is-bad-for-team-culture/\n- This is a university news release about research in *Organizational Behavior and Human Decision Processes*, coauthored by Stephen Lee of Washington State University. Across three studies, the research identifies four distinct types of workplace gossip.\n- The misconception it corrects: that all gossip is bad. Lee said, \"One of the big takeaways is that three of the four types we studied tend to produce prosocial outcomes,\" Lee said. \"The one that reliably backfires is gossip that seems aimed at tearing someone down.\"\n- Lee also said, \"If people are repeatedly warning each other about the same issue, that's often a signal that something needs to be addressed more directly,\"\n\n## Research on Gossip: Taxonomy, Methods, and Future Directions | https://smg.media.mit.edu/library/Foster.gossipreview.pdf\n- This review by Eric K. Foster summarizes a study of how people judged gossip and responses to it. These results support a hypothesis that people generally approve of negative gossip in response to norm violations.\n- In the same review, men responded more positively to speaking directly to the supposed transgressor of a norm, and they responded much more negatively than women did to a do-nothing approach.\n- Men and women equally disapproved of self-serving gossip.\n- Caveat: the sample size and details are not in the retrieved excerpt, so the review should be checked before quoting numbers.",
+  "variation": {
+    "length": 450,
+    "sections": [
+      "a real person's story (sourced)",
+      "a common misconception",
+      "how to apply it today"
+    ],
+    "use_headings": false,
+    "opening": "a question to the reader",
+    "tone": "calm and reflective",
+    "closing": "a question to carry through the day",
+    "angle": {
+      "name": "a common misconception",
+      "writer": "name what people commonly get wrong about this idea, and show the truer version of it",
+      "research": "a story or an expert source that corrects a popular misunderstanding of this idea"
+    }
+  },
+  "warnings": [],
+  "api": {
+    "calls": [
+      {
+        "stage": "research",
+        "model": "claude-haiku-5-5",
+        "request_ids": [
+          "req_011CiC7MfsfenUNQnLHwhVpc"
+        ],
+        "input_tokens": 29619,
+        "output_tokens": 2711,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "web_searches": 2,
+        "model_served": "claude-haiku-5-5",
+        "estimated_cost_usd": 0.0243
+      },
+      {
+        "stage": "write",
+        "model": "claude-sonnet-5-5",
+        "request_ids": [
+          "req_011CiC7NbLbUPwu9JF1xYBfh"
+        ],
+        "input_tokens": 2330,
+        "output_tokens": 1098,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "web_searches": 0,
+        "model_served": "claude-sonnet-5-5",
+        "estimated_cost_usd": 0.0156
+      }
+    ],
+    "web_searches": 2,
+    "estimated_cost_usd": 0.0399
+  },
+  "generated_at": "2026-12-20T01:29:04+00:00",
+  "date": "2026-12-20"
+}
