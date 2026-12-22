@@ -1,0 +1,87 @@
+{
+  "title": "Drive You Choose vs. Drive That Chooses You",
+  "essay_markdown": "\"This activity is in harmony with other activities in my life.\" That is one of the statements researchers use to measure a healthy kind of passion. Another statement, from the same family of questionnaires, reads: \"I almost have an obsessive feeling towards this activity.\" Both describe people who say they love what they do. The two sentences describe very different lives.\n\n## Two people, same enthusiasm\n\nPicture two people who both light up when they talk about their work, or their running, or the novel they're writing. Watching them for an hour, you couldn't tell them apart. The difference shows up when something gets in the way.\n\nThe first one misses a training session because a friend needs help moving. She's a little disappointed, then she carries boxes and forgets about it. The second one misses the same session and spends the evening anxious and replaying it, unable to be present anywhere else.\n\nPsychologist Robert Vallerand and colleagues built a model around this split. Harmonious passion, in their account, comes from an autonomous internalization: you freely choose the activity you like. Obsessive passion comes from a controlled internalization, which creates an internal pressure to engage in the activity. In their 2003 paper, harmonious passion promoted healthy adaptation, while obsessive passion thwarted it through negative affect and rigid persistence. When people with obsessive passion were prevented from doing the activity, they showed shame, anxiety, and rumination. Harmonious passion was unrelated to those reactions.\n\nSo when you ask yourself what drives you, the first answer isn't enough. Plenty of things can make you feel charged up. The better question is whether you are driving, or being driven.\n\n## How to tell which one you have\n\nIntensity won't tell you. Both kinds can feel like fire. What separates them is what happens around the activity.\n\nLook at the moments of absence. When you can't do the thing, do you feel mild longing, or shame? Look at the edges of your life: does the activity sit alongside friends, sleep, and other interests, or does it keep taking territory from them? Look at the \"should\" in your head. If your motivation arrives as \"I have to\" and a flicker of dread, that is pressure wearing the costume of passion.\n\nOne finding is worth sitting with. One paper notes that only harmonious passion positively predicts well-being over time, while obsessive passion is negatively associated with it or unrelated to it. Being passionate doesn't guarantee you'll be well. Being passionate in the right way is what matters.\n\nThis isn't a case for lukewarm living. Harmonious passion can be fierce, and it can demand early mornings and hard seasons. The test is who is making the demand: you, or a fear of who you'd be without the activity.\n\n## What to do with this today\n\nTonight, before bed, take two minutes and write down the moments from today when you felt most inspired and charged up. Then, next to each one, write either \"chose\" or \"had to.\" Be blunt. A moment you'd have walked away from without guilt is a \"chose.\" A moment where stopping would have felt like failing is a \"had to.\"\n\nThen do one small experiment this week. Pick your strongest drive and deliberately skip it once, on a day when nothing is at stake. Watch what comes up afterward. Mild missing means the drive is yours. Shame, restlessness, or an hour of rumination means something else has hold of it, and that is worth knowing about. It doesn't mean quitting. It means loosening the grip by giving the activity a defined place in your week and protecting your time for other things.\n\nYou'll end up with a short list of the activities that charge you up and leave you free. Build more of your days around those.\n\nThe best fuel is the kind you could put down, and still choose to pick up.",
+  "sources": [
+    {
+      "title": "Passion done well vs. passion done badly (Vallerand dualistic model)",
+      "url": "https://selfdeterminationtheory.org/SDT/documents/2003_VallerancBlanchardMageauKoesnterRatelleLeonardGagneMacolais_JPSP.pdf"
+    },
+    {
+      "title": "Passion and well-being in passionate vs. non-passionate people",
+      "url": "https://www.elaborer.org/pdf/2009_1.pdf"
+    },
+    {
+      "title": "The Power and Perils of Passion in the Quest for Self-Growth and Optimal Functioning",
+      "url": "https://www.apa.org/pubs/journals/features/cap-cap0000386.pdf"
+    }
+  ],
+  "word_count": 629,
+  "item": {
+    "number": 81,
+    "title": "What drives you?",
+    "body": "What are the times when you are most inspired, motivated, and charged up?",
+    "subitems": [],
+    "id": "101-questions-to-ask-yourself-in-life-081",
+    "source_title": "101 Questions To Ask Yourself in Life",
+    "source_url": "https://personalexcellence.co/blog/101-questions/",
+    "attribution": "Adapted from 101 Questions To Ask Yourself in Life by Personal Excellence (https://personalexcellence.co/blog/101-questions/)"
+  },
+  "prompt_version": "essay_v3",
+  "model": "claude-sonnet-5-5",
+  "research_model": "claude-haiku-5-5",
+  "research_notes": "## Passion done well vs. passion done badly (Vallerand dualistic model) | https://selfdeterminationtheory.org/SDT/documents/2003_VallerancBlanchardMageauKoesnterRatelleLeonardGagneMacolais_JPSP.pdf\n- Researchers Vallerand and colleagues split passion into two types. Harmonious passion comes from an autonomous internalization, so people pick the activity freely. Obsessive passion (OP) refers to a controlled internalization of an activity in one's identity that creates an internal pressure to engage in the activity that the person likes. Harmonious passion (HP) refers to an autonomous internalization that leads individuals to choose to engage in the activity that they like.\n- The paper's own summary: HP promotes healthy adaptation whereas OP thwarts it by causing negative affect and rigid persistence.\n- Obsessive passion was associated with negative affect (notably shame and anxiety) and rumination when the person is prevented from engaging in the passionate activity; harmonious passion was unrelated to these negative experiences (Vallerand et al., 2003, Study 1, as cited in a later Vallerand presidential address at selfdeterminationtheory.org/SDT/documents/2008_Vallerand_CanPsych.pdf).\n\n## Passion and well-being in passionate vs. non-passionate people | https://www.elaborer.org/pdf/2009_1.pdf\n- Authors note that only harmonious passion positively predicts well-being over time, while obsessive passion is either negatively associated or unrelated to it, replicating earlier studies by Rousseau & Vallerand and Vallerand et al.\n- The same paper reports that it is not all passionate activity engagement that guarantees well-being.\n\n## The Power and Perils of Passion in the Quest for Self-Growth and Optimal Functioning | https://www.apa.org/pubs/journals/features/cap-cap0000386.pdf\n- Review article stating that two types of passion exist (harmonious and obsessive) and that both can differently affect self-growth and, in turn, optimal functioning.\n- Scale example from the review: obsessive items include \"I almost have an obsessive feeling towards this activity,\" while harmonious items include \"This activity is in harmony with other activities in my life.\"\nNote: My search budget ran out before I could find a well-documented individual's story (situation, choice, cost, outcome), so no person profile is included.",
+  "variation": {
+    "length": 650,
+    "sections": [
+      "a real person's story (sourced)",
+      "done well vs. done badly",
+      "how to apply it today"
+    ],
+    "use_headings": true,
+    "opening": "a well-sourced quote",
+    "tone": "practical and direct",
+    "closing": "a short, memorable line",
+    "angle": {
+      "name": "done well vs. done badly",
+      "writer": "show the difference between the real practice and its counterfeit (for example, empathy versus people-pleasing), so the reader can tell which one they are doing",
+      "research": "an example that shows where the line falls between doing this well and a look-alike that goes wrong"
+    }
+  },
+  "warnings": [],
+  "api": {
+    "calls": [
+      {
+        "stage": "research",
+        "model": "claude-haiku-5-5",
+        "request_ids": [
+          "req_011CiG4YEPDDoR9QinQhfwbS"
+        ],
+        "input_tokens": 21797,
+        "output_tokens": 1702,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "web_searches": 2,
+        "model_served": "claude-haiku-5-5",
+        "estimated_cost_usd": 0.023
+      },
+      {
+        "stage": "write",
+        "model": "claude-sonnet-5-5",
+        "request_ids": [
+          "req_011CiG4YtW9sAvbttM68ufQn"
+        ],
+        "input_tokens": 2329,
+        "output_tokens": 1400,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "web_searches": 0,
+        "model_served": "claude-sonnet-5-5",
+        "estimated_cost_usd": 0.0187
+      }
+    ],
+    "web_searches": 2,
+    "estimated_cost_usd": 0.0417
+  },
+  "generated_at": "2026-12-22T03:34:29+00:00",
+  "date": "2026-12-22"
+}
