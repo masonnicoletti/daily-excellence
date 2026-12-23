@@ -1,0 +1,87 @@
+{
+  "title": "The Oldest Habit You Have",
+  "essay_markdown": "Historical and anthropological research, as reported by Volunteer Alberta, suggests that informal volunteering is a cultural universal. It's an instinct shared by all human beings, traceable back some 150,000 to 200,000 years. Nobody had to invent it. The same article adds a quiet complication: this kind of helping is poorly documented, even though it was woven deeply into early social life.\n\nThat detail is the useful one. Unasked-for help has always been mostly invisible: no records, no ceremony, no thanks. If helping is among the oldest things humans do, then offering it isn't a special act of virtue you have to psych yourself up for. It's closer to a muscle you already have, and the question is whether you use it.\n\nFred Rogers is a good picture of that muscle in use. At Rollins College in Florida, at about 20, he got involved in the Race Relations Committee, supporting the neighboring communities of Hannibal Square and Eatonville. The work was practical: raising money for a nursing home, wrapping presents at Christmastime. Nobody was waiting for a college student to show up. He saw something that needed doing and did it.\n\nHe had learned the habit early. A reader's account of Maxwell King's biography, *The Good Neighbor*, describes his mother giving to needy families in their church and beyond, with young Fred joining her on December trips to New York City to buy gifts. And when he was afraid as a child, she told him, \"Look for the helpers. You will always find people who are helping.\" He was still repeating that advice in his 1983 book, \"Mister Rogers Talks With Parents.\"\n\nPut the two threads together and the insight is this: helpfulness is mostly a matter of noticing, and noticing is trained by practice. Rogers's mother taught him to look for helpers, and he became one. Seeing and doing fed each other. Since the instinct is already in you, your task is to stop overriding it with \"they didn't ask.\"\n\nThere's a fair objection: unasked help can be intrusive. The answer is to make the offer small, specific, and easy to decline. Volunteer Alberta's article notes that even early medieval mutual aid wasn't purely selfless; it was partly a form of self-development. That's fine. You don't need pure motives. You need the offer to be real.\n\nToday, try this. Before your first meeting or when you first walk into your workplace or home, scan for one concrete need: a full trash bag, a colleague juggling boxes, a neighbor's bins at the curb. Then say, \"I'm going to grab this, okay?\" or \"Want me to take that?\" and do it. Do the same once more before the day ends, for someone you'd normally not think to help.\n\nWhat would I notice today if I were looking for something to do for someone else?",
+  "sources": [
+    {
+      "title": "Won't you be my neighbor?",
+      "url": "https://www.yourcommunitypaper.com/articles/wont-you-be-my-neighbor/"
+    },
+    {
+      "title": "The Good Neighbor: The Life and Work of Fred Rogers, by Maxwell King",
+      "url": "https://www.goodreads.com/book/show/38656999-the-good-neighbor"
+    },
+    {
+      "title": "(Re)Engaged: A Historical Perspective on Volunteerism",
+      "url": "https://volunteeralberta.ab.ca/articles/reengaged-a-historical-perspective-on-volunteerism"
+    }
+  ],
+  "word_count": 474,
+  "item": {
+    "number": 53,
+    "title": "Be Helpful",
+    "body": "Offer your help even if people don’t ask for it. There’s always something you can do for others.",
+    "subitems": [],
+    "id": "101-ways-to-be-a-better-person-053",
+    "source_title": "101 Ways To Be a Better Person",
+    "source_url": "https://personalexcellence.co/blog/101-ways-to-be-a-better-person/",
+    "attribution": "Adapted from 101 Ways To Be a Better Person by Personal Excellence (https://personalexcellence.co/blog/101-ways-to-be-a-better-person/)"
+  },
+  "prompt_version": "essay_v3",
+  "model": "claude-sonnet-5-5",
+  "research_model": "claude-haiku-5-5",
+  "research_notes": "## Won't you be my neighbor? | https://www.yourcommunitypaper.com/articles/wont-you-be-my-neighbor/\n- Fred Rogers grew up in Latrobe, Pennsylvania, began college at Dartmouth, and moved to Rollins College in Florida at about 20. He was born in the small town of Latrobe, Pennsylvania, and began his college career at Dartmouth College in New Hampshire before transferring to Rollins College in Winter Park, Florida, when he was just 20.\n- At Rollins, he took on unpaid community work. Alongside his studies, he found himself deeply involved in the community, particularly with the Race Relations Committee at Rollins. His work with the committee involved supporting neighboring African American communities in Hannibal Square and Eatonville, including raising money for a nursing home and wrapping presents at Christmastime.\n- The \"helpers\" advice came from his mother during his childhood fears. As he tells it, when he was afraid as a child, his mother would tell him, \"Look for the helpers. You will always find people who are helping.\"\n- Years later he kept repeating it. In his 1983 book, \"Mister Rogers Talks With Parents,\" he recounted the story of his mother's supportive words, saying he still held true to that advice.\n\n## The Good Neighbor: The Life and Work of Fred Rogers, by Maxwell King | https://www.goodreads.com/book/show/38656999-the-good-neighbor\n- Maxwell King's biography draws on original interviews, oral histories, and archival documents.\n- Rogers's mother modeled the habit of helping. Per a reader review of the book, Fred's mother taught both kindness and philanthropy, giving selflessly to all the needy families in their church and outside community. Fred would accompany his mother to New York City each December on trips to buy gifts for the community as well as for his family.\n- Note: the retrieved pages do not document the personal cost of this work in detail, so the essay would need the full book for the sequence of costs and consequences.\n\n## (Re)Engaged: A Historical Perspective on Volunteerism | https://volunteeralberta.ab.ca/articles/reengaged-a-historical-perspective-on-volunteerism\n- The article reports that historical and anthropological research indicates that informal volunteering is a cultural universal, an instinct common amongst all human beings, not a learned behavior present only in some cultures.\n- It dates that impulse to deep human history: its origins can be traced back to our origins, some 150,000-200,000 years ago.\n- It also flags a complication: this type of informal helping isn't well documented historically, despite being woven so deeply into our early social fabric.\n- Early medieval mutual aid was not purely selfless. The article calls it an early example of volunteering as a form of self-development, not selflessness.",
+  "variation": {
+    "length": 450,
+    "sections": [
+      "a real person's story (sourced)",
+      "where it comes from",
+      "how to apply it today"
+    ],
+    "use_headings": false,
+    "opening": "a surprising fact or research finding",
+    "tone": "practical and direct",
+    "closing": "a question to carry through the day",
+    "angle": {
+      "name": "where it comes from",
+      "writer": "trace the idea to its roots in a tradition, a thinker, or history, and show what that origin adds to how the reader can practice it today",
+      "research": "a credible source on the origin or history of this idea (a tradition, a thinker, or a historical moment)"
+    }
+  },
+  "warnings": [],
+  "api": {
+    "calls": [
+      {
+        "stage": "research",
+        "model": "claude-haiku-5-5",
+        "request_ids": [
+          "req_011CiHubLCzq8nHHNUio62D3"
+        ],
+        "input_tokens": 43745,
+        "output_tokens": 3361,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "web_searches": 2,
+        "model_served": "claude-haiku-5-5",
+        "estimated_cost_usd": 0.0261
+      },
+      {
+        "stage": "write",
+        "model": "claude-sonnet-5-5",
+        "request_ids": [
+          "req_011CiHucUe2qDAX1Q2ePz2uJ"
+        ],
+        "input_tokens": 2446,
+        "output_tokens": 1070,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "web_searches": 0,
+        "model_served": "claude-sonnet-5-5",
+        "estimated_cost_usd": 0.0156
+      }
+    ],
+    "web_searches": 2,
+    "estimated_cost_usd": 0.0417
+  },
+  "generated_at": "2026-12-23T02:58:24+00:00",
+  "date": "2026-12-23"
+}
