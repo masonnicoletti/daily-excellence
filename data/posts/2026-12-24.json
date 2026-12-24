@@ -1,0 +1,84 @@
+{
+  "title": "The Little Book With Red Lines",
+  "essay_markdown": "Benjamin Franklin sat down with a small book and ruled its pages. He crossed the columns with thirteen red lines, one for each virtue he hoped to build. Then he did something quietly practical: he marked each fault with a little black spot.\n\nHe was not writing a grand philosophy. He was making a tool.\n\n## A Handbook Is Older Than the Buzzword\n\nToday, a \"life handbook\" can sound like a modern productivity project. Franklin's version shows what it was always meant to be: a working document, not a portrait of who you wish you were.\n\nIn his Autobiography, Franklin explains that his list first held twelve virtues. He had included, under thirteen names, everything that then occurred to him as necessary or desirable. A Quaker friend's criticism of his pride led him to add Humility. So the handbook grew because someone saw a blind spot he hadn't.\n\nHe also made a choice that is easy to skip past. He took on one virtue at a time rather than attempting the whole at once. He gave a week's strict attention to each in turn. In the first week, his great guard was to avoid every least offense against Temperance.\n\nThat is the insight worth keeping: a handbook works because it turns a large ambition into a small, repeatable check. The mission statement is the easy part. What matters is the ruled page that shows you, honestly, where you stood this week.\n\nStephen Covey gave the idea its modern form in 1989, when *The 7 Habits of Highly Effective People* suggested that individuals write personal mission statements, as part of \"begin with the end in mind.\" Covey described the aim as \"defining the personal, moral, and ethical guidelines within which you can most happily express and fulfill yourself.\" Companies had written mission statements for years, defining who they are and why they do what they do. Covey asked the same of a person. Franklin shows what comes after the words: the tracking.\n\n## What the Black Spots Teach\n\nIt would be easy to read Franklin's spots as a scorecard for self-punishment. But the spots were information, not verdicts. He credited the practice, in his own words, for good things: to Temperance he ascribed his long-continued health, and to industry and frugality his early financial ease.\n\nThat answers a common worry, that a handbook will make you feel judged by your own pages. The blind-spots section is not a confession. It is where a friend's honest remark, like the Quaker's, gets written down so it can change something.\n\n## Start With One Ruled Page\n\nToday, before your first meeting or your first scroll through the news, take one sheet of paper or a new note on your phone. Write three headings: What I'm aiming at, What I'm good at, and What I tend to miss. Put one sentence under each. Don't polish.\n\nThen pick a single thing from the last heading to watch for this week. Tonight, mark the day with a dot if you slipped and leave it blank if you didn't. Next week, add one line to the page.\n\nIf you're stuck on the blind spots, ask someone who knows you well what they'd add. Franklin's list improved that way.\n\nFranklin's book began with a few lines and a pen, and it stayed small enough to carry. Yours can too. Rule the page, make your first little mark, and let it grow.",
+  "sources": [
+    {
+      "title": "“Plan for Attaining Moral Perfection” from the Autobiography of Benjamin Franklin",
+      "url": "https://4score.org/historical-documents/plan-attaining-moral-perfection-autobiography-benjamin-franklin"
+    },
+    {
+      "title": "Personal Mission Statements Of 5 Famous CEOs (And Why You Should Write One Too)",
+      "url": "https://www.fastcompany.com/3026791/personal-mission-statements-of-5-famous-ceos-and-why-you-should-write-one-too"
+    }
+  ],
+  "word_count": 552,
+  "item": {
+    "number": 17,
+    "title": "Create your life handbook",
+    "body": "Your life handbook is your manual to live your best life. It contains your mission statement, values, goals, personal strengths, blind spots, and action plans. Start with a few basic pages, and then build on them.",
+    "subitems": [],
+    "related_read": "Create Your Life Handbook",
+    "id": "101-ways-to-live-your-life-to-the-fullest-017",
+    "source_title": "101 Ways To Live Your Life To The Fullest",
+    "source_url": "https://personalexcellence.co/blog/101-ways-to-live-your-life-to-the-fullest/",
+    "attribution": "Adapted from 101 Ways To Live Your Life To The Fullest by Personal Excellence (https://personalexcellence.co/blog/101-ways-to-live-your-life-to-the-fullest/)"
+  },
+  "prompt_version": "essay_v3",
+  "model": "claude-sonnet-5-5",
+  "research_model": "claude-haiku-5-5",
+  "research_notes": "## “Plan for Attaining Moral Perfection” from the Autobiography of Benjamin Franklin | https://4score.org/historical-documents/plan-attaining-moral-perfection-autobiography-benjamin-franklin\n- Situation: In chapter 10 of the Autobiography of Benjamin Franklin, he outlines a system devised to achieve 13 specific virtues.\n- Choice: Franklin wrote that he chose to take on one virtue at a time rather than attempting the whole at once.\n- Method: He crossed the columns with thirteen red lines and marked each fault with a little black spot. He gave a week's strict attention to each virtue in turn; in the first week, his great guard was to avoid every least offense against Temperance.\n- Trigger: his list first had twelve virtues. Franklin's own account, quoted on this page, says he included under thirteen names of virtues all that at that time occurred to him as necessary or desirable. A Quaker friend's criticism of his pride led him to add Humility, per other copies of the text (e.g., Franklin's Autobiography excerpt at 7-48).\n- Outcomes: Franklin credited the practice in his own words: To Temperance he ascribes his long-continued health, and industry and frugality to his early financial ease.\n- Dating conflict: one source says Franklin began around 1733, citing a 1916 editor's footnote that dates the little book to July 1, 1733. Another claims 1726 at age 20, but that page is a commercial app site, so treat it with caution.\n\n## Personal Mission Statements Of 5 Famous CEOs (And Why You Should Write One Too) | https://www.fastcompany.com/3026791/personal-mission-statements-of-5-famous-ceos-and-why-you-should-write-one-too\n- Origin of the modern form: When Stephen R. Covey wrote The 7 Habits of Highly Successful People in 1989, he put a spin on the idea, suggesting that individuals create their own mission statement as part of his second habit: begin with the end in mind.\n- Organizational roots: Companies have developed mission statements for years. It helps guide them by defining who they are and why they do what they do.\n- Covey's own framing of the habit, as quoted by a secondary site, is \"defining the personal, moral, and ethical guidelines within which you can most happily express and fulfill yourself.\" (Wealth Conservancy blog, https://www.thewealthconservancy.com/a-personal-mission-statement-reviving-an-old-idea/)\n- Writer's note: the sources I found don't agree on how far back the idea goes. Claims that the form dates to the 1500s (Jesuit \"missions\") come from a Medium post; I didn't include it because it's weakly sourced. Franklin's chart above is an earlier, practical precursor to the personal-plan idea.",
+  "variation": {
+    "length": 550,
+    "sections": [
+      "a real person's story (sourced)",
+      "where it comes from",
+      "how to apply it today"
+    ],
+    "use_headings": true,
+    "opening": "a short scene or moment from a real person's life",
+    "tone": "warm and gentle",
+    "closing": "a callback to the opening",
+    "angle": {
+      "name": "where it comes from",
+      "writer": "trace the idea to its roots in a tradition, a thinker, or history, and show what that origin adds to how the reader can practice it today",
+      "research": "a credible source on the origin or history of this idea (a tradition, a thinker, or a historical moment)"
+    }
+  },
+  "warnings": [],
+  "api": {
+    "calls": [
+      {
+        "stage": "research",
+        "model": "claude-haiku-5-5",
+        "request_ids": [
+          "req_011CiKoJ8hHMAZ9CQphTA2Ci"
+        ],
+        "input_tokens": 36729,
+        "output_tokens": 2481,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "web_searches": 2,
+        "model_served": "claude-haiku-5-5",
+        "estimated_cost_usd": 0.0249
+      },
+      {
+        "stage": "write",
+        "model": "claude-sonnet-5-5",
+        "request_ids": [
+          "req_011CiKoK2mNUay4pWHUAH5ie"
+        ],
+        "input_tokens": 2504,
+        "output_tokens": 1201,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "web_searches": 0,
+        "model_served": "claude-sonnet-5-5",
+        "estimated_cost_usd": 0.017
+      }
+    ],
+    "web_searches": 2,
+    "estimated_cost_usd": 0.0419
+  },
+  "generated_at": "2026-12-24T02:56:59+00:00",
+  "date": "2026-12-24"
+}
