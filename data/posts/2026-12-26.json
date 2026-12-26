@@ -1,0 +1,89 @@
+{
+  "title": "The Price of the Lesson",
+  "essay_markdown": "Before Harry Potter existed in any form the world could buy, J.K. Rowling was, in her own words, \"as skint as you can be without being homeless.\" She said she was also \"clinically depressed,\" according to a page quoting her about that time. She had applied for welfare benefits to care for her one-year-old daughter after a short marriage ended.\n\nYears later, at Harvard's 2008 commencement, she described that stretch as a failure \"on an epic scale\" by conventional measures. She called the period \"a dark one,\" and said that for a long time any light at the end of the tunnel was a hope rather than a reality.\n\nThe easy version of this story skips straight to the sequel. Failure teaches, success follows, everyone nods. But the lesson arrived inside the dark period, not after it, and it came with a bill. Rowling had feared failure more than poverty, and then got both. Earlier, in her job at Amnesty International's London headquarters, daily case files had left her with \"literal nightmares.\" Nobody was handing out wisdom for free.\n\nWhat she took from it was specific. Failure, she said, meant \"a stripping away of the inessential.\" She stopped pretending to be anything other than what she was and put her energy into the one work that mattered. It gave her \"an inner security that I had never attained by passing examinations,\" and she learned she had \"a strong will, and more discipline than I had suspected.\"\n\nSo the honest point is this: failure doesn't teach you automatically. It sends an invoice, in money, confidence, and sleep, and the lesson is what you get only if you stay long enough to collect it. The temptation is to pay the cost and then rush past the receipt, eager to feel better, never asking what was actually stripped away.\n\nThat is why the learning has to be deliberate, and soon. Today, take one setback that still stings, whether a rejected proposal, a failed launch, or a collapsed plan. Write two columns on a page. In the first, list what it cost you, plainly. In the second, list what is no longer true of you or your plans because of it: a pretense dropped, a habit exposed, a strength you didn't know you had. Then circle one item in the second column and decide where you'll use it this week.\n\nDon't skip the first column. Naming the cost keeps you from pretending the failure was secretly pleasant, and it makes the second column earn its place.\n\nRowling's fame came later, and it's the part everyone remembers. But the first fact is the one worth keeping: someone with almost nothing left, who had already paid for the lesson, decided to use it.",
+  "sources": [
+    {
+      "title": "Harvard Magazine: J.K. Rowling's 2008 Harvard Commencement address",
+      "url": "https://www.harvardmagazine.com/2008/06/the-fringe-benefits-failure-the-importance-imagination"
+    },
+    {
+      "title": "Creative Mind: J.K. Rowling on Writing and Depression",
+      "url": "https://thecreativemind.net/3107/jk-rowling-on-writing-and-depression/"
+    },
+    {
+      "title": "Entrepreneur On Fire: Speech transcript, J.K. Rowling",
+      "url": "https://www.eofire.com/podcast/speech-j-k-rowling/"
+    }
+  ],
+  "word_count": 458,
+  "item": {
+    "number": 30,
+    "title": "Failure",
+    "body": "is a necessary part of success. Every great success is almost always preceded by a great failure. It’s more important that you learn from your failure(s) and harness the lesson(s) so you can achieve your next success.",
+    "subitems": [],
+    "joiner": ": ",
+    "related_read": "How To Start When You Have Nothing",
+    "id": "101-life-principles-to-live-by-daily-030",
+    "source_title": "101 Life Principles To Live By Daily",
+    "source_url": "https://personalexcellence.co/blog/life-principles/",
+    "attribution": "Adapted from 101 Life Principles To Live By Daily by Personal Excellence (https://personalexcellence.co/blog/life-principles/)"
+  },
+  "prompt_version": "essay_v3",
+  "model": "claude-sonnet-5-5",
+  "research_model": "claude-haiku-5-5",
+  "research_notes": "## Harvard Magazine: J.K. Rowling's 2008 Harvard Commencement address | https://www.harvardmagazine.com/2008/06/the-fringe-benefits-failure-the-importance-imagination\n- Rowling's speech, \"The Fringe Benefits of Failure, and the Importance of Imagination,\" was delivered at Harvard in June 2008. She describes a period when she was 21 years out from graduation and says she had \"failed on an epic scale\" by conventional measures.\n- Her parents, who came from impoverished backgrounds, had hoped she would take a vocational degree. She instead switched to Classics, and she says she feared failure more than poverty.\n- She says that \"failure meant a stripping away of the inessential,\" and that she stopped pretending to be anything other than what she was, focusing her energy on the one work that mattered to her.\n- Her lessons: Failure gave me an inner security that I had never attained by passing examinations. She also says she learned she had \"a strong will, and more discipline than I had suspected.\"\n- She calls the period \"a dark one\" and says that for a long time, any light at the end of the tunnel was a hope rather than a reality.\n\n## Creative Mind: J.K. Rowling on Writing and Depression | https://thecreativemind.net/3107/jk-rowling-on-writing-and-depression/\n- Quoting Rowling, the page says she applied for welfare benefits to care for her 1-year-old daughter after a short marriage.\n- Rowling is quoted as saying: \"We were as skint as you can be without being homeless and at that point I was definitely clinically depressed.\"\n- The page notes she wrote her first Harry Potter book to help overcome that depression. (Secondary summary; I did not verify the quote against an original interview.)\n\n## Entrepreneur On Fire: Speech transcript, J.K. Rowling | https://www.eofire.com/podcast/speech-j-k-rowling/\n- In the transcript of the same speech, Rowling describes her early-20s job in the research department at Amnesty International's London headquarters, which she took to pay rent while writing on the side.\n- She says that reading the case files each day left her with a cost: \"I began to have nightmares, literal nightmares, about some of the things I saw, heard, and read.\"\n- Note: I could not retrieve a separate, cost-focused second story about another person within the search budget. The Rowling material above covers both the success-through-failure arc and its costs (failed marriage, poverty, depression, and nightmares).",
+  "variation": {
+    "length": 450,
+    "sections": [
+      "a real person's story (sourced)",
+      "the cost or tension",
+      "how to apply it today"
+    ],
+    "use_headings": false,
+    "opening": "a surprising fact or research finding",
+    "tone": "calm and reflective",
+    "closing": "a callback to the opening",
+    "angle": {
+      "name": "the cost or tension",
+      "writer": "be honest about what living this idea really costs, or what it competes with, and show why it is still worth it",
+      "research": "a story of a real person for whom living this idea had a real cost or meant a hard trade-off"
+    }
+  },
+  "warnings": [],
+  "api": {
+    "calls": [
+      {
+        "stage": "research",
+        "model": "claude-haiku-5-5",
+        "request_ids": [
+          "req_011CiPZemiSfftAotQWW5uBD"
+        ],
+        "input_tokens": 36773,
+        "output_tokens": 2669,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "web_searches": 2,
+        "model_served": "claude-haiku-5-5",
+        "estimated_cost_usd": 0.025
+      },
+      {
+        "stage": "write",
+        "model": "claude-sonnet-5-5",
+        "request_ids": [
+          "req_011CiPZfkb1S1Yd63QADX9qD"
+        ],
+        "input_tokens": 2360,
+        "output_tokens": 1005,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "web_searches": 0,
+        "model_served": "claude-sonnet-5-5",
+        "estimated_cost_usd": 0.0148
+      }
+    ],
+    "web_searches": 2,
+    "estimated_cost_usd": 0.0398
+  },
+  "generated_at": "2026-12-26T02:40:25+00:00",
+  "date": "2026-12-26"
+}
