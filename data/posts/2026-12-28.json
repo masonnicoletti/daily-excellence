@@ -1,0 +1,83 @@
+{
+  "title": "What Are You Actually Saying Yes To?",
+  "essay_markdown": "Have you ever noticed how rarely \"settling\" feels like a decision? It feels like a Tuesday. You stay in the job, keep the friend, and say \"fine\" to the thing that's fine.\n\nHere is a story about someone who did settle, on purpose, and what it reveals. In a 2017 CNBC Make It piece, a real estate founder described a year when interest rates were 18 percent. In his words, \"I had huge overhead and was in debt for $400,000.\" No one was buying, and he had 400 agents to support. His choice: \"I swallowed my pride and got a day job running the sales office of a new condominium complex.\" He admitted his bosses loved him, \"but I despised not being the boss.\" He left his firm, The Corcoran Group, in the hands of his partner, Esther Kaplan, who ran it daily. Six months later he had earned $100,000 in salary to pay down the debt, and he wrote that the fast move \"actually saved my business.\"\n\nNotice what he never did. He never stopped wanting his company. The day job was a bridge, and he knew exactly where it led. That's the difference between settling and a detour: a detour has a destination you can name.\n\nThis is why \"don't settle\" pays off. Wanting something specific gives you a ruler. Without one, every option looks acceptable, because nothing is being measured against anything. With one, you can tell a stepping stone from a resting place, and the choice stops being vague.\n\nThere's a fair objection. Psychologist Barry Schwartz and colleagues found in a 2002 paper in the Journal of Personality and Social Psychology that \"maximizers,\" people who always chase the best, reported less life satisfaction, happiness, and optimism, and more regret and depression, than \"satisficers,\" who accept good enough. Those are correlations, not proof, but they're worth heeding. The answer isn't to demand perfection from every sandwich and sweater. It's to be picky about the few things that define your life, and relaxed about the rest. Know your non-negotiables, then let everything else be pleasantly good enough.\n\nSo refusing to settle doesn't mean scanning for upgrades. It means knowing what you want clearly enough that a \"fine\" can't sneak past you.\n\nToday, take a scrap of paper and write two lists. On the first, put up to three areas where \"fine\" is quietly costing you: work, a relationship, a habit. On the second, write one sentence for each describing what you actually want there. Then circle one and decide whether your current situation is a bridge to it or a resting place. If it's a bridge, name the destination. If it's a resting place, write down one small step you can take this week.",
+  "sources": [
+    {
+      "title": "Barry Schwartz et al., \"Maximizing Versus Satisficing: Happiness Is a Matter of Choice\" (2002)",
+      "url": "https://works.swarthmore.edu/fac-psychology/101/"
+    },
+    {
+      "title": "\"10 sacrifices successful people make for their dreams\" (CNBC Make It, 2017)",
+      "url": "https://www.cnbc.com/make-it/2017/08/16/10-sacrifices-successful-people-make-for-their-dreams.html"
+    }
+  ],
+  "word_count": 458,
+  "item": {
+    "number": 57,
+    "title": "Don’t settle",
+    "body": "In the same vein as #56, don’t settle for less. Don’t settle for someone you don’t like as your partner. Don’t settle for a job you don’t like. Don’t settle for friends who make you feel like a lesser person. Don’t settle for a weight you are unhappy with. Go for what you really want.",
+    "subitems": [],
+    "id": "101-ways-to-live-your-life-to-the-fullest-057",
+    "source_title": "101 Ways To Live Your Life To The Fullest",
+    "source_url": "https://personalexcellence.co/blog/101-ways-to-live-your-life-to-the-fullest/",
+    "attribution": "Adapted from 101 Ways To Live Your Life To The Fullest by Personal Excellence (https://personalexcellence.co/blog/101-ways-to-live-your-life-to-the-fullest/)"
+  },
+  "prompt_version": "essay_v3",
+  "model": "claude-sonnet-5-5",
+  "research_model": "claude-haiku-5-5",
+  "research_notes": "## Barry Schwartz et al., \"Maximizing Versus Satisficing: Happiness Is a Matter of Choice\" (2002) | https://works.swarthmore.edu/fac-psychology/101/\n- Published in the Journal of Personality and Social Psychology, vol. 83, issue 5, 2002, by Barry Schwartz, Andrew Ward, J. Monterosso, S. Lyubomirsky, K. White, and D. R. Lehman (Swarthmore College and co-authors).\n- Study 1 used a Maximization Scale. Maximizers reported significantly less life satisfaction, happiness, optimism, and self-esteem, and significantly more regret and depression, than did satisficers. The paper describes these as correlations, not proof that maximizing causes the lower scores.\n- Study 2 found maximizers less satisfied than nonmaximizers (satisficers) with consumer decisions, and more likely to engage in social comparison.\n- Study 4 found maximizers more sensitive to regret and less satisfied in an ultimatum bargaining game.\n- Caution for the essay: this research supports satisficing (accepting \"good enough\"), which cuts against \"go for the best.\" Schwartz's own advice is to learn to embrace and appreciate satisficing. The essay should either address this tension or frame the idea as \"want what you want\" rather than \"always aim for the top.\"\n\n## \"10 sacrifices successful people make for their dreams\" (CNBC Make It, 2017) | https://www.cnbc.com/make-it/2017/08/16/10-sacrifices-successful-people-make-for-their-dreams.html\n- Situation, as the founder tells it: One year, when interest rates were 18 percent, I had huge overhead and was in debt for $400,000. I was sweating big time; no one was buying real estate and I had 400 agents to support.\n- Choice: I swallowed my pride and got a day job running the sales office of a new condominium complex. My bosses loved me, but I despised not being the boss.\n- Handover: the founder left The Corcoran Group in the trusted hands of my business partner, Esther Kaplan, who continued to run it daily.\n- What changed: Six months later, I'd earned $100,000 in salary to pay down the debt and cover a chunk of overhead. I quickly forgot about my embarrassment; that fast move actually saved my business.\n- Note: this is a first-person account in a CNBC contributor piece, not a reported profile. The essay's theme of not settling fits a case where the founder took a job they disliked on purpose, so the story is partly about settling for a short time to keep the dream alive. Verify the founder's identity and details before using the name.",
+  "variation": {
+    "length": 450,
+    "sections": [
+      "a real person's story (sourced)",
+      "why it works",
+      "how to apply it today"
+    ],
+    "use_headings": false,
+    "opening": "a question to the reader",
+    "tone": "playful and light",
+    "closing": "one small action to take today",
+    "angle": {
+      "name": "why it works",
+      "writer": "explain the psychological or practical reason this idea pays off: what actually changes, in a person or between people, when someone lives it",
+      "research": "a study (its actual finding, who ran it, and who or how many it studied) or an expert's explanation of why this idea works"
+    }
+  },
+  "warnings": [],
+  "api": {
+    "calls": [
+      {
+        "stage": "research",
+        "model": "claude-haiku-5-5",
+        "request_ids": [
+          "req_011CiTLBNtFYRsyLovUAm4PY"
+        ],
+        "input_tokens": 26435,
+        "output_tokens": 2518,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "web_searches": 2,
+        "model_served": "claude-haiku-5-5",
+        "estimated_cost_usd": 0.0239
+      },
+      {
+        "stage": "write",
+        "model": "claude-sonnet-5-5",
+        "request_ids": [
+          "req_011CiTLCFzYjEtY1JZ5sJerQ"
+        ],
+        "input_tokens": 2467,
+        "output_tokens": 1009,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "web_searches": 0,
+        "model_served": "claude-sonnet-5-5",
+        "estimated_cost_usd": 0.015
+      }
+    ],
+    "web_searches": 2,
+    "estimated_cost_usd": 0.0389
+  },
+  "generated_at": "2026-12-28T02:26:06+00:00",
+  "date": "2026-12-28"
+}
