@@ -1,0 +1,84 @@
+{
+  "title": "The Last Ten Minutes Are the Hardest",
+  "essay_markdown": "When was the last time you felt most impatient: at the start of a wait, or just before it ended?\n\nNelson Mandela spent decades in prison. He was sentenced to life imprisonment on 12 June 1964 and remained on Robben Island until the end of March 1982, when he was moved to Pollsmoor Prison on the mainland. Looking back, he said: \"Prison is itself a tremendous education in the need for patience and perseverance.\"\n\nNotice that he didn't call patience a mood. He called it an education, something learned, with a cost. Prisoners wrote a manuscript by passing pages along an \"assembly line\" of readers. When officials found it during the construction of a wall, Mandela, Sisulu and Kathrada, whose handwriting was on the original, lost their study privileges for four years. Patience for them meant continuing the work without any promise of when it would pay off.\n\nHere is why that matters for your Tuesday. A study by Annabelle Roberts and Ayelet Fishbach looked at real waits: a presidential election, getting a first COVID-19 vaccine, boarding a bus. The distress of waiting escalated as the wait neared its end. Follow-up experiments pointed to a desire for closure, and the effect held even when they controlled for how long people had already waited.\n\nSo impatience isn't mainly about the clock. It's about craving the ending. The late friend isn't torturing you minute by minute; your mind is grabbing for the moment the uncertainty resolves, and that grab is what produces the anxiety. (The study measured self-reported impatience, so it can't tell us that practicing patience cures anxiety. But it shows where the tension lives.)\n\nThat is where presence earns its keep. Being present isn't pretending the clock doesn't exist. It's refusing to spend your attention on the finish line. When you stop leaning toward closure, you get the minutes back, and you stop handing your mood to someone else's lateness.\n\nThat doesn't mean you should tolerate chronic disrespect. You can still say, kindly, \"I need you to be on time.\" Just say it from a calm place, not while gripping your phone.\n\nSo today, catch the lean. The next time you're waiting, for a person, a reply, a elevator, a kettle, notice the moment you start craving the ending. Then do one specific thing with your hands or eyes: name three things you can see, or finish one small task like clearing a single inbox thread. Do the same thing in the last stretch of any wait, because that's when the pull is strongest.\n\nYou can't control when the door opens. You can control what you do while you're standing there.\n\nWhat would I notice right now if I weren't waiting for the ending?",
+  "sources": [
+    {
+      "title": "Nelson Mandela's prison years",
+      "url": "https://artsandculture.google.com/story/IwWB0EVYSJpvJg?hl=en-US"
+    },
+    {
+      "title": "Impatience Over Time",
+      "url": "https://journals.sagepub.com/doi/10.1177/19485506231209002"
+    }
+  ],
+  "word_count": 454,
+  "item": {
+    "number": 74,
+    "title": "Be Patient",
+    "body": "Do you get irritated when something/someone is late? Time is fluid; it’s a construct created to help us organize our schedules. Learn to be present and live in the moment instead. Impatience breeds anxiety; Patience brings calmness.",
+    "subitems": [],
+    "related_read": "How To Be Patient: The Only Guide I’ll Ever Write on Becoming Patient",
+    "id": "101-ways-to-be-a-better-person-074",
+    "source_title": "101 Ways To Be a Better Person",
+    "source_url": "https://personalexcellence.co/blog/101-ways-to-be-a-better-person/",
+    "attribution": "Adapted from 101 Ways To Be a Better Person by Personal Excellence (https://personalexcellence.co/blog/101-ways-to-be-a-better-person/)"
+  },
+  "prompt_version": "essay_v3",
+  "model": "claude-sonnet-5-5",
+  "research_model": "claude-haiku-5-5",
+  "research_notes": "## Nelson Mandela's prison years | https://artsandculture.google.com/story/IwWB0EVYSJpvJg?hl=en-US\n- Mandela was sentenced on 7 November 1962 by the Pretoria Magistrates Court to a five-year term, and he was later given life: Mr Mandela and seven others were sentenced to life imprisonment on 12 June 1964.\n- He spent years on Robben Island. He remained on Robben Island until the end of March 1982 after which he was transferred to Pollsmoor Prison on the mainland.\n- In his own words: \"Prison is itself a tremendous education in the need for patience and perseverance.\"\n- The choice to keep working in prison had a cost. Prisoners wrote a manuscript by passing pages through an \"assembly line\" of readers. Their later discovery by prison officials during the construction of a wall, resulted in Mr Mandela, Mr Sisulu and Mr Kathrada – whose handwriting was on the original – in losing their study privileges for four years.\n- Caveat: this page is a curated exhibit from the Nelson Mandela Center of Memory staff. Other popular accounts (for example, a Medium post and a motivational blog) add unverified details, so I left them out.\n\n## Impatience Over Time | https://journals.sagepub.com/doi/10.1177/19485506231209002\n- Authors Annabelle R. Roberts and Ayelet Fishbach published this in 2025 in *Social Psychological and Personality Science*.\n- The study examined real-world waits: presidential election (Study 1), receiving the first COVID-19 vaccine (Study 2), and boarding a bus (Study 3).\n- Main finding: the distress of waiting escalates when the wait is almost over.\n- Mechanism: Follow-up experiments found that a desire for closure underlies this effect, and that impatience increases at the end of the wait controlling for how long people have already been waiting (Supplemental Studies 1–4).\n- Relevance to \"Be Patient\": the finding suggests impatience is tied to wanting closure, not just to elapsed time. This is a useful counterpoint for an essay about presence. Note that the study measured self-reported impatience and did not test whether patience training reduces anxiety.",
+  "variation": {
+    "length": 450,
+    "sections": [
+      "a real person's story (sourced)",
+      "why it works",
+      "how to apply it today"
+    ],
+    "use_headings": false,
+    "opening": "a question to the reader",
+    "tone": "energetic and rallying",
+    "closing": "a question to carry through the day",
+    "angle": {
+      "name": "why it works",
+      "writer": "explain the psychological or practical reason this idea pays off: what actually changes, in a person or between people, when someone lives it",
+      "research": "a study (its actual finding, who ran it, and who or how many it studied) or an expert's explanation of why this idea works"
+    }
+  },
+  "warnings": [],
+  "api": {
+    "calls": [
+      {
+        "stage": "research",
+        "model": "claude-haiku-5-5",
+        "request_ids": [
+          "req_011CiVPBJuzgNGdgzo65UXcQ"
+        ],
+        "input_tokens": 32840,
+        "output_tokens": 2540,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "web_searches": 2,
+        "model_served": "claude-haiku-5-5",
+        "estimated_cost_usd": 0.0246
+      },
+      {
+        "stage": "write",
+        "model": "claude-sonnet-5-5",
+        "request_ids": [
+          "req_011CiVPCDteWoeSyBRdw8dmw"
+        ],
+        "input_tokens": 2307,
+        "output_tokens": 961,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "web_searches": 0,
+        "model_served": "claude-sonnet-5-5",
+        "estimated_cost_usd": 0.0142
+      }
+    ],
+    "web_searches": 2,
+    "estimated_cost_usd": 0.0388
+  },
+  "generated_at": "2026-12-29T04:26:37+00:00",
+  "date": "2026-12-29"
+}
