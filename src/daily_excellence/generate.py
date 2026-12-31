@@ -47,16 +47,25 @@ def load_prompt(version: str = config.ACTIVE_PROMPT) -> dict:
     return prompt
 
 
+def sample_length(length, rng: random.Random) -> int:
+    """A list of word counts picks one (v1-v3); {"min", "max"} picks uniformly in that range (v4+)."""
+    if isinstance(length, dict):
+        return rng.randint(length["min"], length["max"])
+    return rng.choice(length)
+
+
 def sample_variation(spec: dict, rng: random.Random) -> dict:
     """Randomly choose today's structure so essays don't share one skeleton.
 
     v3+ specs list "angles": each essay goes deep on one angle, whose "writer" and "research"
-    instructions steer both stages, in a fixed order (story, angle, application). v1/v2 specs
+    instructions steer both stages, in a fixed order (v3: story, angle, application; a spec's
+    "order" list overrides it, with "{angle}" standing for the angle's name). v1/v2 specs
     list "sections" instead, sampled and shuffled exactly as before."""
     angle = None
     if "angles" in spec:
         angle = rng.choice(spec["angles"])
-        sections = ["a real person's story (sourced)", angle["name"], "how to apply it today"]
+        order = spec.get("order", ["a real person's story (sourced)", "{angle}", "how to apply it today"])
+        sections = [s.replace("{angle}", angle["name"]) for s in order]
     else:
         secs = spec["sections"]
         lo, hi = secs["optional_count"]
@@ -67,7 +76,7 @@ def sample_variation(spec: dict, rng: random.Random) -> dict:
         apply = [s for s in sections if s.startswith("how to apply")]
         sections = [s for s in sections if s not in apply] + apply
     plan = {
-        "length": rng.choice(spec["length"]),
+        "length": sample_length(spec["length"], rng),
         "sections": sections,
         "use_headings": rng.random() < spec["use_headings_probability"],
         "opening": rng.choice(spec["opening"]),

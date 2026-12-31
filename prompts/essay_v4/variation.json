@@ -1,0 +1,47 @@
+{
+  "length": {"min": 300, "max": 500},
+  "order": ["{angle}, in the author's reflection", "at most one study, in depth (optional)", "a real person's story, if it fits (optional)"],
+  "angles": [
+    {
+      "name": "why it works",
+      "writer": "explain the psychological, social, or biological reason this idea pays off: what actually changes, in a person or between people, when someone lives it",
+      "research": "a peer-reviewed study (its actual finding, who ran it, and who or how many it studied) showing why this idea works"
+    },
+    {
+      "name": "a common misconception",
+      "writer": "name what people commonly get wrong about this idea, and show the truer version of it, as the research reveals it",
+      "research": "research or an expert academic source that corrects a popular misunderstanding of this idea"
+    },
+    {
+      "name": "done well vs. done badly",
+      "writer": "show the difference between the real practice and its counterfeit (for example, empathy versus people-pleasing), so the reader can tell which one they are doing",
+      "research": "a study or academic source that distinguishes the healthy form of this idea from a look-alike that goes wrong"
+    },
+    {
+      "name": "the mechanism",
+      "writer": "explain what is happening underneath: the processes in the brain, the body, or the social system that make this idea matter",
+      "research": "neuroscience, physiology, or social-science research on the mechanism behind this idea (what happens in the brain, body, or social system)"
+    }
+  ],
+  "use_headings_probability": 0,
+  "opening": [
+    "an abstract or philosophical observation, quickly grounded in something concrete",
+    "a surprising research finding",
+    "a short scene or moment from a real person's life",
+    "a question to the reader",
+    "a well-sourced quote",
+    "a bold one-sentence claim"
+  ],
+  "tone": [
+    "contemplative and unhurried",
+    "incisive and clear-eyed",
+    "warm but rigorous",
+    "quietly provocative"
+  ],
+  "closing": [
+    "a question to carry through the day",
+    "a short, memorable line",
+    "a callback to the opening",
+    "a quiet implication of the research"
+  ]
+}

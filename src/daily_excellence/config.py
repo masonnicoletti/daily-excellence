@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parents[2]
 PROMPTS_DIR = ROOT / "prompts"
 POSTS_DATA_DIR = ROOT / "data" / "posts"
 
-ACTIVE_PROMPT = "essay_v3"
+ACTIVE_PROMPT = "essay_v4"
 
 # Writer: drafts the essay. In two-stage prompts (v2+) it never reads raw search results.
 MODEL = "claude-sonnet-5-5"
@@ -37,7 +37,7 @@ TIMEZONE = "America/New_York"
 PREPARE_AFTER_HOUR = 17     # runs from 5 PM Eastern on prepare the next day's essay
 RELEASE_HOUR = 5            # the site shows a post from 5 AM Eastern on its date (keep in sync with base.html)
 BLOCKED_DOMAINS = ["personalexcellence.co"]  # ToS: no automated access (subdomains covered)
-WORD_RANGE = (200, 1100)
+WORD_RANGE = (240, 650)    # validation bounds; essay_v4 targets 300-500 words
 
 
 def load_dotenv(path: Path = ROOT / ".env") -> None:

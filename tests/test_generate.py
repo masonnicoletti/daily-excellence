@@ -11,7 +11,7 @@ ITEM = {
 
 
 def test_prompt_renders_with_variation():
-    p = generate.load_prompt()
+    p = generate.load_prompt("essay_v3")
     v = generate.sample_variation(p["variation"], random.Random(1))
     assert v["sections"][-1].startswith("how to apply")
     assert any("real person" in s for s in v["sections"])
@@ -106,6 +106,34 @@ def test_v3_picks_one_angle_that_steers_both_stages():
         assert v["angle"]["writer"] in writer_user and "NOTE-X" in writer_user
         assert "NOTE-ON-ITEM" in writer_user and "An earlier question?" in writer_user
     assert len(seen) == len(spec["angles"])                            # every angle gets used
+
+
+def test_v4_samples_uniform_length_and_never_asks_for_headings_or_tips():
+    assert config.ACTIVE_PROMPT == "essay_v4"
+    p = generate.load_prompt("essay_v4")
+    assert p["research_system"]                                        # two-stage
+    spec = p["variation"]
+    assert [a["name"] for a in spec["angles"]] == [
+        "why it works", "a common misconception", "done well vs. done badly", "the mechanism"]
+    lengths, angles = set(), set()
+    for seed in range(200):
+        v = generate.sample_variation(spec, random.Random(seed))
+        assert 300 <= v["length"] <= 500 and not v["use_headings"]
+        assert v["sections"][0].startswith(v["angle"]["name"])
+        assert not any("apply" in s for s in v["sections"]) and "action" not in v["closing"]
+        lengths.add(v["length"]); angles.add(v["angle"]["name"])
+        writer_user = generate.render_user_prompt(p["user_template"], ITEM, v, "NOTE-X")
+        assert f"{v['length']} words, and no more than {int(v['length'] * 1.1)}" in writer_user and "No section headings" in writer_user
+        research_user = generate.render(p["research_template"], item=ITEM, v=v)
+        assert v["angle"]["research"] in research_user
+    assert len(lengths) > 100 and len(angles) == 4
+    assert "day of the week" in p["system"] and "PhDs in psychology, sociology, and neuroscience" in p["system"]
+    assert "at most one study" in p["system"] and "never by the researchers' names" in p["system"]
+    assert "At most 4 sources" in p["research_system"] and "1000 words" in p["research_system"]
+
+
+def test_list_length_still_picks_from_the_list():
+    assert generate.sample_length([450, 550, 650], random.Random(0)) in (450, 550, 650)
 
 
 def test_v2_variation_has_no_angle():

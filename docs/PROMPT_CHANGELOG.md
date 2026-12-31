@@ -4,6 +4,25 @@ Prompts live in `prompts/essay_vN/`, and `ACTIVE_PROMPT` in `src/daily_excellenc
 
 Costs are the measured `api.estimated_cost_usd` values.
 
+## essay_v4 (active since 2026-12-31; first post expected 2027-01-01)
+
+**Layout:** same two stages as v3 (Haiku 5.5 researches with at most 2 searches; Sonnet 5.5 at low effort writes). No model, effort or search changes.
+
+**Why:** v3 essays read as warm self-help built on one story, with explicit "do this today" tips. v4 aims for a more intellectual essay grounded in peer-reviewed research.
+
+**Other changes from v3:**
+- **Author persona:** an emotionally aware academic with PhDs in psychology, sociology and neuroscience. Elegant, honest, philosophical voice; abstract openings must be grounded in concrete, sourced claims. Domain terms are used and defined in passing. No invented anecdotes.
+- **Research:** up to 1000 words (was 400) and at most 4 sources, 2–3 of them peer-reviewed or academic; one search aimed at research, one at a real person's story. Studies are reported with authors, journal, sample, method, finding. Practices are reported only as the sources describe them.
+- **Application is implicit:** no generated tips; a practice may appear only if a source describes it, credited and not elaborated.
+- **Length:** uniform random 300–500 words (`"length": {"min", "max"}`); `WORD_RANGE` validation is now 240–650. Never headings. Never the day of the week.
+- **Angles:** why it works, a common misconception, done well vs. done badly, and new "the mechanism". Removed "where it comes from" and "the cost or tension". Tones and closings replaced to fit the voice ("one small action" closing removed). Insight and evidence lead; the story illustrates briefly.
+
+**Estimated cost:** about +$0.002 (longer notes) and −$0.002 (shorter essays), so roughly unchanged at 2 searches. A third search (~+$0.013) was rejected as over the $0.01 limit.
+
+**Measured:** $0.046 for #90, Get into nature (angle "the mechanism"; research $0.024, writing $0.022; 561 words against a 487 target). The notes (712 words) held 3 peer-reviewed sources (PNAS, Molecular Psychiatry, a scoping review) and one Vice personal story, with honest caveats. Before the first post, three fixes were added: the essay echoed its tone ("the quiet provocation"), announced its thesis ("The central point is"), and ran 15% long. The length line now gives a hard ceiling (+10%), and echoing plan wording and thesis signposts are banned.
+
+**Edits before the first post (2026-12-31):** the test essay crammed in three studies plus a story at surface level and read like a literature review. The writer now treats the notes as a menu: at most one study, explored in depth; the story only if it complements the whole essay; neither required. Most of the essay is the author's own reflection. The persona is more relatable and plain-spoken (precise only where it matters), and researchers are never named, to save words.
+
 ## essay_v3 (active since 2026-11-24; first post expected 2026-11-25)
 
 **Layout:** same two stages as v2 (Haiku 5.5 researches with at most 2 searches; Sonnet 5.5 at low effort writes). No model or effort changes.
