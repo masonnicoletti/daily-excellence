@@ -12,7 +12,7 @@
 
   {# The Personal Excellence item is the headline; Claude's essay title follows as a secondary heading. #}
   <header class="post-head idea-card">
-    <p class="idea-label">{{ post.item.source_title }} · #{{ post.item.number }}</p>
+    <p class="idea-label" title="{{ post.item.source_title }} · #{{ post.item.number }}"><span class="idea-source">{{ post.item.source_title }}</span><span class="idea-num" aria-label="item number {{ post.item.number }}">#{{ post.item.number }}</span></p>
     {% if post.item.context %}<p class="idea-context">{{ post.item.context | join(" ") }}</p>{% endif %}
     <h1 class="post-title{% if post.headline_long %} post-title-long{% endif %}">{{ post.headline }}</h1>
     {% if post.item_text %}<p class="post-dek">{{ post.item_text }}</p>{% endif %}

@@ -174,10 +174,20 @@ a:hover { color: var(--accent-text); }
   overflow: hidden;
 }
 .idea-card .idea-label {
-  margin: 0 -1.9rem 1.4rem;
-  padding: 1.4rem 1.9rem 0.85rem;
-  border-bottom: 1px solid var(--card-border);
+  margin: 0 -1.9rem 1.55rem;
+  padding: 1.4rem 1.9rem 0;
 }
+/* One line for any source: the number is pinned right, and a title too long for the
+   screen ends in an ellipsis instead of wrapping (the full label is in title=""). */
+.idea-card .idea-label {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem;
+  white-space: nowrap;
+}
+.idea-card .idea-source { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.idea-card .idea-num { flex: none; }
 .idea-card .idea-context { margin: -0.35rem 0 0.75rem; line-height: 1.55; }
 .idea-card .post-title, .idea-card .hero-title { margin-bottom: 1rem; font-size: clamp(1.95rem, 6.5vw, 2.8rem); line-height: 1.15; }
 .idea-card .post-title-long { font-size: clamp(1.6rem, 5vw, 2.15rem); line-height: 1.22; }
@@ -272,13 +282,12 @@ a:hover { color: var(--accent-text); }
 .post-nav a:hover { color: var(--accent-text); }
 
 /* ---------- index ---------- */
-.hero { padding: 1.5rem 0 1rem; }
+/* No top padding: the date row and card sit exactly where they do on an essay page. */
+.hero { padding: 0 0 1rem; }
 .hero-title a { color: inherit; text-decoration: none; }
 .hero-title a:hover { color: var(--accent-text); }
 /* Home: the day's item in the shared .idea-card, then the essay title and the button. */
 .today-card { padding-bottom: 2rem; }
-/* No rule under the header on home: the strip and the essay divider already frame the card. */
-.today-card.idea-card .idea-label { margin-bottom: 0.85rem; padding-bottom: 0; border-bottom: 0; }
 .hero-idea-text { margin: 0 0 1.6rem; color: var(--ink-soft); font-size: 1.15rem; line-height: 1.65; }
 .hero-essay { margin: 0 0 1.4rem; padding-top: 1.3rem; border-top: 1px solid var(--card-border); }
 .hero-essay-label {
@@ -356,6 +365,7 @@ a:hover { color: var(--accent-text); }
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
+  min-height: 2.25rem;                      /* the Favorite button's height, so home (no button) matches */
   margin: 2rem 0 0.75rem;
 }
 .post-topline .eyebrow { margin: 0; }
@@ -419,10 +429,9 @@ a:hover { color: var(--accent-text); }
 @media (max-width: 30rem) {
   body { font-size: 1.12rem; }
   .idea-card { padding: 0 1.3rem 1.3rem; }
-  .idea-card .idea-label { margin: 0 -1.3rem 1.2rem; padding: 1.2rem 1.3rem 0.75rem; }
+  .idea-card .idea-label { margin: 0 -1.3rem 1.3rem; padding: 1.2rem 1.3rem 0; letter-spacing: 0.035em; gap: 0.5rem; }
   .today-card { padding-bottom: 1.4rem; }
   .today-card .button { width: 100%; }
-  .today-card.idea-card .idea-label { margin-bottom: 0.7rem; }
   .archive-list a { grid-template-columns: 1fr auto; }
   .archive-list time { grid-column: 1; grid-row: auto; line-height: 1.4; }
   .archive-title, .archive-idea { grid-column: 1; }
