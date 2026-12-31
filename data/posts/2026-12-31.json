@@ -1,0 +1,96 @@
+{
+  "title": "The Kindness That Isn't Sensitivity",
+  "essay_markdown": "People who never push back are perceived as less confident and less authentic than people who occasionally share a real preference or voice an honest disagreement. That is the finding Shannon Sauer-Zavala, PhD, describes, and it quietly overturns a common assumption about what it means to be sensitive to others.\n\n## The Counterfeit\n\nMost of us picture sensitivity as accommodation: agree, defer, smooth things over, never be a bother. A counseling practice, Wellnest, names the confusion directly: people often assume that pleasing others is simply \"high empathy\" or \"being considerate.\" But it describes people pleasing as a learned behavioral strategy, shaped by environment and threat sensitivity, and notes that it often trades self-respect for security.\n\nThe difference is in who the behavior is for. Sensitivity pays attention to the other person. People pleasing manages your own discomfort. From the outside they can look identical, but only one of them is really looking at the person in front of you.\n\n## What Attention Looks Like\n\nConsider the story told of Arland Williams, a 50-year-old man who survived a plane crash and was waiting in the water when a rescue helicopter began lowering life preservers. According to one devotional account, he gave the first ring to the passenger beside him, and passed it along again when it returned. By the time it was his turn, he had gone under. (That account gives no date or location, so treat the details as unverified.)\n\nWhatever the specifics, the story points at something. Notice what he was doing: reading the situation and seeing who needed the ring most. That is not reflexive agreeableness. It is attention, and it cost him something real. Sensitivity is rarely about being pleasant. It is about seeing accurately, then responding to what you see.\n\nWhich is why the quieter practices matter. Seeing accurately sometimes means noticing that your friend describing a bad week doesn't want a solution. Many people talk as a way of sharing. Offering advice before checking can leave them feeling unheard. And seeing accurately means noticing that you've already given your opinion once; repeating it adds pressure, not help.\n\nNone of this requires going silent. Sauer-Zavala is clear that the goal isn't to argue for sport or to stop caring about others' needs. It is to find the range within your own agreeableness where you can be genuinely warm and genuinely present. Your honest preference is part of being present.\n\n## Try This Today\n\nIn your next conversation where someone shares a problem, ask one question before anything else: \"Do you want ideas, or do you want me to listen?\" Then do what they say.\n\nAnd once today, offer one true preference where you'd usually say \"whatever works for you,\" such as where to eat or which time suits you. State it kindly, once, and let it go if it isn't taken.\n\nSensitivity isn't disappearing into other people's wishes. It is staying fully in the room with them.\n\nSo as you move through the day, ask yourself: **Am I paying attention to this person, or just trying to keep myself comfortable?**",
+  "sources": [
+    {
+      "title": "The Ultimate Sacrifice",
+      "url": "https://inspiredbylifeandfiction.com/the-ultimate-sacrifice/"
+    },
+    {
+      "title": "People Pleasing Psychology: Why do you always say \"Yes\"",
+      "url": "https://www.wellnest.ca/post/people-pleasing-psychology"
+    },
+    {
+      "title": "When People-Pleasing Makes You Less Likable",
+      "url": "https://www.shannonsauerzavala.com/articles/when-people-pleasing-makes-you-less-likable"
+    }
+  ],
+  "word_count": 502,
+  "item": {
+    "number": 86,
+    "title": "Be Sensitive to others’ needs and feelings",
+    "body": "Always check to make sure you’re not neglecting anyone.",
+    "subitems": [
+      {
+        "title": "Don’t Impose",
+        "body": "Imposing means forcing your opinion on others. It’s okay to offer your opinion, but if others are not taking it, then there’s no need to repeat it. Keep it to yourself."
+      },
+      {
+        "title": "Don’t give unwanted advice",
+        "body": "One of the biggest problems people face in relationships is when the other party tries to dispense advice that’s not needed. Many times, people converse as a way of sharing. Check if the other party is looking for advice first before you try to offer your 2 cents. It may help prevent unnecessary conflicts."
+      }
+    ],
+    "id": "101-ways-to-be-a-better-person-086",
+    "source_title": "101 Ways To Be a Better Person",
+    "source_url": "https://personalexcellence.co/blog/101-ways-to-be-a-better-person/",
+    "attribution": "Adapted from 101 Ways To Be a Better Person by Personal Excellence (https://personalexcellence.co/blog/101-ways-to-be-a-better-person/)"
+  },
+  "prompt_version": "essay_v3",
+  "model": "claude-sonnet-5-5",
+  "research_model": "claude-haiku-5-5",
+  "research_notes": "## The Ultimate Sacrifice | https://inspiredbylifeandfiction.com/the-ultimate-sacrifice/\n- A 50-year-old man, Arland Williams, was among survivors of a plane crash when a rescue helicopter came to the scene and began to lower life preservers. The page's account says he gave the first life-ring he received to the passenger beside him, and passed it on again when it returned (19-9:19-10).\n- The page says when his turn finally came, he'd already gone under the water, having used his last ounce of strength to save others.\n- Caveat: this is a devotional blog. It gives no date, location, flight, or sources, so the writer must verify the event against a documented account (such as news archives or the NTSB record) before using the specifics.\n\n## People Pleasing Psychology: Why do you always say \"Yes\" | https://www.wellnest.ca/post/people-pleasing-psychology\n- The misconception: \"A common misconception is that pleasing people is simply \"high empathy\" or \"being considerate.\"\n- The page says psychology treats it as a behavioural strategy—one shaped by learning, environment, and threat sensitivity—rather than a stable identity.\n- It adds that healthy empathy still includes self-respect; people pleasing often trades self-respect for security.\n- Note: this is a counselling practice blog, not a peer-reviewed source, so treat it as a secondary framing.\n\n## When People-Pleasing Makes You Less Likable | https://www.shannonsauerzavala.com/articles/when-people-pleasing-makes-you-less-likable\n- Written by Shannon Sauer-Zavala, PhD. She writes that people who never push back tend to be perceived as less confident and less authentic than people who occasionally share a real preference or express honest disagreement.\n- On the goal, she writes that it isn't to become someone who argues for the sake of it or stops caring about other people's needs.\n- She describes the aim as finding the range within your own agreeableness where you can be genuinely warm and also genuinely present.",
+  "variation": {
+    "length": 450,
+    "sections": [
+      "a real person's story (sourced)",
+      "a common misconception",
+      "how to apply it today"
+    ],
+    "use_headings": true,
+    "opening": "a surprising fact or research finding",
+    "tone": "warm and gentle",
+    "closing": "a question to carry through the day",
+    "angle": {
+      "name": "a common misconception",
+      "writer": "name what people commonly get wrong about this idea, and show the truer version of it",
+      "research": "a story or an expert source that corrects a popular misunderstanding of this idea"
+    }
+  },
+  "warnings": [],
+  "api": {
+    "calls": [
+      {
+        "stage": "research",
+        "model": "claude-haiku-5-5",
+        "request_ids": [
+          "req_011CiZ4qeM9VPHnjBa2tFiZ7"
+        ],
+        "input_tokens": 44061,
+        "output_tokens": 2292,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "web_searches": 2,
+        "model_served": "claude-haiku-5-5",
+        "estimated_cost_usd": 0.0256
+      },
+      {
+        "stage": "write",
+        "model": "claude-sonnet-5-5",
+        "request_ids": [
+          "req_011CiZ4rVgXhuXL83wKPjPrg"
+        ],
+        "input_tokens": 2386,
+        "output_tokens": 1128,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "web_searches": 0,
+        "model_served": "claude-sonnet-5-5",
+        "estimated_cost_usd": 0.0161
+      }
+    ],
+    "web_searches": 2,
+    "estimated_cost_usd": 0.0417
+  },
+  "generated_at": "2026-12-31T03:08:31+00:00",
+  "date": "2026-12-31"
+}
